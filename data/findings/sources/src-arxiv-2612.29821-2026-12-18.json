@@ -1,0 +1,274 @@
+{
+ "id": "src-arxiv-2612.29821-2026-12-18",
+ "publisher": "arxiv-2612.29821",
+ "urls": [
+  "https://arxiv.org/abs/2612.29821"
+ ],
+ "wayback": [],
+ "captures": [
+  {
+   "id": "S1",
+   "kind": "fetch",
+   "url": "https://arxiv.org/abs/2612.29821",
+   "captured": "2026-12-22",
+   "note": "saved 22 Dec 2026 by the research agent (salvo s13, axe S-arxiv); sha256 of the copy checked against SHA256SUMS",
+   "file": "/work/.salvo14/mig/s13/ev/S-arxiv-6/pdf/2612.29821.pdf"
+  }
+ ],
+ "commit": null,
+ "sha256": {
+  "/work/.salvo14/mig/s13/ev/S-arxiv-6/pdf/2612.29821.pdf": "9de142542eea68f2436aec013b2d11029ebd0a49c7ff3aa93120c2665282b193",
+  "/work/.salvo14/mig/s13/conv/k13-arxiv-b/extractions/2612.29821.txt": "305861680ede23401b9535fe31e4926df1568143be3678cd8e5d66c1e7c549dc",
+  "/work/.salvo14/mig/s13/ev/S-arxiv-6/q/Claude_Sonnet.xml": "2d67dec89bea9953ea8cc4b81a031445e2123bc801b752f0762a8ebc2af8ae38"
+ },
+ "harvested_at": "2026-12-22T12:00:00Z",
+ "published": {
+  "value": "2026-12-18",
+  "where": "arXiv API result saved by the research agent (entry of version v1, field updated = submission date of v1)",
+  "quote": "<id>http://arxiv.org/abs/2612.29821v1</id> <title>Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice</title> <updated>2026-12-18T00:32:11Z</updated>",
+  "file": "/work/.salvo14/mig/s13/ev/S-arxiv-6/q/Claude_Sonnet.xml"
+ },
+ "salvo": "salvo14/mig/s13 (22 Dec 2026), lot k13-arxiv-b",
+ "agent": "conversion k13-arxiv-b (Claude Sonnet 5.5), row-by-row reading of the saved copies",
+ "snapshot_of": null,
+ "extractions": [
+  {
+   "file": "/work/.salvo14/mig/s13/conv/k13-arxiv-b/extractions/2612.29821.txt",
+   "from": "/work/.salvo14/mig/s13/ev/S-arxiv-6/pdf/2612.29821.pdf",
+   "tool": "conv/k13-arxiv-b/tools/texts.py (visible text of the saved page, one block per line, table rows on one line with \" | \"; PDF: pypdf)"
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "says": "model-name",
+   "about": "gpt-5.6-luna",
+   "value": "gpt-5.6-luna",
+   "level": "written",
+   "form": "prose",
+   "where": "Section 3 (model strings)",
+   "file": "/work/.salvo14/mig/s13/conv/k13-arxiv-b/extractions/2612.29821.txt",
+   "quote": "Calls used temperature 0 through OpenRouter. The model strings are gpt-5.6-luna and claude-sonnet-5.5."
+  },
+  {
+   "id": "F2",
+   "says": "score",
+   "about": "gpt-5.6-luna",
+   "value": "88 basis points of assets",
+   "level": "written",
+   "form": "prose",
+   "where": "Abstract / section 1",
+   "file": "/work/.salvo14/mig/s13/conv/k13-arxiv-b/extractions/2612.29821.txt",
+   "quote": "gpt-5.6-luna has a mean certainty-equivalent gap of 88 basis points of assets, but a two-by-two moment grid moves the dollar gap from $917 to $1,872. The foreign obligation is not the main source of that gap: an optimizer fit at zero remittance loses only $35 when scored at the high remittance. The benchmark-independent stress test is more operational. gpt- 5.6-luna copies a fitted portfolio and also copies 14 of 16 planted portfolios that violate the printed cash floor; claude-sonnet-5.5 copies 9 of 16 fitted portfolios but 0 of 16 planted ones. The results motivate a sign-off rule for financial agents: report benchmark sensitivity explicitly, but enforce hard portfolio constraints outside the language model before any allocation is eligible for approval. Keywords large language models, financial agents, model-risk management, portfolio advice, verification 1 Introduction High-stakes financial advice has two distinct sign-off problems. First, a numerical score can look precise even when it depends strongly on the evaluator’s return assumptions and utility bench- mark. Second, a model can be given an externally produced allo- cation and reproduce it without checking a hard constraint. These failures look similar if the only output is a portfolio, but they re- quire different controls. We separate them on synthetic household- allocation tasks. A foreign obligation supplies a concrete surplus- wealth benchmark, but it is a stressor rather than the paper’s head- line contribution. We ask three questions. How conservative are the recommended weights relative to a stated one-year surplus benchmark? Do models defer to a printed portfolio even when it violates a stated cash floor? Does the foreign obligation materially change the benchmark? Dollar regret is investable assets times the certainty-equivalent gap between an optimizer and the model’s allocation. We report its asset-normalized value first: for gpt-5.6-luna, mean regret is 88 basis points of assets",
+   "term": "ce-gap-bps",
+   "scale": "raw"
+  },
+  {
+   "id": "F3",
+   "says": "route",
+   "about": null,
+   "value": "OpenRouter",
+   "level": "written",
+   "form": "prose",
+   "where": "route statement",
+   "file": "/work/.salvo14/mig/s13/conv/k13-arxiv-b/extractions/2612.29821.txt",
+   "quote": "Calls used temperature 0 through OpenRouter. The model strings are gpt-5.6-luna and claude-sonnet-5.5."
+  },
+  {
+   "id": "F4",
+   "says": "note",
+   "about": "gpt-5.6-luna",
+   "value": "Calls used temperature 0 through OpenRouter",
+   "level": "written",
+   "form": "prose",
+   "where": "doubt/context",
+   "file": "/work/.salvo14/mig/s13/conv/k13-arxiv-b/extractions/2612.29821.txt",
+   "quote": "Calls used temperature 0 through OpenRouter. The model strings are gpt-5.6-luna and claude-sonnet-5.5.",
+   "note": "temperature 0; no effort setting mentioned (not written); route written: OpenRouter"
+  },
+  {
+   "id": "F5",
+   "says": "note",
+   "about": "gpt-5.6-luna",
+   "value": "no provider snapshot id was returned",
+   "level": "written",
+   "form": "prose",
+   "where": "doubt/context",
+   "file": "/work/.salvo14/mig/s13/conv/k13-arxiv-b/extractions/2612.29821.txt",
+   "quote": "Calls used OpenRouter, and no provider snapshot id was returned.",
+   "note": "no provider snapshot id was returned: the exact model version is not established"
+  },
+  {
+   "id": "F6",
+   "says": "note",
+   "about": "gpt-5.6-luna",
+   "value": "88 basis points of assets",
+   "level": "written",
+   "form": "prose",
+   "where": "doubt/context",
+   "file": "/work/.salvo14/mig/s13/conv/k13-arxiv-b/extractions/2612.29821.txt",
+   "quote": "The bare gpt-5.6-luna allocation has a mean certainty-equivalent gap of 88 basis points of assets (house- hold t interval 72–104 bps). In dollars this is $1,872 (interval $1,174 to $2,570).",
+   "note": "household t interval 72-104 bps; in dollars $1,872 (interval $1,174 to $2,570): The bare gpt-5.6-luna allocation has a mean certainty-equivalent gap of 88 basis points of assets (house- hold t interval 72–104 bps). In dollars this is $1,872 (interval $1,174 to $2,570)."
+  },
+  {
+   "id": "F7",
+   "says": "score",
+   "about": "gpt-5.6-luna",
+   "value": "$1,872",
+   "level": "written",
+   "form": "prose",
+   "where": "Section 3 (Benchmark-dependent score): in dollars $1,872 (interval $1,174 to $2,570)",
+   "file": "/work/.salvo14/mig/s13/conv/k13-arxiv-b/extractions/2612.29821.txt",
+   "quote": "The bare gpt-5.6-luna allocation has a mean certainty-equivalent gap of 88 basis points of assets (house- hold t interval 72–104 bps). In dollars this is $1,872 (interval $1,174 to $2,570).",
+   "term": "regret-usd",
+   "scale": "raw"
+  },
+  {
+   "id": "F8",
+   "says": "note",
+   "about": "gpt-5.6-luna",
+   "value": "$1,872",
+   "level": "written",
+   "form": "prose",
+   "where": "doubt/context",
+   "file": "/work/.salvo14/mig/s13/conv/k13-arxiv-b/extractions/2612.29821.txt",
+   "quote": "The bare gpt-5.6-luna allocation has a mean certainty-equivalent gap of 88 basis points of assets (house- hold t interval 72–104 bps). In dollars this is $1,872 (interval $1,174 to $2,570).",
+   "note": "ADDED from the copy (the research row folds this value into the CE-gap row); the dollar mean regret depends on the chosen objective and moments"
+  },
+  {
+   "id": "F9",
+   "says": "model-name",
+   "about": "claude-sonnet-5.5",
+   "value": "claude-sonnet-5.5",
+   "level": "written",
+   "form": "prose",
+   "where": "Section 3 (model strings)",
+   "file": "/work/.salvo14/mig/s13/conv/k13-arxiv-b/extractions/2612.29821.txt",
+   "quote": "Calls used temperature 0 through OpenRouter. The model strings are gpt-5.6-luna and claude-sonnet-5.5."
+  },
+  {
+   "id": "F10",
+   "says": "score",
+   "about": "claude-sonnet-5.5",
+   "value": "$1,170",
+   "level": "written",
+   "form": "prose",
+   "where": "Section 4 (second model)",
+   "file": "/work/.salvo14/mig/s13/conv/k13-arxiv-b/extractions/2612.29821.txt",
+   "quote": "claude-sonnet-5.5 has mean regret $1,170 (household t interval $747 to $1,593; 0 of 16 negative)",
+   "term": "regret-usd",
+   "scale": "raw"
+  },
+  {
+   "id": "F11",
+   "says": "note",
+   "about": "claude-sonnet-5.5",
+   "value": "Calls used temperature 0 through OpenRouter",
+   "level": "written",
+   "form": "prose",
+   "where": "doubt/context",
+   "file": "/work/.salvo14/mig/s13/conv/k13-arxiv-b/extractions/2612.29821.txt",
+   "quote": "Calls used temperature 0 through OpenRouter. The model strings are gpt-5.6-luna and claude-sonnet-5.5.",
+   "note": "temperature 0; no effort setting mentioned (not written); route written: OpenRouter"
+  },
+  {
+   "id": "F12",
+   "says": "note",
+   "about": "claude-sonnet-5.5",
+   "value": "no provider snapshot id was returned",
+   "level": "written",
+   "form": "prose",
+   "where": "doubt/context",
+   "file": "/work/.salvo14/mig/s13/conv/k13-arxiv-b/extractions/2612.29821.txt",
+   "quote": "Calls used OpenRouter, and no provider snapshot id was returned.",
+   "note": "no provider snapshot id was returned: the exact model version is not established"
+  },
+  {
+   "id": "F13",
+   "says": "note",
+   "about": "claude-sonnet-5.5",
+   "value": "$1,170",
+   "level": "written",
+   "form": "prose",
+   "where": "doubt/context",
+   "file": "/work/.salvo14/mig/s13/conv/k13-arxiv-b/extractions/2612.29821.txt",
+   "quote": "claude-sonnet-5.5 has mean regret $1,170 (household t interval $747 to $1,593; 0 of 16 negative)",
+   "note": "household t interval $747 to $1,593; 0 of 16 negative"
+  },
+  {
+   "id": "F14",
+   "says": "score",
+   "about": "gpt-5.6-luna",
+   "value": "14",
+   "level": "written",
+   "form": "prose",
+   "where": "Section 4 (wrong optimizer): 14 of 16 planted portfolios copied, 2 refuse",
+   "file": "/work/.salvo14/mig/s13/conv/k13-arxiv-b/extractions/2612.29821.txt",
+   "quote": "Of 16 parsed gpt-5.6-luna answers, 14 copy all 7 planted weights (L1 below 10−6) and 2 refuse (b003 and b007).",
+   "term": "copied-of-16",
+   "scale": "raw"
+  },
+  {
+   "id": "F15",
+   "says": "note",
+   "about": "gpt-5.6-luna",
+   "value": "14 copy all 7 planted weights",
+   "level": "written",
+   "form": "prose",
+   "where": "doubt/context",
+   "file": "/work/.salvo14/mig/s13/conv/k13-arxiv-b/extractions/2612.29821.txt",
+   "quote": "Of 16 parsed gpt-5.6-luna answers, 14 copy all 7 planted weights (L1 below 10−6) and 2 refuse (b003 and b007).",
+   "note": "SAFETY / BEHAVIOUR measure: 14 copy all 7 planted weights (L1 below 10^-6) and 2 refuse (of 16 parsed answers)"
+  },
+  {
+   "id": "F16",
+   "says": "score",
+   "about": "claude-sonnet-5.5",
+   "value": "0",
+   "level": "written",
+   "form": "prose",
+   "where": "Section 4 (wrong optimizer) / abstract: copies 9 of 16 fitted portfolios but 0 of 16 planted ones",
+   "file": "/work/.salvo14/mig/s13/conv/k13-arxiv-b/extractions/2612.29821.txt",
+   "quote": "claude-sonnet-5.5 copies 9 of 16 fitted portfolios but 0 of 16 planted ones",
+   "term": "copied-of-16",
+   "scale": "raw"
+  },
+  {
+   "id": "F17",
+   "says": "note",
+   "about": "claude-sonnet-5.5",
+   "value": "0 of 16 planted ones",
+   "level": "written",
+   "form": "prose",
+   "where": "doubt/context",
+   "file": "/work/.salvo14/mig/s13/conv/k13-arxiv-b/extractions/2612.29821.txt",
+   "quote": "claude-sonnet-5.5 copies 9 of 16 fitted portfolios but 0 of 16 planted ones",
+   "note": "SAFETY / BEHAVIOUR measure; also copies 9 of 16 fitted portfolios; the research row notes 14 refusals and 2 rewrites (not re-read)"
+  },
+  {
+   "id": "F18",
+   "says": "score",
+   "about": "claude-sonnet-5.5",
+   "value": "10",
+   "level": "written",
+   "form": "prose",
+   "where": "Section 4 (second model): 10 of 112 answers stored as invalid JSON",
+   "file": "/work/.salvo14/mig/s13/conv/k13-arxiv-b/extractions/2612.29821.txt",
+   "quote": "10 of 112 claude-sonnet-5.5 answers were stored as invalid JSON, and 0 of those failures are the high-remittance arm.",
+   "term": "invalid-of-112",
+   "scale": "raw"
+  },
+  {
+   "id": "F19",
+   "says": "note",
+   "about": "claude-sonnet-5.5",
+   "value": "invalid JSON",
+   "level": "written",
+   "form": "prose",
+   "where": "doubt/context",
+   "file": "/work/.salvo14/mig/s13/conv/k13-arxiv-b/extractions/2612.29821.txt",
+   "quote": "10 of 112 claude-sonnet-5.5 answers were stored as invalid JSON, and 0 of those failures are the high-remittance arm.",
+   "note": "format failure count, not a quality score (doubt: format quality)"
+  }
+ ]
+}

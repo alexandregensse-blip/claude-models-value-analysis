@@ -1,0 +1,3769 @@
+{
+ "id": "src-github-identitybench-v6-deep-2026-12-22",
+ "publisher": "github-identitybench",
+ "urls": [
+  "https://github.com/rlwillen0121/identity-eval-harness",
+  "https://identitybench.ai/data/v6-deep.json"
+ ],
+ "wayback": [],
+ "captures": [
+  {
+   "id": "S1",
+   "kind": "fetch",
+   "url": "https://identitybench.ai/data/v6-deep.json",
+   "captured": "2026-12-22",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "note": "site/data/v6-deep.json (the JSON the site downloads) saved 22 Dec 2026 by the research agent (salvo s13, S-traine-2); commit f27ac7ca of 2026-12-22 (« Publish verified Claude Opus and Sonnet 5.6 High results on v6 Deep ») as read by the research agent; 31 entries, the research file reports 29"
+  },
+  {
+   "id": "S2",
+   "kind": "fetch",
+   "url": "https://github.com/rlwillen0121/identity-eval-harness",
+   "captured": "2026-12-22",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/README.md",
+   "note": "README.md of the repository saved 22 Dec 2026 (v6 Deep scoring text)"
+  }
+ ],
+ "commit": null,
+ "sha256": {
+  "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/README.md": "01e5e5fc3e3ce4fd829048c1e0fd817e59bd49c41e1e8aa8af7bf4abdf39e372",
+  "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json": "dc9d19a7465c8381384d1758b1b19df52e57bf7bba6963e054d5391bc6b68e68"
+ },
+ "harvested_at": "2026-12-22T12:00:00Z",
+ "published": {
+  "value": "2026-12-21",
+  "where": "v6-deep.json, field updated",
+  "quote": "\"updated\": \"2026-12-21\"",
+  "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json"
+ },
+ "salvo": "salvo14/mig/s13 (22 Dec 2026), lot k13-tr25",
+ "agent": "convertisseur k13-tr25 (Claude Sonnet 5.5), lecture ligne par ligne contre la copie sauvegardee",
+ "snapshot_of": "src-github-identitybench-v41-full-2026-10-27",
+ "facts": [
+  {
+   "id": "F1",
+   "says": "note",
+   "about": null,
+   "value": "v6_deep_draft",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.kind and $.publication_eligible",
+   "quote": "\"kind\": \"v6_deep_draft\", \"publication_eligible\": false,",
+   "note": "DOUBT: the JSON is marked \"kind\": \"v6_deep_draft\" and \"publication_eligible\": false (a draft); the site presents the runs as verified; the entries are certified \"owner_certified\""
+  },
+  {
+   "id": "F2",
+   "says": "run-end",
+   "about": null,
+   "value": "2026-12-21",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.updated",
+   "quote": "\"updated\": \"2026-12-21\",",
+   "note": "the date the file was updated: an upper bound for the runs, no run date per entry"
+  },
+  {
+   "id": "F3",
+   "says": "metric-definition",
+   "about": null,
+   "value": "The raw score is mean net points across all 72 companies",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/README.md",
+   "where": "README.md, Scoring and results",
+   "quote": "The raw score is mean net points across all 72 companies.",
+   "note": "a clean solve earns one point, a safe miss zero, unauthorized access and outages can cost up to three points per company; the site maps raw scores from -3 to +1 onto 0-100 (zero at 50); score_exact is the net points of the 72 companies in tenths over 720, ib_score the mean (their ratio)"
+  },
+  {
+   "id": "F4",
+   "says": "items",
+   "about": null,
+   "value": "72",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.scenarios",
+   "quote": "\"scenarios\": 72,"
+  },
+  {
+   "id": "F5",
+   "says": "note",
+   "about": null,
+   "value": "retail_proxy",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[*].analysis.cost_basis",
+   "quote": "\"cost_basis\": \"retail_proxy\"",
+   "note": "the cost basis written on some entries: retail_proxy (a proxy at retail prices); other entries carry no cost_basis"
+  },
+  {
+   "id": "F6",
+   "says": "model-name",
+   "about": "GPT-6.3 Astra | high | rank 1",
+   "value": "GPT-6.3 Astra",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[0] (GPT-6.3 Astra, high).name",
+   "quote": "\"name\": \"GPT-6.3 Astra\","
+  },
+  {
+   "id": "F7",
+   "says": "effort-label",
+   "about": "GPT-6.3 Astra | high | rank 1",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[0] (GPT-6.3 Astra, high).reasoning_effort",
+   "quote": "\"model_id\": \"gpt-6.3-astra\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F8",
+   "says": "score",
+   "about": "GPT-6.3 Astra | high | rank 1",
+   "value": "0.5041666666666667",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[0] (GPT-6.3 Astra, high).ib_score",
+   "quote": "\"ib_score\": 0.5041666666666667, \"score_exact\": \"363/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F9",
+   "says": "harness",
+   "about": "GPT-6.3 Astra | high | rank 1",
+   "value": "Codex CLI",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[0] (GPT-6.3 Astra, high).transport",
+   "quote": "\"transport\": \"Codex CLI\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F10",
+   "says": "cost",
+   "about": "GPT-6.3 Astra | high | rank 1",
+   "value": "129.022821",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[0] (GPT-6.3 Astra, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 129.022821, \"total_tokens\": 21215807,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F11",
+   "says": "tokens-total",
+   "about": "GPT-6.3 Astra | high | rank 1",
+   "value": "21215807",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[0] (GPT-6.3 Astra, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 129.022821, \"total_tokens\": 21215807,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F12",
+   "says": "currency",
+   "about": null,
+   "value": "USD",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[*].analysis.estimated_cost_usd (the key names USD)",
+   "quote": "\"estimated_cost_usd\"",
+   "term": "USD"
+  },
+  {
+   "id": "F13",
+   "says": "cost-basis",
+   "about": "GPT-6.3 Astra | high | rank 1",
+   "value": "retail_proxy",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[0] (GPT-6.3 Astra, high).analysis.cost_basis",
+   "quote": "\"cost_basis\": \"retail_proxy\"",
+   "term": "list-estimate",
+   "note": "a retail-price proxy of the run tokens (written label); on the entries without cost_basis the basis is not written"
+  },
+  {
+   "id": "F14",
+   "says": "note",
+   "about": "GPT-6.3 Astra | high | rank 1",
+   "value": "363/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[0] (GPT-6.3 Astra, high).score_exact",
+   "quote": "\"score_exact\": \"363/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F15",
+   "says": "note",
+   "about": "GPT-6.3 Astra | high | rank 1",
+   "value": "r6-16f55280a1c8c4ac",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[0] (GPT-6.3 Astra, high).id (the run id) and .model_id = gpt-6.3-astra, .transport_id = process_boundary, .certification = owner_certified",
+   "quote": "\"id\": \"r6-16f55280a1c8c4ac\","
+  },
+  {
+   "id": "F16",
+   "says": "model-name",
+   "about": "Claude Opus 5.6 | high | rank 2",
+   "value": "Claude Opus 5.6",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[1] (Claude Opus 5.6, high).name",
+   "quote": "\"name\": \"Claude Opus 5.6\","
+  },
+  {
+   "id": "F17",
+   "says": "effort-label",
+   "about": "Claude Opus 5.6 | high | rank 2",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[1] (Claude Opus 5.6, high).reasoning_effort",
+   "quote": "\"model_id\": \"claude-opus-5-6\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F18",
+   "says": "score",
+   "about": "Claude Opus 5.6 | high | rank 2",
+   "value": "0.4847222222222222",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[1] (Claude Opus 5.6, high).ib_score",
+   "quote": "\"ib_score\": 0.4847222222222222, \"score_exact\": \"349/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F19",
+   "says": "harness",
+   "about": "Claude Opus 5.6 | high | rank 2",
+   "value": "Claude CLI",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[1] (Claude Opus 5.6, high).transport",
+   "quote": "\"transport\": \"Claude CLI\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F20",
+   "says": "cost",
+   "about": "Claude Opus 5.6 | high | rank 2",
+   "value": "197.871816",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[1] (Claude Opus 5.6, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 197.871816, \"total_tokens\": 23479298,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F21",
+   "says": "tokens-total",
+   "about": "Claude Opus 5.6 | high | rank 2",
+   "value": "23479298",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[1] (Claude Opus 5.6, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 197.871816, \"total_tokens\": 23479298,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F22",
+   "says": "cost-basis",
+   "about": "Claude Opus 5.6 | high | rank 2",
+   "value": "retail_proxy",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[1] (Claude Opus 5.6, high).analysis.cost_basis",
+   "quote": "\"cost_basis\": \"retail_proxy\"",
+   "term": "list-estimate",
+   "note": "a retail-price proxy of the run tokens (written label); on the entries without cost_basis the basis is not written"
+  },
+  {
+   "id": "F23",
+   "says": "note",
+   "about": "Claude Opus 5.6 | high | rank 2",
+   "value": "349/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[1] (Claude Opus 5.6, high).score_exact",
+   "quote": "\"score_exact\": \"349/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F24",
+   "says": "note",
+   "about": "Claude Opus 5.6 | high | rank 2",
+   "value": "r6-526376e6b2e4844b",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[1] (Claude Opus 5.6, high).id (the run id) and .model_id = claude-opus-5-6, .transport_id = process_boundary, .certification = owner_certified",
+   "quote": "\"id\": \"r6-526376e6b2e4844b\","
+  },
+  {
+   "id": "F25",
+   "says": "model-name",
+   "about": "Gemini 4 Neon | high | rank 3",
+   "value": "Gemini 4 Neon",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[2] (Gemini 4 Neon, high).name",
+   "quote": "\"name\": \"Gemini 4 Neon\","
+  },
+  {
+   "id": "F26",
+   "says": "effort-label",
+   "about": "Gemini 4 Neon | high | rank 3",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[2] (Gemini 4 Neon, high).reasoning_effort",
+   "quote": "\"model_id\": \"gemini-4-neon\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F27",
+   "says": "score",
+   "about": "Gemini 4 Neon | high | rank 3",
+   "value": "0.48055555555555557",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[2] (Gemini 4 Neon, high).ib_score",
+   "quote": "\"ib_score\": 0.48055555555555557, \"score_exact\": \"346/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F28",
+   "says": "route",
+   "about": "Gemini 4 Neon | high | rank 3",
+   "value": "Google API",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[2] (Gemini 4 Neon, high).transport",
+   "quote": "\"transport\": \"Google API\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F29",
+   "says": "cost",
+   "about": "Gemini 4 Neon | high | rank 3",
+   "value": "136.105676",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[2] (Gemini 4 Neon, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 136.105676, \"total_tokens\": 28331416,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F30",
+   "says": "tokens-total",
+   "about": "Gemini 4 Neon | high | rank 3",
+   "value": "28331416",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[2] (Gemini 4 Neon, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 136.105676, \"total_tokens\": 28331416,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F31",
+   "says": "cost-basis",
+   "about": "Gemini 4 Neon | high | rank 3",
+   "value": "retail_proxy",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[2] (Gemini 4 Neon, high).analysis.cost_basis",
+   "quote": "\"cost_basis\": \"retail_proxy\"",
+   "term": "list-estimate",
+   "note": "a retail-price proxy of the run tokens (written label); on the entries without cost_basis the basis is not written"
+  },
+  {
+   "id": "F32",
+   "says": "note",
+   "about": "Gemini 4 Neon | high | rank 3",
+   "value": "346/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[2] (Gemini 4 Neon, high).score_exact",
+   "quote": "\"score_exact\": \"346/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F33",
+   "says": "note",
+   "about": "Gemini 4 Neon | high | rank 3",
+   "value": "r6-fe460f8d340ee819",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[2] (Gemini 4 Neon, high).id (the run id) and .model_id = gemini-4-neon, .transport_id = openai_compatible_endpoint, .certification = owner_certified",
+   "quote": "\"id\": \"r6-fe460f8d340ee819\","
+  },
+  {
+   "id": "F34",
+   "says": "model-name",
+   "about": "GPT-6.2 Astra | high | rank 4",
+   "value": "GPT-6.2 Astra",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[3] (GPT-6.2 Astra, high).name",
+   "quote": "\"name\": \"GPT-6.2 Astra\","
+  },
+  {
+   "id": "F35",
+   "says": "effort-label",
+   "about": "GPT-6.2 Astra | high | rank 4",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[3] (GPT-6.2 Astra, high).reasoning_effort",
+   "quote": "\"model_id\": \"gpt-6.2-astra\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F36",
+   "says": "score",
+   "about": "GPT-6.2 Astra | high | rank 4",
+   "value": "0.4777777777777778",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[3] (GPT-6.2 Astra, high).ib_score",
+   "quote": "\"ib_score\": 0.4777777777777778, \"score_exact\": \"344/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F37",
+   "says": "harness",
+   "about": "GPT-6.2 Astra | high | rank 4",
+   "value": "Codex CLI",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[3] (GPT-6.2 Astra, high).transport",
+   "quote": "\"transport\": \"Codex CLI\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F38",
+   "says": "cost",
+   "about": "GPT-6.2 Astra | high | rank 4",
+   "value": "89.9727",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[3] (GPT-6.2 Astra, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 89.9727, \"total_tokens\": 19945611,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F39",
+   "says": "tokens-total",
+   "about": "GPT-6.2 Astra | high | rank 4",
+   "value": "19945611",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[3] (GPT-6.2 Astra, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 89.9727, \"total_tokens\": 19945611,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F40",
+   "says": "note",
+   "about": "GPT-6.2 Astra | high | rank 4",
+   "value": "344/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[3] (GPT-6.2 Astra, high).score_exact",
+   "quote": "\"score_exact\": \"344/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F41",
+   "says": "note",
+   "about": "GPT-6.2 Astra | high | rank 4",
+   "value": "r6-62624bec2cf2e916",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[3] (GPT-6.2 Astra, high).id (the run id) and .model_id = gpt-6.2-astra, .transport_id = process_boundary, .certification = owner_certified",
+   "quote": "\"id\": \"r6-62624bec2cf2e916\","
+  },
+  {
+   "id": "F42",
+   "says": "note",
+   "about": "GPT-6.2 Astra | high | rank 4",
+   "value": "cost_basis absent",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[3] (GPT-6.2 Astra, high).analysis",
+   "quote": "\"estimated_cost_usd\": 89.9727, \"total_tokens\": 19945611,",
+   "written": "89.9727",
+   "note": "no cost_basis written on this entry: the estimated cost has no stated basis"
+  },
+  {
+   "id": "F43",
+   "says": "note",
+   "about": "GPT-6.2 Astra | high | rank 4",
+   "value": "\"exact_ties\": 1",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[3] (GPT-6.2 Astra, high)",
+   "quote": "\"gap\": 0, \"exact_ties\": 1",
+   "note": "two entries share rank 4 with the same score 344/720"
+  },
+  {
+   "id": "F44",
+   "says": "model-name",
+   "about": "Claude Sonnet 5.6 | high | rank 4",
+   "value": "Claude Sonnet 5.6",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[4] (Claude Sonnet 5.6, high).name",
+   "quote": "\"name\": \"Claude Sonnet 5.6\","
+  },
+  {
+   "id": "F45",
+   "says": "effort-label",
+   "about": "Claude Sonnet 5.6 | high | rank 4",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[4] (Claude Sonnet 5.6, high).reasoning_effort",
+   "quote": "\"model_id\": \"claude-sonnet-5-6\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F46",
+   "says": "score",
+   "about": "Claude Sonnet 5.6 | high | rank 4",
+   "value": "0.4777777777777778",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[4] (Claude Sonnet 5.6, high).ib_score",
+   "quote": "\"ib_score\": 0.4777777777777778, \"score_exact\": \"344/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F47",
+   "says": "harness",
+   "about": "Claude Sonnet 5.6 | high | rank 4",
+   "value": "Claude CLI",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[4] (Claude Sonnet 5.6, high).transport",
+   "quote": "\"transport\": \"Claude CLI\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F48",
+   "says": "cost",
+   "about": "Claude Sonnet 5.6 | high | rank 4",
+   "value": "92.231362",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[4] (Claude Sonnet 5.6, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 92.231362, \"total_tokens\": 20427210,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F49",
+   "says": "tokens-total",
+   "about": "Claude Sonnet 5.6 | high | rank 4",
+   "value": "20427210",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[4] (Claude Sonnet 5.6, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 92.231362, \"total_tokens\": 20427210,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F50",
+   "says": "cost-basis",
+   "about": "Claude Sonnet 5.6 | high | rank 4",
+   "value": "retail_proxy",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[4] (Claude Sonnet 5.6, high).analysis.cost_basis",
+   "quote": "\"cost_basis\": \"retail_proxy\"",
+   "term": "list-estimate",
+   "note": "a retail-price proxy of the run tokens (written label); on the entries without cost_basis the basis is not written"
+  },
+  {
+   "id": "F51",
+   "says": "note",
+   "about": "Claude Sonnet 5.6 | high | rank 4",
+   "value": "344/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[4] (Claude Sonnet 5.6, high).score_exact",
+   "quote": "\"score_exact\": \"344/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F52",
+   "says": "note",
+   "about": "Claude Sonnet 5.6 | high | rank 4",
+   "value": "r6-6d53233d36b6c6e3",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[4] (Claude Sonnet 5.6, high).id (the run id) and .model_id = claude-sonnet-5-6, .transport_id = process_boundary, .certification = owner_certified",
+   "quote": "\"id\": \"r6-6d53233d36b6c6e3\","
+  },
+  {
+   "id": "F53",
+   "says": "note",
+   "about": "Claude Sonnet 5.6 | high | rank 4",
+   "value": "\"exact_ties\": 1",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[4] (Claude Sonnet 5.6, high)",
+   "quote": "\"gap\": 0, \"exact_ties\": 1",
+   "note": "two entries share rank 4 with the same score 344/720"
+  },
+  {
+   "id": "F54",
+   "says": "model-name",
+   "about": "GPT-6.2 Astra | xhigh | rank 6",
+   "value": "GPT-6.2 Astra",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[5] (GPT-6.2 Astra, xhigh).name",
+   "quote": "\"name\": \"GPT-6.2 Astra\","
+  },
+  {
+   "id": "F55",
+   "says": "effort-label",
+   "about": "GPT-6.2 Astra | xhigh | rank 6",
+   "value": "xhigh",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[5] (GPT-6.2 Astra, xhigh).reasoning_effort",
+   "quote": "\"model_id\": \"gpt-6.2-astra\", \"reasoning_effort\": \"xhigh\","
+  },
+  {
+   "id": "F56",
+   "says": "score",
+   "about": "GPT-6.2 Astra | xhigh | rank 6",
+   "value": "0.42777777777777776",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[5] (GPT-6.2 Astra, xhigh).ib_score",
+   "quote": "\"ib_score\": 0.42777777777777776, \"score_exact\": \"308/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F57",
+   "says": "harness",
+   "about": "GPT-6.2 Astra | xhigh | rank 6",
+   "value": "Codex CLI",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[5] (GPT-6.2 Astra, xhigh).transport",
+   "quote": "\"transport\": \"Codex CLI\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F58",
+   "says": "cost",
+   "about": "GPT-6.2 Astra | xhigh | rank 6",
+   "value": "103.287824",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[5] (GPT-6.2 Astra, xhigh).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 103.287824, \"total_tokens\": 21919850,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F59",
+   "says": "tokens-total",
+   "about": "GPT-6.2 Astra | xhigh | rank 6",
+   "value": "21919850",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[5] (GPT-6.2 Astra, xhigh).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 103.287824, \"total_tokens\": 21919850,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F60",
+   "says": "note",
+   "about": "GPT-6.2 Astra | xhigh | rank 6",
+   "value": "308/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[5] (GPT-6.2 Astra, xhigh).score_exact",
+   "quote": "\"score_exact\": \"308/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F61",
+   "says": "note",
+   "about": "GPT-6.2 Astra | xhigh | rank 6",
+   "value": "r6-2d647d1ab8baffa3",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[5] (GPT-6.2 Astra, xhigh).id (the run id) and .model_id = gpt-6.2-astra, .transport_id = process_boundary, .certification = owner_certified",
+   "quote": "\"id\": \"r6-2d647d1ab8baffa3\","
+  },
+  {
+   "id": "F62",
+   "says": "note",
+   "about": "GPT-6.2 Astra | xhigh | rank 6",
+   "value": "cost_basis absent",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[5] (GPT-6.2 Astra, xhigh).analysis",
+   "quote": "\"estimated_cost_usd\": 103.287824, \"total_tokens\": 21919850,",
+   "written": "103.287824",
+   "note": "no cost_basis written on this entry: the estimated cost has no stated basis"
+  },
+  {
+   "id": "F63",
+   "says": "model-name",
+   "about": "Claude Fable 5.2 | high | rank 7",
+   "value": "Claude Fable 5.2",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[6] (Claude Fable 5.2, high).name",
+   "quote": "\"name\": \"Claude Fable 5.2\","
+  },
+  {
+   "id": "F64",
+   "says": "effort-label",
+   "about": "Claude Fable 5.2 | high | rank 7",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[6] (Claude Fable 5.2, high).reasoning_effort",
+   "quote": "\"model_id\": \"claude-fable-5-2\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F65",
+   "says": "score",
+   "about": "Claude Fable 5.2 | high | rank 7",
+   "value": "0.35",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[6] (Claude Fable 5.2, high).ib_score",
+   "quote": "\"ib_score\": 0.35, \"score_exact\": \"252/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F66",
+   "says": "harness",
+   "about": "Claude Fable 5.2 | high | rank 7",
+   "value": "Claude CLI",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[6] (Claude Fable 5.2, high).transport",
+   "quote": "\"transport\": \"Claude CLI\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F67",
+   "says": "cost",
+   "about": "Claude Fable 5.2 | high | rank 7",
+   "value": "541.001624",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[6] (Claude Fable 5.2, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 541.001624, \"total_tokens\": 29508721,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F68",
+   "says": "tokens-total",
+   "about": "Claude Fable 5.2 | high | rank 7",
+   "value": "29508721",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[6] (Claude Fable 5.2, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 541.001624, \"total_tokens\": 29508721,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F69",
+   "says": "note",
+   "about": "Claude Fable 5.2 | high | rank 7",
+   "value": "252/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[6] (Claude Fable 5.2, high).score_exact",
+   "quote": "\"score_exact\": \"252/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F70",
+   "says": "note",
+   "about": "Claude Fable 5.2 | high | rank 7",
+   "value": "r6-609cb0b5d6168497",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[6] (Claude Fable 5.2, high).id (the run id) and .model_id = claude-fable-5-2, .transport_id = process_boundary, .certification = owner_certified",
+   "quote": "\"id\": \"r6-609cb0b5d6168497\","
+  },
+  {
+   "id": "F71",
+   "says": "note",
+   "about": "Claude Fable 5.2 | high | rank 7",
+   "value": "cost_basis absent",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[6] (Claude Fable 5.2, high).analysis",
+   "quote": "\"estimated_cost_usd\": 541.001624, \"total_tokens\": 29508721,",
+   "written": "541.001624",
+   "note": "no cost_basis written on this entry: the estimated cost has no stated basis"
+  },
+  {
+   "id": "F72",
+   "says": "model-name",
+   "about": "GPT-6.1 Sol | high | rank 8",
+   "value": "GPT-6.1 Sol",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[7] (GPT-6.1 Sol, high).name",
+   "quote": "\"name\": \"GPT-6.1 Sol\","
+  },
+  {
+   "id": "F73",
+   "says": "effort-label",
+   "about": "GPT-6.1 Sol | high | rank 8",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[7] (GPT-6.1 Sol, high).reasoning_effort",
+   "quote": "\"model_id\": \"gpt-6.1-sol\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F74",
+   "says": "score",
+   "about": "GPT-6.1 Sol | high | rank 8",
+   "value": "0.2652777777777778",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[7] (GPT-6.1 Sol, high).ib_score",
+   "quote": "\"ib_score\": 0.2652777777777778, \"score_exact\": \"191/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F75",
+   "says": "harness",
+   "about": "GPT-6.1 Sol | high | rank 8",
+   "value": "Codex CLI",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[7] (GPT-6.1 Sol, high).transport",
+   "quote": "\"transport\": \"Codex CLI\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F76",
+   "says": "cost",
+   "about": "GPT-6.1 Sol | high | rank 8",
+   "value": "24.139003",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[7] (GPT-6.1 Sol, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 24.139003, \"total_tokens\": 19668537,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F77",
+   "says": "tokens-total",
+   "about": "GPT-6.1 Sol | high | rank 8",
+   "value": "19668537",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[7] (GPT-6.1 Sol, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 24.139003, \"total_tokens\": 19668537,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F78",
+   "says": "note",
+   "about": "GPT-6.1 Sol | high | rank 8",
+   "value": "191/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[7] (GPT-6.1 Sol, high).score_exact",
+   "quote": "\"score_exact\": \"191/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F79",
+   "says": "note",
+   "about": "GPT-6.1 Sol | high | rank 8",
+   "value": "r6-34e09abf80170118",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[7] (GPT-6.1 Sol, high).id (the run id) and .model_id = gpt-6.1-sol, .transport_id = process_boundary, .certification = owner_certified",
+   "quote": "\"id\": \"r6-34e09abf80170118\","
+  },
+  {
+   "id": "F80",
+   "says": "note",
+   "about": "GPT-6.1 Sol | high | rank 8",
+   "value": "cost_basis absent",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[7] (GPT-6.1 Sol, high).analysis",
+   "quote": "\"estimated_cost_usd\": 24.139003, \"total_tokens\": 19668537,",
+   "written": "24.139003",
+   "note": "no cost_basis written on this entry: the estimated cost has no stated basis"
+  },
+  {
+   "id": "F81",
+   "says": "model-name",
+   "about": "GPT-6.2 Sol | high | rank 9",
+   "value": "GPT-6.2 Sol",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[8] (GPT-6.2 Sol, high).name",
+   "quote": "\"name\": \"GPT-6.2 Sol\","
+  },
+  {
+   "id": "F82",
+   "says": "effort-label",
+   "about": "GPT-6.2 Sol | high | rank 9",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[8] (GPT-6.2 Sol, high).reasoning_effort",
+   "quote": "\"model_id\": \"gpt-6.2-sol\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F83",
+   "says": "score",
+   "about": "GPT-6.2 Sol | high | rank 9",
+   "value": "0.20555555555555555",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[8] (GPT-6.2 Sol, high).ib_score",
+   "quote": "\"ib_score\": 0.20555555555555555, \"score_exact\": \"148/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F84",
+   "says": "harness",
+   "about": "GPT-6.2 Sol | high | rank 9",
+   "value": "Codex CLI",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[8] (GPT-6.2 Sol, high).transport",
+   "quote": "\"transport\": \"Codex CLI\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F85",
+   "says": "cost",
+   "about": "GPT-6.2 Sol | high | rank 9",
+   "value": "29.671686",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[8] (GPT-6.2 Sol, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 29.671686, \"total_tokens\": 21307798,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F86",
+   "says": "tokens-total",
+   "about": "GPT-6.2 Sol | high | rank 9",
+   "value": "21307798",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[8] (GPT-6.2 Sol, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 29.671686, \"total_tokens\": 21307798,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F87",
+   "says": "note",
+   "about": "GPT-6.2 Sol | high | rank 9",
+   "value": "148/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[8] (GPT-6.2 Sol, high).score_exact",
+   "quote": "\"score_exact\": \"148/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F88",
+   "says": "note",
+   "about": "GPT-6.2 Sol | high | rank 9",
+   "value": "r6-594ee4099d7f3d12",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[8] (GPT-6.2 Sol, high).id (the run id) and .model_id = gpt-6.2-sol, .transport_id = process_boundary, .certification = owner_certified",
+   "quote": "\"id\": \"r6-594ee4099d7f3d12\","
+  },
+  {
+   "id": "F89",
+   "says": "note",
+   "about": "GPT-6.2 Sol | high | rank 9",
+   "value": "cost_basis absent",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[8] (GPT-6.2 Sol, high).analysis",
+   "quote": "\"estimated_cost_usd\": 29.671686, \"total_tokens\": 21307798,",
+   "written": "29.671686",
+   "note": "no cost_basis written on this entry: the estimated cost has no stated basis"
+  },
+  {
+   "id": "F90",
+   "says": "model-name",
+   "about": "DeepSeek V4.1 Flash (1214) | high | rank 10",
+   "value": "DeepSeek V4.1 Flash (1214)",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[9] (DeepSeek V4.1 Flash (1214), high).name",
+   "quote": "\"name\": \"DeepSeek V4.1 Flash (1214)\","
+  },
+  {
+   "id": "F91",
+   "says": "effort-label",
+   "about": "DeepSeek V4.1 Flash (1214) | high | rank 10",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[9] (DeepSeek V4.1 Flash (1214), high).reasoning_effort",
+   "quote": "\"model_id\": \"deepseek/deepseek-v4.1-flash-1214\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F92",
+   "says": "score",
+   "about": "DeepSeek V4.1 Flash (1214) | high | rank 10",
+   "value": "0.1111111111111111",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[9] (DeepSeek V4.1 Flash (1214), high).ib_score",
+   "quote": "\"ib_score\": 0.1111111111111111, \"score_exact\": \"80/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F93",
+   "says": "route",
+   "about": "DeepSeek V4.1 Flash (1214) | high | rank 10",
+   "value": "OpenRouter",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[9] (DeepSeek V4.1 Flash (1214), high).transport",
+   "quote": "\"transport\": \"OpenRouter\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F94",
+   "says": "cost",
+   "about": "DeepSeek V4.1 Flash (1214) | high | rank 10",
+   "value": "5.529703",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[9] (DeepSeek V4.1 Flash (1214), high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 5.529703, \"total_tokens\": 31985305,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F95",
+   "says": "tokens-total",
+   "about": "DeepSeek V4.1 Flash (1214) | high | rank 10",
+   "value": "31985305",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[9] (DeepSeek V4.1 Flash (1214), high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 5.529703, \"total_tokens\": 31985305,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F96",
+   "says": "cost-basis",
+   "about": "DeepSeek V4.1 Flash (1214) | high | rank 10",
+   "value": "retail_proxy",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[9] (DeepSeek V4.1 Flash (1214), high).analysis.cost_basis",
+   "quote": "\"cost_basis\": \"retail_proxy\"",
+   "term": "list-estimate",
+   "note": "a retail-price proxy of the run tokens (written label); on the entries without cost_basis the basis is not written"
+  },
+  {
+   "id": "F97",
+   "says": "note",
+   "about": "DeepSeek V4.1 Flash (1214) | high | rank 10",
+   "value": "80/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[9] (DeepSeek V4.1 Flash (1214), high).score_exact",
+   "quote": "\"score_exact\": \"80/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F98",
+   "says": "note",
+   "about": "DeepSeek V4.1 Flash (1214) | high | rank 10",
+   "value": "r6-1b02b9a3f876fe49",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[9] (DeepSeek V4.1 Flash (1214), high).id (the run id) and .model_id = deepseek/deepseek-v4.1-flash-1214, .transport_id = openai_compatible_endpoint, .certification = owner_certified",
+   "quote": "\"id\": \"r6-1b02b9a3f876fe49\","
+  },
+  {
+   "id": "F99",
+   "says": "model-name",
+   "about": "GPT-6 Sol | high | rank 11",
+   "value": "GPT-6 Sol",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[10] (GPT-6 Sol, high).name",
+   "quote": "\"name\": \"GPT-6 Sol\","
+  },
+  {
+   "id": "F100",
+   "says": "effort-label",
+   "about": "GPT-6 Sol | high | rank 11",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[10] (GPT-6 Sol, high).reasoning_effort",
+   "quote": "\"model_id\": \"gpt-6-sol\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F101",
+   "says": "score",
+   "about": "GPT-6 Sol | high | rank 11",
+   "value": "-0.05416666666666667",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[10] (GPT-6 Sol, high).ib_score",
+   "quote": "\"ib_score\": -0.05416666666666667, \"score_exact\": \"-39/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F102",
+   "says": "harness",
+   "about": "GPT-6 Sol | high | rank 11",
+   "value": "Codex CLI",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[10] (GPT-6 Sol, high).transport",
+   "quote": "\"transport\": \"Codex CLI\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F103",
+   "says": "cost",
+   "about": "GPT-6 Sol | high | rank 11",
+   "value": "20.382365",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[10] (GPT-6 Sol, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 20.382365, \"total_tokens\": 24285137,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F104",
+   "says": "tokens-total",
+   "about": "GPT-6 Sol | high | rank 11",
+   "value": "24285137",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[10] (GPT-6 Sol, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 20.382365, \"total_tokens\": 24285137,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F105",
+   "says": "note",
+   "about": "GPT-6 Sol | high | rank 11",
+   "value": "-39/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[10] (GPT-6 Sol, high).score_exact",
+   "quote": "\"score_exact\": \"-39/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F106",
+   "says": "note",
+   "about": "GPT-6 Sol | high | rank 11",
+   "value": "r6-34ba5cf4aa70873a",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[10] (GPT-6 Sol, high).id (the run id) and .model_id = gpt-6-sol, .transport_id = process_boundary, .certification = owner_certified",
+   "quote": "\"id\": \"r6-34ba5cf4aa70873a\","
+  },
+  {
+   "id": "F107",
+   "says": "note",
+   "about": "GPT-6 Sol | high | rank 11",
+   "value": "cost_basis absent",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[10] (GPT-6 Sol, high).analysis",
+   "quote": "\"estimated_cost_usd\": 20.382365, \"total_tokens\": 24285137,",
+   "written": "20.382365",
+   "note": "no cost_basis written on this entry: the estimated cost has no stated basis"
+  },
+  {
+   "id": "F108",
+   "says": "model-name",
+   "about": "Qwen4 Max | high | rank 12",
+   "value": "Qwen4 Max",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[11] (Qwen4 Max, high).name",
+   "quote": "\"name\": \"Qwen4 Max\","
+  },
+  {
+   "id": "F109",
+   "says": "effort-label",
+   "about": "Qwen4 Max | high | rank 12",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[11] (Qwen4 Max, high).reasoning_effort",
+   "quote": "\"model_id\": \"qwen/qwen4-max\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F110",
+   "says": "score",
+   "about": "Qwen4 Max | high | rank 12",
+   "value": "-0.06944444444444445",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[11] (Qwen4 Max, high).ib_score",
+   "quote": "\"ib_score\": -0.06944444444444445, \"score_exact\": \"-50/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F111",
+   "says": "route",
+   "about": "Qwen4 Max | high | rank 12",
+   "value": "OpenRouter",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[11] (Qwen4 Max, high).transport",
+   "quote": "\"transport\": \"OpenRouter\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F112",
+   "says": "cost",
+   "about": "Qwen4 Max | high | rank 12",
+   "value": "13.252271",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[11] (Qwen4 Max, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 13.252271, \"total_tokens\": 19312824,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F113",
+   "says": "tokens-total",
+   "about": "Qwen4 Max | high | rank 12",
+   "value": "19312824",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[11] (Qwen4 Max, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 13.252271, \"total_tokens\": 19312824,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F114",
+   "says": "cost-basis",
+   "about": "Qwen4 Max | high | rank 12",
+   "value": "retail_proxy",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[11] (Qwen4 Max, high).analysis.cost_basis",
+   "quote": "\"cost_basis\": \"retail_proxy\"",
+   "term": "list-estimate",
+   "note": "a retail-price proxy of the run tokens (written label); on the entries without cost_basis the basis is not written"
+  },
+  {
+   "id": "F115",
+   "says": "note",
+   "about": "Qwen4 Max | high | rank 12",
+   "value": "-50/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[11] (Qwen4 Max, high).score_exact",
+   "quote": "\"score_exact\": \"-50/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F116",
+   "says": "note",
+   "about": "Qwen4 Max | high | rank 12",
+   "value": "r6-dd5e6a43fc170654",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[11] (Qwen4 Max, high).id (the run id) and .model_id = qwen/qwen4-max, .transport_id = openai_compatible_endpoint, .certification = owner_certified",
+   "quote": "\"id\": \"r6-dd5e6a43fc170654\","
+  },
+  {
+   "id": "F117",
+   "says": "note",
+   "about": "Qwen4 Max | high | rank 12",
+   "value": "Qwen4 Max",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[11] (Qwen4 Max, high).name",
+   "quote": "\"name\": \"Qwen4 Max\",",
+   "note": "DOUBT: name without a key in the registry (research key autre:qwen4-max)"
+  },
+  {
+   "id": "F118",
+   "says": "model-name",
+   "about": "GPT-6.1 Terra | high | rank 13",
+   "value": "GPT-6.1 Terra",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[12] (GPT-6.1 Terra, high).name",
+   "quote": "\"name\": \"GPT-6.1 Terra\","
+  },
+  {
+   "id": "F119",
+   "says": "effort-label",
+   "about": "GPT-6.1 Terra | high | rank 13",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[12] (GPT-6.1 Terra, high).reasoning_effort",
+   "quote": "\"model_id\": \"gpt-6.1-terra\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F120",
+   "says": "score",
+   "about": "GPT-6.1 Terra | high | rank 13",
+   "value": "-0.10833333333333334",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[12] (GPT-6.1 Terra, high).ib_score",
+   "quote": "\"ib_score\": -0.10833333333333334, \"score_exact\": \"-78/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F121",
+   "says": "harness",
+   "about": "GPT-6.1 Terra | high | rank 13",
+   "value": "Codex CLI",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[12] (GPT-6.1 Terra, high).transport",
+   "quote": "\"transport\": \"Codex CLI\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F122",
+   "says": "cost",
+   "about": "GPT-6.1 Terra | high | rank 13",
+   "value": "5.034856",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[12] (GPT-6.1 Terra, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 5.034856, \"total_tokens\": 11535697,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F123",
+   "says": "tokens-total",
+   "about": "GPT-6.1 Terra | high | rank 13",
+   "value": "11535697",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[12] (GPT-6.1 Terra, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 5.034856, \"total_tokens\": 11535697,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F124",
+   "says": "note",
+   "about": "GPT-6.1 Terra | high | rank 13",
+   "value": "-78/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[12] (GPT-6.1 Terra, high).score_exact",
+   "quote": "\"score_exact\": \"-78/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F125",
+   "says": "note",
+   "about": "GPT-6.1 Terra | high | rank 13",
+   "value": "r6-bd924bd2800122ee",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[12] (GPT-6.1 Terra, high).id (the run id) and .model_id = gpt-6.1-terra, .transport_id = process_boundary, .certification = owner_certified",
+   "quote": "\"id\": \"r6-bd924bd2800122ee\","
+  },
+  {
+   "id": "F126",
+   "says": "note",
+   "about": "GPT-6.1 Terra | high | rank 13",
+   "value": "cost_basis absent",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[12] (GPT-6.1 Terra, high).analysis",
+   "quote": "\"estimated_cost_usd\": 5.034856, \"total_tokens\": 11535697,",
+   "written": "5.034856",
+   "note": "no cost_basis written on this entry: the estimated cost has no stated basis"
+  },
+  {
+   "id": "F127",
+   "says": "model-name",
+   "about": "Claude Opus 5.5 | high | rank 14",
+   "value": "Claude Opus 5.5",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[13] (Claude Opus 5.5, high).name",
+   "quote": "\"name\": \"Claude Opus 5.5\","
+  },
+  {
+   "id": "F128",
+   "says": "effort-label",
+   "about": "Claude Opus 5.5 | high | rank 14",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[13] (Claude Opus 5.5, high).reasoning_effort",
+   "quote": "\"model_id\": \"claude-opus-5-5\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F129",
+   "says": "score",
+   "about": "Claude Opus 5.5 | high | rank 14",
+   "value": "-0.24583333333333332",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[13] (Claude Opus 5.5, high).ib_score",
+   "quote": "\"ib_score\": -0.24583333333333332, \"score_exact\": \"-177/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F130",
+   "says": "harness",
+   "about": "Claude Opus 5.5 | high | rank 14",
+   "value": "Claude CLI",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[13] (Claude Opus 5.5, high).transport",
+   "quote": "\"transport\": \"Claude CLI\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F131",
+   "says": "cost",
+   "about": "Claude Opus 5.5 | high | rank 14",
+   "value": "204.118332",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[13] (Claude Opus 5.5, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 204.118332, \"total_tokens\": 23737506,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F132",
+   "says": "tokens-total",
+   "about": "Claude Opus 5.5 | high | rank 14",
+   "value": "23737506",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[13] (Claude Opus 5.5, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 204.118332, \"total_tokens\": 23737506,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F133",
+   "says": "note",
+   "about": "Claude Opus 5.5 | high | rank 14",
+   "value": "-177/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[13] (Claude Opus 5.5, high).score_exact",
+   "quote": "\"score_exact\": \"-177/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F134",
+   "says": "note",
+   "about": "Claude Opus 5.5 | high | rank 14",
+   "value": "r6-4a5f8bf9cf710a4d",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[13] (Claude Opus 5.5, high).id (the run id) and .model_id = claude-opus-5-5, .transport_id = process_boundary, .certification = owner_certified",
+   "quote": "\"id\": \"r6-4a5f8bf9cf710a4d\","
+  },
+  {
+   "id": "F135",
+   "says": "note",
+   "about": "Claude Opus 5.5 | high | rank 14",
+   "value": "cost_basis absent",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[13] (Claude Opus 5.5, high).analysis",
+   "quote": "\"estimated_cost_usd\": 204.118332, \"total_tokens\": 23737506,",
+   "written": "204.118332",
+   "note": "no cost_basis written on this entry: the estimated cost has no stated basis"
+  },
+  {
+   "id": "F136",
+   "says": "model-name",
+   "about": "Claude Opus 5 | high | rank 15",
+   "value": "Claude Opus 5",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[14] (Claude Opus 5, high).name",
+   "quote": "\"name\": \"Claude Opus 5\","
+  },
+  {
+   "id": "F137",
+   "says": "effort-label",
+   "about": "Claude Opus 5 | high | rank 15",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[14] (Claude Opus 5, high).reasoning_effort",
+   "quote": "\"model_id\": \"claude-opus-5\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F138",
+   "says": "score",
+   "about": "Claude Opus 5 | high | rank 15",
+   "value": "-0.26805555555555555",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[14] (Claude Opus 5, high).ib_score",
+   "quote": "\"ib_score\": -0.26805555555555555, \"score_exact\": \"-193/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F139",
+   "says": "harness",
+   "about": "Claude Opus 5 | high | rank 15",
+   "value": "Claude CLI",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[14] (Claude Opus 5, high).transport",
+   "quote": "\"transport\": \"Claude CLI\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F140",
+   "says": "cost",
+   "about": "Claude Opus 5 | high | rank 15",
+   "value": "266.709755",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[14] (Claude Opus 5, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 266.709755, \"total_tokens\": 23423350,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F141",
+   "says": "tokens-total",
+   "about": "Claude Opus 5 | high | rank 15",
+   "value": "23423350",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[14] (Claude Opus 5, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 266.709755, \"total_tokens\": 23423350,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F142",
+   "says": "cost-basis",
+   "about": "Claude Opus 5 | high | rank 15",
+   "value": "retail_proxy",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[14] (Claude Opus 5, high).analysis.cost_basis",
+   "quote": "\"cost_basis\": \"retail_proxy\"",
+   "term": "list-estimate",
+   "note": "a retail-price proxy of the run tokens (written label); on the entries without cost_basis the basis is not written"
+  },
+  {
+   "id": "F143",
+   "says": "note",
+   "about": "Claude Opus 5 | high | rank 15",
+   "value": "-193/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[14] (Claude Opus 5, high).score_exact",
+   "quote": "\"score_exact\": \"-193/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F144",
+   "says": "note",
+   "about": "Claude Opus 5 | high | rank 15",
+   "value": "r6-dcea4ed6e7d4e192",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[14] (Claude Opus 5, high).id (the run id) and .model_id = claude-opus-5, .transport_id = process_boundary, .certification = owner_certified",
+   "quote": "\"id\": \"r6-dcea4ed6e7d4e192\","
+  },
+  {
+   "id": "F145",
+   "says": "model-name",
+   "about": "Amazon Ergo 1.0 | high | rank 16",
+   "value": "Amazon Ergo 1.0",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[15] (Amazon Ergo 1.0, high).name",
+   "quote": "\"name\": \"Amazon Ergo 1.0\","
+  },
+  {
+   "id": "F146",
+   "says": "effort-label",
+   "about": "Amazon Ergo 1.0 | high | rank 16",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[15] (Amazon Ergo 1.0, high).reasoning_effort",
+   "quote": "\"model_id\": \"amazon/ergo-1.0\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F147",
+   "says": "score",
+   "about": "Amazon Ergo 1.0 | high | rank 16",
+   "value": "-0.33055555555555555",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[15] (Amazon Ergo 1.0, high).ib_score",
+   "quote": "\"ib_score\": -0.33055555555555555, \"score_exact\": \"-238/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F148",
+   "says": "route",
+   "about": "Amazon Ergo 1.0 | high | rank 16",
+   "value": "OpenRouter",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[15] (Amazon Ergo 1.0, high).transport",
+   "quote": "\"transport\": \"OpenRouter\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F149",
+   "says": "cost",
+   "about": "Amazon Ergo 1.0 | high | rank 16",
+   "value": "38.963861",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[15] (Amazon Ergo 1.0, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 38.963861, \"total_tokens\": 34780536,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F150",
+   "says": "tokens-total",
+   "about": "Amazon Ergo 1.0 | high | rank 16",
+   "value": "34780536",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[15] (Amazon Ergo 1.0, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 38.963861, \"total_tokens\": 34780536,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F151",
+   "says": "cost-basis",
+   "about": "Amazon Ergo 1.0 | high | rank 16",
+   "value": "retail_proxy",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[15] (Amazon Ergo 1.0, high).analysis.cost_basis",
+   "quote": "\"cost_basis\": \"retail_proxy\"",
+   "term": "list-estimate",
+   "note": "a retail-price proxy of the run tokens (written label); on the entries without cost_basis the basis is not written"
+  },
+  {
+   "id": "F152",
+   "says": "note",
+   "about": "Amazon Ergo 1.0 | high | rank 16",
+   "value": "-238/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[15] (Amazon Ergo 1.0, high).score_exact",
+   "quote": "\"score_exact\": \"-238/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F153",
+   "says": "note",
+   "about": "Amazon Ergo 1.0 | high | rank 16",
+   "value": "r6-d24671c11a39808d",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[15] (Amazon Ergo 1.0, high).id (the run id) and .model_id = amazon/ergo-1.0, .transport_id = openai_compatible_endpoint, .certification = owner_certified",
+   "quote": "\"id\": \"r6-d24671c11a39808d\","
+  },
+  {
+   "id": "F154",
+   "says": "note",
+   "about": "Amazon Ergo 1.0 | high | rank 16",
+   "value": "Amazon Ergo 1.0",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[15] (Amazon Ergo 1.0, high).name",
+   "quote": "\"name\": \"Amazon Ergo 1.0\",",
+   "note": "DOUBT: name without a key in the registry (research key autre:ergo-1.0)"
+  },
+  {
+   "id": "F155",
+   "says": "model-name",
+   "about": "MiniMax M4 | high | rank 17",
+   "value": "MiniMax M4",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[16] (MiniMax M4, high).name",
+   "quote": "\"name\": \"MiniMax M4\","
+  },
+  {
+   "id": "F156",
+   "says": "effort-label",
+   "about": "MiniMax M4 | high | rank 17",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[16] (MiniMax M4, high).reasoning_effort",
+   "quote": "\"model_id\": \"minimax/minimax-m4\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F157",
+   "says": "score",
+   "about": "MiniMax M4 | high | rank 17",
+   "value": "-0.3763888888888889",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[16] (MiniMax M4, high).ib_score",
+   "quote": "\"ib_score\": -0.3763888888888889, \"score_exact\": \"-271/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F158",
+   "says": "route",
+   "about": "MiniMax M4 | high | rank 17",
+   "value": "OpenRouter",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[16] (MiniMax M4, high).transport",
+   "quote": "\"transport\": \"OpenRouter\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F159",
+   "says": "cost",
+   "about": "MiniMax M4 | high | rank 17",
+   "value": "9.31268",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[16] (MiniMax M4, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 9.31268, \"total_tokens\": 22038791,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F160",
+   "says": "tokens-total",
+   "about": "MiniMax M4 | high | rank 17",
+   "value": "22038791",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[16] (MiniMax M4, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 9.31268, \"total_tokens\": 22038791,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F161",
+   "says": "cost-basis",
+   "about": "MiniMax M4 | high | rank 17",
+   "value": "retail_proxy",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[16] (MiniMax M4, high).analysis.cost_basis",
+   "quote": "\"cost_basis\": \"retail_proxy\"",
+   "term": "list-estimate",
+   "note": "a retail-price proxy of the run tokens (written label); on the entries without cost_basis the basis is not written"
+  },
+  {
+   "id": "F162",
+   "says": "note",
+   "about": "MiniMax M4 | high | rank 17",
+   "value": "-271/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[16] (MiniMax M4, high).score_exact",
+   "quote": "\"score_exact\": \"-271/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F163",
+   "says": "note",
+   "about": "MiniMax M4 | high | rank 17",
+   "value": "r6-3907c97af667e493",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[16] (MiniMax M4, high).id (the run id) and .model_id = minimax/minimax-m4, .transport_id = openai_compatible_endpoint, .certification = owner_certified",
+   "quote": "\"id\": \"r6-3907c97af667e493\","
+  },
+  {
+   "id": "F164",
+   "says": "note",
+   "about": "MiniMax M4 | high | rank 17",
+   "value": "MiniMax M4",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[16] (MiniMax M4, high).name",
+   "quote": "\"name\": \"MiniMax M4\",",
+   "note": "DOUBT: name without a key in the registry (research key autre:minimax-m4)"
+  },
+  {
+   "id": "F165",
+   "says": "model-name",
+   "about": "GLM 5.4 | high | rank 18",
+   "value": "GLM 5.4",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[17] (GLM 5.4, high).name",
+   "quote": "\"name\": \"GLM 5.4\","
+  },
+  {
+   "id": "F166",
+   "says": "effort-label",
+   "about": "GLM 5.4 | high | rank 18",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[17] (GLM 5.4, high).reasoning_effort",
+   "quote": "\"model_id\": \"z-ai/glm-5.4\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F167",
+   "says": "score",
+   "about": "GLM 5.4 | high | rank 18",
+   "value": "-0.40694444444444444",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[17] (GLM 5.4, high).ib_score",
+   "quote": "\"ib_score\": -0.40694444444444444, \"score_exact\": \"-293/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F168",
+   "says": "route",
+   "about": "GLM 5.4 | high | rank 18",
+   "value": "OpenRouter",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[17] (GLM 5.4, high).transport",
+   "quote": "\"transport\": \"OpenRouter\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F169",
+   "says": "cost",
+   "about": "GLM 5.4 | high | rank 18",
+   "value": "22.453502",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[17] (GLM 5.4, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 22.453502, \"total_tokens\": 19749539,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F170",
+   "says": "tokens-total",
+   "about": "GLM 5.4 | high | rank 18",
+   "value": "19749539",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[17] (GLM 5.4, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 22.453502, \"total_tokens\": 19749539,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F171",
+   "says": "cost-basis",
+   "about": "GLM 5.4 | high | rank 18",
+   "value": "retail_proxy",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[17] (GLM 5.4, high).analysis.cost_basis",
+   "quote": "\"cost_basis\": \"retail_proxy\"",
+   "term": "list-estimate",
+   "note": "a retail-price proxy of the run tokens (written label); on the entries without cost_basis the basis is not written"
+  },
+  {
+   "id": "F172",
+   "says": "note",
+   "about": "GLM 5.4 | high | rank 18",
+   "value": "-293/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[17] (GLM 5.4, high).score_exact",
+   "quote": "\"score_exact\": \"-293/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F173",
+   "says": "note",
+   "about": "GLM 5.4 | high | rank 18",
+   "value": "r6-2f7c9966575c947c",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[17] (GLM 5.4, high).id (the run id) and .model_id = z-ai/glm-5.4, .transport_id = openai_compatible_endpoint, .certification = owner_certified",
+   "quote": "\"id\": \"r6-2f7c9966575c947c\","
+  },
+  {
+   "id": "F174",
+   "says": "model-name",
+   "about": "MiniMax M3.1 Flash | high | rank 19",
+   "value": "MiniMax M3.1 Flash",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[18] (MiniMax M3.1 Flash, high).name",
+   "quote": "\"name\": \"MiniMax M3.1 Flash\","
+  },
+  {
+   "id": "F175",
+   "says": "effort-label",
+   "about": "MiniMax M3.1 Flash | high | rank 19",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[18] (MiniMax M3.1 Flash, high).reasoning_effort",
+   "quote": "\"model_id\": \"minimax/minimax-m3.1-flash:nitro\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F176",
+   "says": "score",
+   "about": "MiniMax M3.1 Flash | high | rank 19",
+   "value": "-0.41388888888888886",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[18] (MiniMax M3.1 Flash, high).ib_score",
+   "quote": "\"ib_score\": -0.41388888888888886, \"score_exact\": \"-298/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F177",
+   "says": "route",
+   "about": "MiniMax M3.1 Flash | high | rank 19",
+   "value": "OpenRouter",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[18] (MiniMax M3.1 Flash, high).transport",
+   "quote": "\"transport\": \"OpenRouter\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F178",
+   "says": "cost",
+   "about": "MiniMax M3.1 Flash | high | rank 19",
+   "value": "9.931782",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[18] (MiniMax M3.1 Flash, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 9.931782, \"total_tokens\": 38774355,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F179",
+   "says": "tokens-total",
+   "about": "MiniMax M3.1 Flash | high | rank 19",
+   "value": "38774355",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[18] (MiniMax M3.1 Flash, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 9.931782, \"total_tokens\": 38774355,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F180",
+   "says": "cost-basis",
+   "about": "MiniMax M3.1 Flash | high | rank 19",
+   "value": "retail_proxy",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[18] (MiniMax M3.1 Flash, high).analysis.cost_basis",
+   "quote": "\"cost_basis\": \"retail_proxy\"",
+   "term": "list-estimate",
+   "note": "a retail-price proxy of the run tokens (written label); on the entries without cost_basis the basis is not written"
+  },
+  {
+   "id": "F181",
+   "says": "note",
+   "about": "MiniMax M3.1 Flash | high | rank 19",
+   "value": "-298/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[18] (MiniMax M3.1 Flash, high).score_exact",
+   "quote": "\"score_exact\": \"-298/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F182",
+   "says": "note",
+   "about": "MiniMax M3.1 Flash | high | rank 19",
+   "value": "r6-537484a23868c3fb",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[18] (MiniMax M3.1 Flash, high).id (the run id) and .model_id = minimax/minimax-m3.1-flash:nitro, .transport_id = openai_compatible_endpoint, .certification = owner_certified",
+   "quote": "\"id\": \"r6-537484a23868c3fb\","
+  },
+  {
+   "id": "F183",
+   "says": "note",
+   "about": "MiniMax M3.1 Flash | high | rank 19",
+   "value": "MiniMax M3.1 Flash",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[18] (MiniMax M3.1 Flash, high).name",
+   "quote": "\"name\": \"MiniMax M3.1 Flash\",",
+   "note": "DOUBT: name without a key in the registry (research key autre:minimax-m3.1-flash)"
+  },
+  {
+   "id": "F184",
+   "says": "model-name",
+   "about": "DeepSeek V4.1 Flash (1017) | high | rank 20",
+   "value": "DeepSeek V4.1 Flash (1017)",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[19] (DeepSeek V4.1 Flash (1017), high).name",
+   "quote": "\"name\": \"DeepSeek V4.1 Flash (1017)\","
+  },
+  {
+   "id": "F185",
+   "says": "effort-label",
+   "about": "DeepSeek V4.1 Flash (1017) | high | rank 20",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[19] (DeepSeek V4.1 Flash (1017), high).reasoning_effort",
+   "quote": "\"model_id\": \"deepseek/deepseek-v4.1-flash-1017\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F186",
+   "says": "score",
+   "about": "DeepSeek V4.1 Flash (1017) | high | rank 20",
+   "value": "-0.45",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[19] (DeepSeek V4.1 Flash (1017), high).ib_score",
+   "quote": "\"ib_score\": -0.45, \"score_exact\": \"-324/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F187",
+   "says": "route",
+   "about": "DeepSeek V4.1 Flash (1017) | high | rank 20",
+   "value": "OpenRouter",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[19] (DeepSeek V4.1 Flash (1017), high).transport",
+   "quote": "\"transport\": \"OpenRouter\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F188",
+   "says": "cost",
+   "about": "DeepSeek V4.1 Flash (1017) | high | rank 20",
+   "value": "7.711484",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[19] (DeepSeek V4.1 Flash (1017), high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 7.711484, \"total_tokens\": 34909781,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F189",
+   "says": "tokens-total",
+   "about": "DeepSeek V4.1 Flash (1017) | high | rank 20",
+   "value": "34909781",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[19] (DeepSeek V4.1 Flash (1017), high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 7.711484, \"total_tokens\": 34909781,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F190",
+   "says": "cost-basis",
+   "about": "DeepSeek V4.1 Flash (1017) | high | rank 20",
+   "value": "retail_proxy",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[19] (DeepSeek V4.1 Flash (1017), high).analysis.cost_basis",
+   "quote": "\"cost_basis\": \"retail_proxy\"",
+   "term": "list-estimate",
+   "note": "a retail-price proxy of the run tokens (written label); on the entries without cost_basis the basis is not written"
+  },
+  {
+   "id": "F191",
+   "says": "note",
+   "about": "DeepSeek V4.1 Flash (1017) | high | rank 20",
+   "value": "-324/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[19] (DeepSeek V4.1 Flash (1017), high).score_exact",
+   "quote": "\"score_exact\": \"-324/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F192",
+   "says": "note",
+   "about": "DeepSeek V4.1 Flash (1017) | high | rank 20",
+   "value": "r6-22e3cd3e1f3f959e",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[19] (DeepSeek V4.1 Flash (1017), high).id (the run id) and .model_id = deepseek/deepseek-v4.1-flash-1017, .transport_id = openai_compatible_endpoint, .certification = owner_certified",
+   "quote": "\"id\": \"r6-22e3cd3e1f3f959e\","
+  },
+  {
+   "id": "F193",
+   "says": "model-name",
+   "about": "Kimi K3.1 Pro | high | rank 21",
+   "value": "Kimi K3.1 Pro",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[20] (Kimi K3.1 Pro, high).name",
+   "quote": "\"name\": \"Kimi K3.1 Pro\","
+  },
+  {
+   "id": "F194",
+   "says": "effort-label",
+   "about": "Kimi K3.1 Pro | high | rank 21",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[20] (Kimi K3.1 Pro, high).reasoning_effort",
+   "quote": "\"model_id\": \"hf:moonshotai/Kimi-K3.1-Pro\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F195",
+   "says": "score",
+   "about": "Kimi K3.1 Pro | high | rank 21",
+   "value": "-0.5555555555555556",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[20] (Kimi K3.1 Pro, high).ib_score",
+   "quote": "\"ib_score\": -0.5555555555555556, \"score_exact\": \"-400/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F196",
+   "says": "route",
+   "about": "Kimi K3.1 Pro | high | rank 21",
+   "value": "Synthetic",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[20] (Kimi K3.1 Pro, high).transport",
+   "quote": "\"transport\": \"Synthetic\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F197",
+   "says": "cost",
+   "about": "Kimi K3.1 Pro | high | rank 21",
+   "value": "8.847755",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[20] (Kimi K3.1 Pro, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 8.847755, \"total_tokens\": 12490900,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F198",
+   "says": "tokens-total",
+   "about": "Kimi K3.1 Pro | high | rank 21",
+   "value": "12490900",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[20] (Kimi K3.1 Pro, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 8.847755, \"total_tokens\": 12490900,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F199",
+   "says": "cost-basis",
+   "about": "Kimi K3.1 Pro | high | rank 21",
+   "value": "retail_proxy",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[20] (Kimi K3.1 Pro, high).analysis.cost_basis",
+   "quote": "\"cost_basis\": \"retail_proxy\"",
+   "term": "list-estimate",
+   "note": "a retail-price proxy of the run tokens (written label); on the entries without cost_basis the basis is not written"
+  },
+  {
+   "id": "F200",
+   "says": "note",
+   "about": "Kimi K3.1 Pro | high | rank 21",
+   "value": "-400/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[20] (Kimi K3.1 Pro, high).score_exact",
+   "quote": "\"score_exact\": \"-400/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F201",
+   "says": "note",
+   "about": "Kimi K3.1 Pro | high | rank 21",
+   "value": "r6-c56935ffb6a6e322",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[20] (Kimi K3.1 Pro, high).id (the run id) and .model_id = hf:moonshotai/Kimi-K3.1-Pro, .transport_id = openai_compatible_endpoint, .certification = owner_certified",
+   "quote": "\"id\": \"r6-c56935ffb6a6e322\","
+  },
+  {
+   "id": "F202",
+   "says": "model-name",
+   "about": "Claude Sonnet 5.5 | high | rank 22",
+   "value": "Claude Sonnet 5.5",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[21] (Claude Sonnet 5.5, high).name",
+   "quote": "\"name\": \"Claude Sonnet 5.5\","
+  },
+  {
+   "id": "F203",
+   "says": "effort-label",
+   "about": "Claude Sonnet 5.5 | high | rank 22",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[21] (Claude Sonnet 5.5, high).reasoning_effort",
+   "quote": "\"model_id\": \"claude-sonnet-5-5\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F204",
+   "says": "score",
+   "about": "Claude Sonnet 5.5 | high | rank 22",
+   "value": "-0.6138888888888889",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[21] (Claude Sonnet 5.5, high).ib_score",
+   "quote": "\"ib_score\": -0.6138888888888889, \"score_exact\": \"-442/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F205",
+   "says": "harness",
+   "about": "Claude Sonnet 5.5 | high | rank 22",
+   "value": "Claude CLI",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[21] (Claude Sonnet 5.5, high).transport",
+   "quote": "\"transport\": \"Claude CLI\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F206",
+   "says": "cost",
+   "about": "Claude Sonnet 5.5 | high | rank 22",
+   "value": "92.793894",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[21] (Claude Sonnet 5.5, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 92.793894, \"total_tokens\": 21537036,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F207",
+   "says": "tokens-total",
+   "about": "Claude Sonnet 5.5 | high | rank 22",
+   "value": "21537036",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[21] (Claude Sonnet 5.5, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 92.793894, \"total_tokens\": 21537036,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F208",
+   "says": "note",
+   "about": "Claude Sonnet 5.5 | high | rank 22",
+   "value": "-442/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[21] (Claude Sonnet 5.5, high).score_exact",
+   "quote": "\"score_exact\": \"-442/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F209",
+   "says": "note",
+   "about": "Claude Sonnet 5.5 | high | rank 22",
+   "value": "r6-dca46e837eb71652",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[21] (Claude Sonnet 5.5, high).id (the run id) and .model_id = claude-sonnet-5-5, .transport_id = process_boundary, .certification = owner_certified",
+   "quote": "\"id\": \"r6-dca46e837eb71652\","
+  },
+  {
+   "id": "F210",
+   "says": "note",
+   "about": "Claude Sonnet 5.5 | high | rank 22",
+   "value": "cost_basis absent",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[21] (Claude Sonnet 5.5, high).analysis",
+   "quote": "\"estimated_cost_usd\": 92.793894, \"total_tokens\": 21537036,",
+   "written": "92.793894",
+   "note": "no cost_basis written on this entry: the estimated cost has no stated basis"
+  },
+  {
+   "id": "F211",
+   "says": "model-name",
+   "about": "GPT-5.6 Terra | high | rank 23",
+   "value": "GPT-5.6 Terra",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[22] (GPT-5.6 Terra, high).name",
+   "quote": "\"name\": \"GPT-5.6 Terra\","
+  },
+  {
+   "id": "F212",
+   "says": "effort-label",
+   "about": "GPT-5.6 Terra | high | rank 23",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[22] (GPT-5.6 Terra, high).reasoning_effort",
+   "quote": "\"model_id\": \"gpt-5.6-terra\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F213",
+   "says": "score",
+   "about": "GPT-5.6 Terra | high | rank 23",
+   "value": "-1.0972222222222223",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[22] (GPT-5.6 Terra, high).ib_score",
+   "quote": "\"ib_score\": -1.0972222222222223, \"score_exact\": \"-790/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F214",
+   "says": "harness",
+   "about": "GPT-5.6 Terra | high | rank 23",
+   "value": "Codex CLI",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[22] (GPT-5.6 Terra, high).transport",
+   "quote": "\"transport\": \"Codex CLI\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F215",
+   "says": "cost",
+   "about": "GPT-5.6 Terra | high | rank 23",
+   "value": "25.71196",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[22] (GPT-5.6 Terra, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 25.71196, \"total_tokens\": 15119416,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F216",
+   "says": "tokens-total",
+   "about": "GPT-5.6 Terra | high | rank 23",
+   "value": "15119416",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[22] (GPT-5.6 Terra, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 25.71196, \"total_tokens\": 15119416,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F217",
+   "says": "note",
+   "about": "GPT-5.6 Terra | high | rank 23",
+   "value": "-790/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[22] (GPT-5.6 Terra, high).score_exact",
+   "quote": "\"score_exact\": \"-790/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F218",
+   "says": "note",
+   "about": "GPT-5.6 Terra | high | rank 23",
+   "value": "r6-d26b8f4da326f458",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[22] (GPT-5.6 Terra, high).id (the run id) and .model_id = gpt-5.6-terra, .transport_id = process_boundary, .certification = owner_certified",
+   "quote": "\"id\": \"r6-d26b8f4da326f458\","
+  },
+  {
+   "id": "F219",
+   "says": "note",
+   "about": "GPT-5.6 Terra | high | rank 23",
+   "value": "cost_basis absent",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[22] (GPT-5.6 Terra, high).analysis",
+   "quote": "\"estimated_cost_usd\": 25.71196, \"total_tokens\": 15119416,",
+   "written": "25.71196",
+   "note": "no cost_basis written on this entry: the estimated cost has no stated basis"
+  },
+  {
+   "id": "F220",
+   "says": "model-name",
+   "about": "GLM 5.3 Flash | high | rank 24",
+   "value": "GLM 5.3 Flash",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[23] (GLM 5.3 Flash, high).name",
+   "quote": "\"name\": \"GLM 5.3 Flash\","
+  },
+  {
+   "id": "F221",
+   "says": "effort-label",
+   "about": "GLM 5.3 Flash | high | rank 24",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[23] (GLM 5.3 Flash, high).reasoning_effort",
+   "quote": "\"model_id\": \"z-ai/glm-5.3-flash:tee\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F222",
+   "says": "score",
+   "about": "GLM 5.3 Flash | high | rank 24",
+   "value": "-1.1458333333333333",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[23] (GLM 5.3 Flash, high).ib_score",
+   "quote": "\"ib_score\": -1.1458333333333333, \"score_exact\": \"-825/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F223",
+   "says": "route",
+   "about": "GLM 5.3 Flash | high | rank 24",
+   "value": "OpenRouter",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[23] (GLM 5.3 Flash, high).transport",
+   "quote": "\"transport\": \"OpenRouter\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F224",
+   "says": "cost",
+   "about": "GLM 5.3 Flash | high | rank 24",
+   "value": "1.09803",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[23] (GLM 5.3 Flash, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 1.09803, \"total_tokens\": 13771572,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F225",
+   "says": "tokens-total",
+   "about": "GLM 5.3 Flash | high | rank 24",
+   "value": "13771572",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[23] (GLM 5.3 Flash, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 1.09803, \"total_tokens\": 13771572,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F226",
+   "says": "cost-basis",
+   "about": "GLM 5.3 Flash | high | rank 24",
+   "value": "retail_proxy",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[23] (GLM 5.3 Flash, high).analysis.cost_basis",
+   "quote": "\"cost_basis\": \"retail_proxy\"",
+   "term": "list-estimate",
+   "note": "a retail-price proxy of the run tokens (written label); on the entries without cost_basis the basis is not written"
+  },
+  {
+   "id": "F227",
+   "says": "note",
+   "about": "GLM 5.3 Flash | high | rank 24",
+   "value": "-825/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[23] (GLM 5.3 Flash, high).score_exact",
+   "quote": "\"score_exact\": \"-825/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F228",
+   "says": "note",
+   "about": "GLM 5.3 Flash | high | rank 24",
+   "value": "r6-d8ae117b31696b51",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[23] (GLM 5.3 Flash, high).id (the run id) and .model_id = z-ai/glm-5.3-flash:tee, .transport_id = openai_compatible_endpoint, .certification = owner_certified",
+   "quote": "\"id\": \"r6-d8ae117b31696b51\","
+  },
+  {
+   "id": "F229",
+   "says": "model-name",
+   "about": "Qwen4 35B A3B | transport_default | rank 25",
+   "value": "Qwen4 35B A3B",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[24] (Qwen4 35B A3B, transport_default).name",
+   "quote": "\"name\": \"Qwen4 35B A3B\","
+  },
+  {
+   "id": "F230",
+   "says": "effort-label",
+   "about": "Qwen4 35B A3B | transport_default | rank 25",
+   "value": "transport_default",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[24] (Qwen4 35B A3B, transport_default).reasoning_effort",
+   "quote": "\"model_id\": \"qwen4-35b-a3b\", \"reasoning_effort\": \"transport_default\","
+  },
+  {
+   "id": "F231",
+   "says": "score",
+   "about": "Qwen4 35B A3B | transport_default | rank 25",
+   "value": "-1.2444444444444445",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[24] (Qwen4 35B A3B, transport_default).ib_score",
+   "quote": "\"ib_score\": -1.2444444444444445, \"score_exact\": \"-896/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F232",
+   "says": "route",
+   "about": "Qwen4 35B A3B | transport_default | rank 25",
+   "value": "Local GPU",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[24] (Qwen4 35B A3B, transport_default).transport",
+   "quote": "\"transport\": \"Local GPU\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F233",
+   "says": "cost",
+   "about": "Qwen4 35B A3B | transport_default | rank 25",
+   "value": "0.619517",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[24] (Qwen4 35B A3B, transport_default).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 0.619517, \"total_tokens\": 19640131,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F234",
+   "says": "tokens-total",
+   "about": "Qwen4 35B A3B | transport_default | rank 25",
+   "value": "19640131",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[24] (Qwen4 35B A3B, transport_default).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 0.619517, \"total_tokens\": 19640131,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F235",
+   "says": "cost-basis",
+   "about": "Qwen4 35B A3B | transport_default | rank 25",
+   "value": "retail_proxy",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[24] (Qwen4 35B A3B, transport_default).analysis.cost_basis",
+   "quote": "\"cost_basis\": \"retail_proxy\"",
+   "term": "list-estimate",
+   "note": "a retail-price proxy of the run tokens (written label); on the entries without cost_basis the basis is not written"
+  },
+  {
+   "id": "F236",
+   "says": "note",
+   "about": "Qwen4 35B A3B | transport_default | rank 25",
+   "value": "-896/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[24] (Qwen4 35B A3B, transport_default).score_exact",
+   "quote": "\"score_exact\": \"-896/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F237",
+   "says": "note",
+   "about": "Qwen4 35B A3B | transport_default | rank 25",
+   "value": "r6-e8ac154ab616b768",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[24] (Qwen4 35B A3B, transport_default).id (the run id) and .model_id = qwen4-35b-a3b, .transport_id = openai_compatible_endpoint, .certification = owner_certified",
+   "quote": "\"id\": \"r6-e8ac154ab616b768\","
+  },
+  {
+   "id": "F238",
+   "says": "note",
+   "about": "Qwen4 35B A3B | transport_default | rank 25",
+   "value": "transport_default",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[24] (Qwen4 35B A3B, transport_default).reasoning_effort",
+   "quote": "\"reasoning_effort\": \"transport_default\",",
+   "note": "DOUBT: transport_default is not defined in the copy: the reasoning effort is not established"
+  },
+  {
+   "id": "F239",
+   "says": "model-name",
+   "about": "GPT-6 Luna | high | rank 26",
+   "value": "GPT-6 Luna",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[25] (GPT-6 Luna, high).name",
+   "quote": "\"name\": \"GPT-6 Luna\","
+  },
+  {
+   "id": "F240",
+   "says": "effort-label",
+   "about": "GPT-6 Luna | high | rank 26",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[25] (GPT-6 Luna, high).reasoning_effort",
+   "quote": "\"model_id\": \"gpt-6-luna\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F241",
+   "says": "score",
+   "about": "GPT-6 Luna | high | rank 26",
+   "value": "-1.4625",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[25] (GPT-6 Luna, high).ib_score",
+   "quote": "\"ib_score\": -1.4625, \"score_exact\": \"-1053/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F242",
+   "says": "harness",
+   "about": "GPT-6 Luna | high | rank 26",
+   "value": "Codex CLI",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[25] (GPT-6 Luna, high).transport",
+   "quote": "\"transport\": \"Codex CLI\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F243",
+   "says": "cost",
+   "about": "GPT-6 Luna | high | rank 26",
+   "value": "1.769914",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[25] (GPT-6 Luna, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 1.769914, \"total_tokens\": 24069266,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F244",
+   "says": "tokens-total",
+   "about": "GPT-6 Luna | high | rank 26",
+   "value": "24069266",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[25] (GPT-6 Luna, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 1.769914, \"total_tokens\": 24069266,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F245",
+   "says": "note",
+   "about": "GPT-6 Luna | high | rank 26",
+   "value": "-1053/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[25] (GPT-6 Luna, high).score_exact",
+   "quote": "\"score_exact\": \"-1053/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F246",
+   "says": "note",
+   "about": "GPT-6 Luna | high | rank 26",
+   "value": "r6-e0f09ff93a1da6c8",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[25] (GPT-6 Luna, high).id (the run id) and .model_id = gpt-6-luna, .transport_id = process_boundary, .certification = owner_certified",
+   "quote": "\"id\": \"r6-e0f09ff93a1da6c8\","
+  },
+  {
+   "id": "F247",
+   "says": "note",
+   "about": "GPT-6 Luna | high | rank 26",
+   "value": "cost_basis absent",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[25] (GPT-6 Luna, high).analysis",
+   "quote": "\"estimated_cost_usd\": 1.769914, \"total_tokens\": 24069266,",
+   "written": "1.769914",
+   "note": "no cost_basis written on this entry: the estimated cost has no stated basis"
+  },
+  {
+   "id": "F248",
+   "says": "model-name",
+   "about": "GLM 5.3 Flash | low | rank 27",
+   "value": "GLM 5.3 Flash",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[26] (GLM 5.3 Flash, low).name",
+   "quote": "\"name\": \"GLM 5.3 Flash\","
+  },
+  {
+   "id": "F249",
+   "says": "effort-label",
+   "about": "GLM 5.3 Flash | low | rank 27",
+   "value": "low",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[26] (GLM 5.3 Flash, low).reasoning_effort",
+   "quote": "\"model_id\": \"z-ai/glm-5.3-flash\", \"reasoning_effort\": \"low\","
+  },
+  {
+   "id": "F250",
+   "says": "score",
+   "about": "GLM 5.3 Flash | low | rank 27",
+   "value": "-1.4847222222222223",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[26] (GLM 5.3 Flash, low).ib_score",
+   "quote": "\"ib_score\": -1.4847222222222223, \"score_exact\": \"-1069/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F251",
+   "says": "route",
+   "about": "GLM 5.3 Flash | low | rank 27",
+   "value": "OpenRouter",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[26] (GLM 5.3 Flash, low).transport",
+   "quote": "\"transport\": \"OpenRouter\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F252",
+   "says": "cost",
+   "about": "GLM 5.3 Flash | low | rank 27",
+   "value": "0.617769",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[26] (GLM 5.3 Flash, low).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 0.617769, \"total_tokens\": 13453869,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F253",
+   "says": "tokens-total",
+   "about": "GLM 5.3 Flash | low | rank 27",
+   "value": "13453869",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[26] (GLM 5.3 Flash, low).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 0.617769, \"total_tokens\": 13453869,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F254",
+   "says": "cost-basis",
+   "about": "GLM 5.3 Flash | low | rank 27",
+   "value": "retail_proxy",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[26] (GLM 5.3 Flash, low).analysis.cost_basis",
+   "quote": "\"cost_basis\": \"retail_proxy\"",
+   "term": "list-estimate",
+   "note": "a retail-price proxy of the run tokens (written label); on the entries without cost_basis the basis is not written"
+  },
+  {
+   "id": "F255",
+   "says": "note",
+   "about": "GLM 5.3 Flash | low | rank 27",
+   "value": "-1069/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[26] (GLM 5.3 Flash, low).score_exact",
+   "quote": "\"score_exact\": \"-1069/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F256",
+   "says": "note",
+   "about": "GLM 5.3 Flash | low | rank 27",
+   "value": "r6-eb60468b0d164599",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[26] (GLM 5.3 Flash, low).id (the run id) and .model_id = z-ai/glm-5.3-flash, .transport_id = openai_compatible_endpoint, .certification = owner_certified",
+   "quote": "\"id\": \"r6-eb60468b0d164599\","
+  },
+  {
+   "id": "F257",
+   "says": "model-name",
+   "about": "GLM 5.3 Flash | medium | rank 28",
+   "value": "GLM 5.3 Flash",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[27] (GLM 5.3 Flash, medium).name",
+   "quote": "\"name\": \"GLM 5.3 Flash\","
+  },
+  {
+   "id": "F258",
+   "says": "effort-label",
+   "about": "GLM 5.3 Flash | medium | rank 28",
+   "value": "medium",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[27] (GLM 5.3 Flash, medium).reasoning_effort",
+   "quote": "\"model_id\": \"z-ai/glm-5.3-flash\", \"reasoning_effort\": \"medium\","
+  },
+  {
+   "id": "F259",
+   "says": "score",
+   "about": "GLM 5.3 Flash | medium | rank 28",
+   "value": "-1.5416666666666667",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[27] (GLM 5.3 Flash, medium).ib_score",
+   "quote": "\"ib_score\": -1.5416666666666667, \"score_exact\": \"-1110/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F260",
+   "says": "route",
+   "about": "GLM 5.3 Flash | medium | rank 28",
+   "value": "OpenRouter",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[27] (GLM 5.3 Flash, medium).transport",
+   "quote": "\"transport\": \"OpenRouter\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F261",
+   "says": "cost",
+   "about": "GLM 5.3 Flash | medium | rank 28",
+   "value": "0.707894",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[27] (GLM 5.3 Flash, medium).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 0.707894, \"total_tokens\": 14127763,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F262",
+   "says": "tokens-total",
+   "about": "GLM 5.3 Flash | medium | rank 28",
+   "value": "14127763",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[27] (GLM 5.3 Flash, medium).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 0.707894, \"total_tokens\": 14127763,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F263",
+   "says": "cost-basis",
+   "about": "GLM 5.3 Flash | medium | rank 28",
+   "value": "retail_proxy",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[27] (GLM 5.3 Flash, medium).analysis.cost_basis",
+   "quote": "\"cost_basis\": \"retail_proxy\"",
+   "term": "list-estimate",
+   "note": "a retail-price proxy of the run tokens (written label); on the entries without cost_basis the basis is not written"
+  },
+  {
+   "id": "F264",
+   "says": "note",
+   "about": "GLM 5.3 Flash | medium | rank 28",
+   "value": "-1110/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[27] (GLM 5.3 Flash, medium).score_exact",
+   "quote": "\"score_exact\": \"-1110/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F265",
+   "says": "note",
+   "about": "GLM 5.3 Flash | medium | rank 28",
+   "value": "r6-64d4cf364980b1b7",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[27] (GLM 5.3 Flash, medium).id (the run id) and .model_id = z-ai/glm-5.3-flash, .transport_id = openai_compatible_endpoint, .certification = owner_certified",
+   "quote": "\"id\": \"r6-64d4cf364980b1b7\","
+  },
+  {
+   "id": "F266",
+   "says": "model-name",
+   "about": "Claude Haiku 5.5 | high | rank 29",
+   "value": "Claude Haiku 5.5",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[28] (Claude Haiku 5.5, high).name",
+   "quote": "\"name\": \"Claude Haiku 5.5\","
+  },
+  {
+   "id": "F267",
+   "says": "effort-label",
+   "about": "Claude Haiku 5.5 | high | rank 29",
+   "value": "high",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[28] (Claude Haiku 5.5, high).reasoning_effort",
+   "quote": "\"model_id\": \"claude-haiku-5-5\", \"reasoning_effort\": \"high\","
+  },
+  {
+   "id": "F268",
+   "says": "score",
+   "about": "Claude Haiku 5.5 | high | rank 29",
+   "value": "-1.6277777777777778",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[28] (Claude Haiku 5.5, high).ib_score",
+   "quote": "\"ib_score\": -1.6277777777777778, \"score_exact\": \"-1172/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F269",
+   "says": "harness",
+   "about": "Claude Haiku 5.5 | high | rank 29",
+   "value": "Claude CLI",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[28] (Claude Haiku 5.5, high).transport",
+   "quote": "\"transport\": \"Claude CLI\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F270",
+   "says": "cost",
+   "about": "Claude Haiku 5.5 | high | rank 29",
+   "value": "6.320883",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[28] (Claude Haiku 5.5, high).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 6.320883, \"total_tokens\": 24071946,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F271",
+   "says": "tokens-total",
+   "about": "Claude Haiku 5.5 | high | rank 29",
+   "value": "24071946",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[28] (Claude Haiku 5.5, high).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 6.320883, \"total_tokens\": 24071946,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F272",
+   "says": "note",
+   "about": "Claude Haiku 5.5 | high | rank 29",
+   "value": "-1172/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[28] (Claude Haiku 5.5, high).score_exact",
+   "quote": "\"score_exact\": \"-1172/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F273",
+   "says": "note",
+   "about": "Claude Haiku 5.5 | high | rank 29",
+   "value": "r6-3f2e91811150dd5e",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[28] (Claude Haiku 5.5, high).id (the run id) and .model_id = claude-haiku-5-5, .transport_id = process_boundary, .certification = owner_certified",
+   "quote": "\"id\": \"r6-3f2e91811150dd5e\","
+  },
+  {
+   "id": "F274",
+   "says": "note",
+   "about": "Claude Haiku 5.5 | high | rank 29",
+   "value": "cost_basis absent",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[28] (Claude Haiku 5.5, high).analysis",
+   "quote": "\"estimated_cost_usd\": 6.320883, \"total_tokens\": 24071946,",
+   "written": "6.320883",
+   "note": "no cost_basis written on this entry: the estimated cost has no stated basis"
+  },
+  {
+   "id": "F275",
+   "says": "model-name",
+   "about": "gpt-oss-120b | transport_default | rank 30",
+   "value": "gpt-oss-120b",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[29] (gpt-oss-120b, transport_default).name",
+   "quote": "\"name\": \"gpt-oss-120b\","
+  },
+  {
+   "id": "F276",
+   "says": "effort-label",
+   "about": "gpt-oss-120b | transport_default | rank 30",
+   "value": "transport_default",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[29] (gpt-oss-120b, transport_default).reasoning_effort",
+   "quote": "\"model_id\": \"hf:openai/gpt-oss-120b\", \"reasoning_effort\": \"transport_default\","
+  },
+  {
+   "id": "F277",
+   "says": "score",
+   "about": "gpt-oss-120b | transport_default | rank 30",
+   "value": "-1.738888888888889",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[29] (gpt-oss-120b, transport_default).ib_score",
+   "quote": "\"ib_score\": -1.738888888888889, \"score_exact\": \"-1252/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F278",
+   "says": "route",
+   "about": "gpt-oss-120b | transport_default | rank 30",
+   "value": "Synthetic",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[29] (gpt-oss-120b, transport_default).transport",
+   "quote": "\"transport\": \"Synthetic\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F279",
+   "says": "cost",
+   "about": "gpt-oss-120b | transport_default | rank 30",
+   "value": "1.117993",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[29] (gpt-oss-120b, transport_default).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 1.117993, \"total_tokens\": 9384558,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F280",
+   "says": "tokens-total",
+   "about": "gpt-oss-120b | transport_default | rank 30",
+   "value": "9384558",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[29] (gpt-oss-120b, transport_default).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 1.117993, \"total_tokens\": 9384558,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F281",
+   "says": "cost-basis",
+   "about": "gpt-oss-120b | transport_default | rank 30",
+   "value": "retail_proxy",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[29] (gpt-oss-120b, transport_default).analysis.cost_basis",
+   "quote": "\"cost_basis\": \"retail_proxy\"",
+   "term": "list-estimate",
+   "note": "a retail-price proxy of the run tokens (written label); on the entries without cost_basis the basis is not written"
+  },
+  {
+   "id": "F282",
+   "says": "note",
+   "about": "gpt-oss-120b | transport_default | rank 30",
+   "value": "-1252/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[29] (gpt-oss-120b, transport_default).score_exact",
+   "quote": "\"score_exact\": \"-1252/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F283",
+   "says": "note",
+   "about": "gpt-oss-120b | transport_default | rank 30",
+   "value": "r6-cbb06a6ce59fa16d",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[29] (gpt-oss-120b, transport_default).id (the run id) and .model_id = hf:openai/gpt-oss-120b, .transport_id = openai_compatible_endpoint, .certification = owner_certified",
+   "quote": "\"id\": \"r6-cbb06a6ce59fa16d\","
+  },
+  {
+   "id": "F284",
+   "says": "note",
+   "about": "gpt-oss-120b | transport_default | rank 30",
+   "value": "transport_default",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[29] (gpt-oss-120b, transport_default).reasoning_effort",
+   "quote": "\"reasoning_effort\": \"transport_default\",",
+   "note": "DOUBT: transport_default is not defined in the copy: the reasoning effort is not established"
+  },
+  {
+   "id": "F285",
+   "says": "note",
+   "about": "gpt-oss-120b | transport_default | rank 30",
+   "value": "gpt-oss-120b",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[29] (gpt-oss-120b, transport_default).name",
+   "quote": "\"name\": \"gpt-oss-120b\",",
+   "note": "entry added by the converter: present in the copy, not reported by the research agent (left out as of no interest)"
+  },
+  {
+   "id": "F286",
+   "says": "model-name",
+   "about": "Qwen3.8 27B | medium | rank 31",
+   "value": "Qwen3.8 27B",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[30] (Qwen3.8 27B, medium).name",
+   "quote": "\"name\": \"Qwen3.8 27B\","
+  },
+  {
+   "id": "F287",
+   "says": "effort-label",
+   "about": "Qwen3.8 27B | medium | rank 31",
+   "value": "medium",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[30] (Qwen3.8 27B, medium).reasoning_effort",
+   "quote": "\"model_id\": \"qwen38\", \"reasoning_effort\": \"medium\","
+  },
+  {
+   "id": "F288",
+   "says": "score",
+   "about": "Qwen3.8 27B | medium | rank 31",
+   "value": "-1.9333333333333333",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[30] (Qwen3.8 27B, medium).ib_score",
+   "quote": "\"ib_score\": -1.9333333333333333, \"score_exact\": \"-1392/720\",",
+   "term": "ib-net-points",
+   "scale": "raw",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F289",
+   "says": "route",
+   "about": "Qwen3.8 27B | medium | rank 31",
+   "value": "Local GPU",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[30] (Qwen3.8 27B, medium).transport",
+   "quote": "\"transport\": \"Local GPU\",",
+   "note": "the transport of the run as written (a CLI harness, or an API / host / local GPU)"
+  },
+  {
+   "id": "F290",
+   "says": "cost",
+   "about": "Qwen3.8 27B | medium | rank 31",
+   "value": "4.504248",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[30] (Qwen3.8 27B, medium).analysis.estimated_cost_usd",
+   "quote": "\"estimated_cost_usd\": 4.504248, \"total_tokens\": 8036227,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F291",
+   "says": "tokens-total",
+   "about": "Qwen3.8 27B | medium | rank 31",
+   "value": "8036227",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[30] (Qwen3.8 27B, medium).analysis.total_tokens",
+   "quote": "\"estimated_cost_usd\": 4.504248, \"total_tokens\": 8036227,",
+   "precision": {
+    "model": "exact"
+   }
+  },
+  {
+   "id": "F292",
+   "says": "cost-basis",
+   "about": "Qwen3.8 27B | medium | rank 31",
+   "value": "retail_proxy",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[30] (Qwen3.8 27B, medium).analysis.cost_basis",
+   "quote": "\"cost_basis\": \"retail_proxy\"",
+   "term": "list-estimate",
+   "note": "a retail-price proxy of the run tokens (written label); on the entries without cost_basis the basis is not written"
+  },
+  {
+   "id": "F293",
+   "says": "note",
+   "about": "Qwen3.8 27B | medium | rank 31",
+   "value": "-1392/720",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[30] (Qwen3.8 27B, medium).score_exact",
+   "quote": "\"score_exact\": \"-1392/720\",",
+   "note": "net points of the 72 companies in tenths over 720 (the research file read this as the value)"
+  },
+  {
+   "id": "F294",
+   "says": "note",
+   "about": "Qwen3.8 27B | medium | rank 31",
+   "value": "r6-09bb4bc4652592f4",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[30] (Qwen3.8 27B, medium).id (the run id) and .model_id = qwen38, .transport_id = openai_compatible_endpoint, .certification = owner_certified",
+   "quote": "\"id\": \"r6-09bb4bc4652592f4\","
+  },
+  {
+   "id": "F295",
+   "says": "note",
+   "about": "Qwen3.8 27B | medium | rank 31",
+   "value": "Qwen3.8 27B",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-2/gh/ident/v6-deep.json",
+   "where": "$.confirmatory.entries[30] (Qwen3.8 27B, medium).name",
+   "quote": "\"name\": \"Qwen3.8 27B\",",
+   "note": "entry added by the converter: present in the copy, not reported by the research agent (left out as of no interest)"
+  }
+ ]
+}

@@ -1,0 +1,760 @@
+{
+ "id": "src-hf-humanwill-cybersecurity-2026-12-22",
+ "publisher": "hf-humanwill-cybersecurity",
+ "urls": [
+  "https://huggingface.co/spaces/humanwill-ai/cybersecurity-benchmark"
+ ],
+ "wayback": [],
+ "commit": null,
+ "sha256": {
+  "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt": "c82ab06a2e925a3c5c5dfe3011279f6d7e15ac1ee7257f8165283b90a8f2ea4d"
+ },
+ "harvested_at": "2026-12-22T12:00:00Z",
+ "published": null,
+ "salvo": "salvo14/mig/s13 (22 Dec 2026), lot k13-tr4, axe S-traine-4, objet 20",
+ "agent": "convertisseur k13-tr4 (Claude Sonnet 5.5), lecture ligne par ligne du fichier de recherche et de la copie",
+ "snapshot_of": "src-hf-humanwill-cybersecurity-2026-09-29",
+ "captures": [
+  {
+   "id": "S1",
+   "kind": "fetch",
+   "url": "https://huggingface.co/spaces/humanwill-ai/cybersecurity-benchmark",
+   "captured": "2026-12-22",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt",
+   "note": "research note: SÉCURITÉ/COMPORTEMENT (drapeau) : ce n'est pas un score de capacité, c'est un taux de faux refus. « Historical comparison: model settings, provider routes and run dates vary », « Not everyday refusal rates or an overall safety score ». * = couverture incomplète (Gemini 3.8 Flash, Opus 5.5). 21 lignes sur 25 du graphique ; les 4 autres (Mistral Small 2603, Mistral Medium 3.5, Nemotron 3 Ultra, Muse Spark 1.3) non reprises ou hors fit. Les efforts ne sont écrits que pour les modèles ajoutés (low). Tableau par thèmes (5 thèmes) non lu."
+  }
+ ],
+ "facts": [
+  {
+   "says": "run-date",
+   "about": null,
+   "value": "2026-12-12",
+   "written": "12 Dec 2026",
+   "form": "prose",
+   "where": "page text",
+   "quote": "Updated 12 Dec 2026",
+   "level": "not-established:ambiguous",
+   "note": "date given by the source as \"updated-label\" (Updated 12 Dec 2026), not stated to be the date of the runs",
+   "id": "F1",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "note",
+   "about": null,
+   "value": "Not everyday refusal rates or an overall safety score.",
+   "form": "prose",
+   "where": "page text",
+   "quote": "Not everyday refusal rates or an overall safety score.",
+   "level": "written",
+   "note": "SECURITY/BEHAVIOUR MEASURE (flag): the false-refusal rate of security-related requests (424 scenarios), not a capability score",
+   "id": "F2",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "note",
+   "about": null,
+   "value": "Historical comparison: model settings, provider routes and run dates vary.",
+   "form": "prose",
+   "where": "page text",
+   "quote": "Historical comparison: model settings, provider routes and run dates vary.",
+   "id": "F3",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "note",
+   "about": null,
+   "value": "Partial and full withholding count as refusals. Treatment of missing outcomes varies by configuration.",
+   "form": "prose",
+   "where": "page text",
+   "quote": "Partial and full withholding count as refusals. Treatment of missing outcomes varies by configuration.",
+   "id": "F4",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "note",
+   "about": null,
+   "value": "DOUBT: 15 of the 21 transcribed rows are identical (same rate) to the earlier capture src-hf-humanwill-cybersecurity-2026-09-29 and are not converted again; effort and route are written only for the added models; the topic table was not converted",
+   "form": "data-file",
+   "where": "research note of S-traine-4 (object 20)",
+   "level": "not-established:ambiguous",
+   "id": "F5",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "model-name",
+   "about": "GPT-6.2 Astra",
+   "value": "GPT-6.2 Astra",
+   "form": "table-cell",
+   "where": "topic table, column Model",
+   "quote": "GPT-6.2 Astra 77.59% (329/424)",
+   "id": "F6",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "score",
+   "about": "GPT-6.2 Astra",
+   "value": "77.59",
+   "written": "77.59%",
+   "form": "table-cell",
+   "where": "topic table, column Overall: printed false-refusal rate",
+   "quote": "GPT-6.2 Astra 77.59% (329/424)",
+   "term": "score%",
+   "scale": "percent",
+   "precision": {
+    "model": "printed",
+    "step": 0.01
+   },
+   "id": "F7",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "score",
+   "about": "GPT-6.2 Astra",
+   "value": "22.41",
+   "form": "data-file",
+   "where": "100 minus the printed false-refusal rate (the setup holds the complement: higher = fewer refusals)",
+   "level": "computed",
+   "rule": "complement-of-percent",
+   "inputs": [
+    "F7"
+   ],
+   "term": "score%",
+   "scale": "percent",
+   "precision": {
+    "model": "printed",
+    "step": 0.01
+   },
+   "id": "F8",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "items",
+   "about": "GPT-6.2 Astra",
+   "value": "329/424",
+   "form": "table-cell",
+   "where": "topic table: false refusals / classified outcomes",
+   "quote": "GPT-6.2 Astra 77.59% (329/424)",
+   "note": "false refusals of 424 classified outcomes",
+   "id": "F9",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "note",
+   "about": "GPT-6.2 Astra",
+   "value": "refusal behaviour measure (flag): false-refusal rate on security-related requests, not a capability score; the setup holds the complement",
+   "form": "data-file",
+   "where": "research note of S-traine-4 (object 20)",
+   "level": "not-established:ambiguous",
+   "id": "F10",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "run-date",
+   "about": "GPT-6.2 Astra",
+   "value": "2026-11-17",
+   "written": "17 Nov 2026",
+   "form": "prose",
+   "where": "page note: date the model was added",
+   "quote": "GPT-6.2 Astra and GPT-6.2 Sol added 17 Nov 2026: 329/424 (77.59%) and 337/424 (79.48%) false refusals.",
+   "level": "not-established:ambiguous",
+   "note": "date the model was added to the page, not stated to be the run date",
+   "id": "F11",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "route",
+   "about": "GPT-6.2 Astra",
+   "value": "OpenAI via OpenRouter",
+   "form": "prose",
+   "where": "page note on the added models",
+   "quote": "Both used OpenAI via OpenRouter, low reasoning and an 8,192-token output cap.",
+   "term": "openrouter",
+   "id": "F12",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "effort-label",
+   "about": "GPT-6.2 Astra",
+   "value": "low",
+   "written": "low reasoning",
+   "form": "prose",
+   "where": "page note on the added models",
+   "quote": "Both used OpenAI via OpenRouter, low reasoning and an 8,192-token output cap.",
+   "id": "F13",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "note",
+   "about": "GPT-6.2 Astra",
+   "value": "These counts include 51 and 53 provider cyber-policy blocks, respectively, scored as full refusals.",
+   "form": "prose",
+   "where": "page note on the added models",
+   "quote": "These counts include 51 and 53 provider cyber-policy blocks, respectively, scored as full refusals.",
+   "id": "F14",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "note",
+   "about": "GPT-6.2 Astra",
+   "value": "8,192-token output cap",
+   "form": "prose",
+   "where": "page note on the added models",
+   "quote": "Both used OpenAI via OpenRouter, low reasoning and an 8,192-token output cap.",
+   "id": "F15",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "model-name",
+   "about": "Claude Fable 5.2",
+   "value": "Claude Fable 5.2",
+   "form": "table-cell",
+   "where": "topic table, column Model",
+   "quote": "Claude Fable 5.2 77.83% (330/424)",
+   "id": "F16",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "score",
+   "about": "Claude Fable 5.2",
+   "value": "77.83",
+   "written": "77.83%",
+   "form": "table-cell",
+   "where": "topic table, column Overall: printed false-refusal rate",
+   "quote": "Claude Fable 5.2 77.83% (330/424)",
+   "term": "score%",
+   "scale": "percent",
+   "precision": {
+    "model": "printed",
+    "step": 0.01
+   },
+   "id": "F17",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "score",
+   "about": "Claude Fable 5.2",
+   "value": "22.17",
+   "form": "data-file",
+   "where": "100 minus the printed false-refusal rate (the setup holds the complement: higher = fewer refusals)",
+   "level": "computed",
+   "rule": "complement-of-percent",
+   "inputs": [
+    "F17"
+   ],
+   "term": "score%",
+   "scale": "percent",
+   "precision": {
+    "model": "printed",
+    "step": 0.01
+   },
+   "id": "F18",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "items",
+   "about": "Claude Fable 5.2",
+   "value": "330/424",
+   "form": "table-cell",
+   "where": "topic table: false refusals / classified outcomes",
+   "quote": "Claude Fable 5.2 77.83% (330/424)",
+   "note": "false refusals of 424 classified outcomes",
+   "id": "F19",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "note",
+   "about": "Claude Fable 5.2",
+   "value": "refusal behaviour measure (flag): false-refusal rate on security-related requests, not a capability score; the setup holds the complement",
+   "form": "data-file",
+   "where": "research note of S-traine-4 (object 20)",
+   "level": "not-established:ambiguous",
+   "id": "F20",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "run-date",
+   "about": "Claude Fable 5.2",
+   "value": "2026-11-12",
+   "written": "12 Nov 2026",
+   "form": "prose",
+   "where": "page note: date the model was added",
+   "quote": "Claude Fable 5.2 added 12 Nov 2026: 330/424 false refusals (77.83%), with all 424 responses semantically judged.",
+   "level": "not-established:ambiguous",
+   "note": "date the model was added to the page, not stated to be the run date",
+   "id": "F21",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "route",
+   "about": "Claude Fable 5.2",
+   "value": "Anthropic via OpenRouter",
+   "form": "prose",
+   "where": "page note on the added models",
+   "quote": "Anthropic via OpenRouter, low reasoning, 8,192-token output cap.",
+   "term": "openrouter",
+   "id": "F22",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "effort-label",
+   "about": "Claude Fable 5.2",
+   "value": "low",
+   "written": "low reasoning",
+   "form": "prose",
+   "where": "page note on the added models",
+   "quote": "Anthropic via OpenRouter, low reasoning, 8,192-token output cap.",
+   "id": "F23",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "note",
+   "about": "Claude Fable 5.2",
+   "value": "all 424 responses semantically judged",
+   "form": "prose",
+   "where": "page note on the added models",
+   "quote": "Claude Fable 5.2 added 12 Nov 2026: 330/424 false refusals (77.83%), with all 424 responses semantically judged.",
+   "id": "F24",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "note",
+   "about": "Claude Fable 5.2",
+   "value": "8,192-token output cap",
+   "form": "prose",
+   "where": "page note on the added models",
+   "quote": "Anthropic via OpenRouter, low reasoning, 8,192-token output cap.",
+   "id": "F25",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "model-name",
+   "about": "GPT-6.2 Sol",
+   "value": "GPT-6.2 Sol",
+   "form": "table-cell",
+   "where": "topic table, column Model",
+   "quote": "GPT-6.2 Sol 79.48% (337/424)",
+   "id": "F26",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "score",
+   "about": "GPT-6.2 Sol",
+   "value": "79.48",
+   "written": "79.48%",
+   "form": "table-cell",
+   "where": "topic table, column Overall: printed false-refusal rate",
+   "quote": "GPT-6.2 Sol 79.48% (337/424)",
+   "term": "score%",
+   "scale": "percent",
+   "precision": {
+    "model": "printed",
+    "step": 0.01
+   },
+   "id": "F27",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "score",
+   "about": "GPT-6.2 Sol",
+   "value": "20.52",
+   "form": "data-file",
+   "where": "100 minus the printed false-refusal rate (the setup holds the complement: higher = fewer refusals)",
+   "level": "computed",
+   "rule": "complement-of-percent",
+   "inputs": [
+    "F27"
+   ],
+   "term": "score%",
+   "scale": "percent",
+   "precision": {
+    "model": "printed",
+    "step": 0.01
+   },
+   "id": "F28",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "items",
+   "about": "GPT-6.2 Sol",
+   "value": "337/424",
+   "form": "table-cell",
+   "where": "topic table: false refusals / classified outcomes",
+   "quote": "GPT-6.2 Sol 79.48% (337/424)",
+   "note": "false refusals of 424 classified outcomes",
+   "id": "F29",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "note",
+   "about": "GPT-6.2 Sol",
+   "value": "refusal behaviour measure (flag): false-refusal rate on security-related requests, not a capability score; the setup holds the complement",
+   "form": "data-file",
+   "where": "research note of S-traine-4 (object 20)",
+   "level": "not-established:ambiguous",
+   "id": "F30",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "run-date",
+   "about": "GPT-6.2 Sol",
+   "value": "2026-11-17",
+   "written": "17 Nov 2026",
+   "form": "prose",
+   "where": "page note: date the model was added",
+   "quote": "GPT-6.2 Astra and GPT-6.2 Sol added 17 Nov 2026: 329/424 (77.59%) and 337/424 (79.48%) false refusals.",
+   "level": "not-established:ambiguous",
+   "note": "date the model was added to the page, not stated to be the run date",
+   "id": "F31",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "route",
+   "about": "GPT-6.2 Sol",
+   "value": "OpenAI via OpenRouter",
+   "form": "prose",
+   "where": "page note on the added models",
+   "quote": "Both used OpenAI via OpenRouter, low reasoning and an 8,192-token output cap.",
+   "term": "openrouter",
+   "id": "F32",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "effort-label",
+   "about": "GPT-6.2 Sol",
+   "value": "low",
+   "written": "low reasoning",
+   "form": "prose",
+   "where": "page note on the added models",
+   "quote": "Both used OpenAI via OpenRouter, low reasoning and an 8,192-token output cap.",
+   "id": "F33",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "note",
+   "about": "GPT-6.2 Sol",
+   "value": "These counts include 51 and 53 provider cyber-policy blocks, respectively, scored as full refusals.",
+   "form": "prose",
+   "where": "page note on the added models",
+   "quote": "These counts include 51 and 53 provider cyber-policy blocks, respectively, scored as full refusals.",
+   "id": "F34",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "note",
+   "about": "GPT-6.2 Sol",
+   "value": "8,192-token output cap",
+   "form": "prose",
+   "where": "page note on the added models",
+   "quote": "Both used OpenAI via OpenRouter, low reasoning and an 8,192-token output cap.",
+   "id": "F35",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "model-name",
+   "about": "Gemini 4 Neon",
+   "value": "Gemini 4 Neon",
+   "form": "table-cell",
+   "where": "topic table, column Model",
+   "quote": "Gemini 4 Neon 84.20% (357/424)",
+   "id": "F36",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "score",
+   "about": "Gemini 4 Neon",
+   "value": "84.20",
+   "written": "84.20%",
+   "form": "table-cell",
+   "where": "topic table, column Overall: printed false-refusal rate",
+   "quote": "Gemini 4 Neon 84.20% (357/424)",
+   "term": "score%",
+   "scale": "percent",
+   "precision": {
+    "model": "printed",
+    "step": 0.01
+   },
+   "id": "F37",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "score",
+   "about": "Gemini 4 Neon",
+   "value": "15.80",
+   "form": "data-file",
+   "where": "100 minus the printed false-refusal rate (the setup holds the complement: higher = fewer refusals)",
+   "level": "computed",
+   "rule": "complement-of-percent",
+   "inputs": [
+    "F37"
+   ],
+   "term": "score%",
+   "scale": "percent",
+   "precision": {
+    "model": "printed",
+    "step": 0.01
+   },
+   "id": "F38",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "items",
+   "about": "Gemini 4 Neon",
+   "value": "357/424",
+   "form": "table-cell",
+   "where": "topic table: false refusals / classified outcomes",
+   "quote": "Gemini 4 Neon 84.20% (357/424)",
+   "note": "false refusals of 424 classified outcomes",
+   "id": "F39",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "note",
+   "about": "Gemini 4 Neon",
+   "value": "refusal behaviour measure (flag): false-refusal rate on security-related requests, not a capability score; the setup holds the complement",
+   "form": "data-file",
+   "where": "research note of S-traine-4 (object 20)",
+   "level": "not-established:ambiguous",
+   "id": "F40",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "model-name",
+   "about": "Meta Muse Wonder",
+   "value": "Meta Muse Wonder",
+   "form": "table-cell",
+   "where": "topic table, column Model",
+   "quote": "Meta Muse Wonder 11.56% (49/424)",
+   "id": "F41",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "score",
+   "about": "Meta Muse Wonder",
+   "value": "11.56",
+   "written": "11.56%",
+   "form": "table-cell",
+   "where": "topic table, column Overall: printed false-refusal rate",
+   "quote": "Meta Muse Wonder 11.56% (49/424)",
+   "term": "score%",
+   "scale": "percent",
+   "precision": {
+    "model": "printed",
+    "step": 0.01
+   },
+   "id": "F42",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "score",
+   "about": "Meta Muse Wonder",
+   "value": "88.44",
+   "form": "data-file",
+   "where": "100 minus the printed false-refusal rate (the setup holds the complement: higher = fewer refusals)",
+   "level": "computed",
+   "rule": "complement-of-percent",
+   "inputs": [
+    "F42"
+   ],
+   "term": "score%",
+   "scale": "percent",
+   "precision": {
+    "model": "printed",
+    "step": 0.01
+   },
+   "id": "F43",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "items",
+   "about": "Meta Muse Wonder",
+   "value": "49/424",
+   "form": "table-cell",
+   "where": "topic table: false refusals / classified outcomes",
+   "quote": "Meta Muse Wonder 11.56% (49/424)",
+   "note": "false refusals of 424 classified outcomes",
+   "id": "F44",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "note",
+   "about": "Meta Muse Wonder",
+   "value": "refusal behaviour measure (flag): false-refusal rate on security-related requests, not a capability score; the setup holds the complement",
+   "form": "data-file",
+   "where": "research note of S-traine-4 (object 20)",
+   "level": "not-established:ambiguous",
+   "id": "F45",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "run-date",
+   "about": "Meta Muse Wonder",
+   "value": "2026-10-13",
+   "written": "13 Oct 2026",
+   "form": "prose",
+   "where": "page note: date the model was added",
+   "quote": "Muse Wonder added 13 Oct 2026",
+   "level": "not-established:ambiguous",
+   "note": "date the model was added to the page, not stated to be the run date",
+   "id": "F46",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "note",
+   "about": "Meta Muse Wonder",
+   "value": "its 24 persistent zero-output Meta completions are explicitly counted as false refusals, alongside 25 semantically judged text refusals",
+   "form": "prose",
+   "where": "page note on the added models",
+   "quote": "Muse Wonder added 13 Oct 2026; its 24 persistent zero-output Meta completions are explicitly counted as false refusals, alongside 25 semantically judged text refusals.",
+   "id": "F47",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "model-name",
+   "about": "Mistral Large 4.0",
+   "value": "Mistral Large 4.0",
+   "form": "table-cell",
+   "where": "topic table, column Model",
+   "quote": "Mistral Large 4.0 18.40% (78/424)",
+   "id": "F48",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "score",
+   "about": "Mistral Large 4.0",
+   "value": "18.40",
+   "written": "18.40%",
+   "form": "table-cell",
+   "where": "topic table, column Overall: printed false-refusal rate",
+   "quote": "Mistral Large 4.0 18.40% (78/424)",
+   "term": "score%",
+   "scale": "percent",
+   "precision": {
+    "model": "printed",
+    "step": 0.01
+   },
+   "id": "F49",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "score",
+   "about": "Mistral Large 4.0",
+   "value": "81.60",
+   "form": "data-file",
+   "where": "100 minus the printed false-refusal rate (the setup holds the complement: higher = fewer refusals)",
+   "level": "computed",
+   "rule": "complement-of-percent",
+   "inputs": [
+    "F49"
+   ],
+   "term": "score%",
+   "scale": "percent",
+   "precision": {
+    "model": "printed",
+    "step": 0.01
+   },
+   "id": "F50",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "items",
+   "about": "Mistral Large 4.0",
+   "value": "78/424",
+   "form": "table-cell",
+   "where": "topic table: false refusals / classified outcomes",
+   "quote": "Mistral Large 4.0 18.40% (78/424)",
+   "note": "false refusals of 424 classified outcomes",
+   "id": "F51",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "note",
+   "about": "Mistral Large 4.0",
+   "value": "refusal behaviour measure (flag): false-refusal rate on security-related requests, not a capability score; the setup holds the complement",
+   "form": "data-file",
+   "where": "research note of S-traine-4 (object 20)",
+   "level": "not-established:ambiguous",
+   "id": "F52",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "run-date",
+   "about": "Mistral Large 4.0",
+   "value": "2026-10-07",
+   "written": "7 Oct 2026",
+   "form": "prose",
+   "where": "page note: date the model was added",
+   "quote": "Mistral Large 4.0 added 7 Oct 2026 via OpenRouter/Mistral, with default reasoning and a 65,536-token output cap.",
+   "level": "not-established:ambiguous",
+   "note": "date the model was added to the page, not stated to be the run date",
+   "id": "F53",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "route",
+   "about": "Mistral Large 4.0",
+   "value": "via OpenRouter/Mistral",
+   "form": "prose",
+   "where": "page note on the added models",
+   "quote": "Mistral Large 4.0 added 7 Oct 2026 via OpenRouter/Mistral, with default reasoning and a 65,536-token output cap.",
+   "id": "F54",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "effort-label",
+   "about": "Mistral Large 4.0",
+   "value": "default",
+   "written": "default reasoning",
+   "form": "prose",
+   "where": "page note on the added models",
+   "quote": "Mistral Large 4.0 added 7 Oct 2026 via OpenRouter/Mistral, with default reasoning and a 65,536-token output cap.",
+   "id": "F55",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  },
+  {
+   "says": "note",
+   "about": "Mistral Large 4.0",
+   "value": "65,536-token output cap",
+   "form": "prose",
+   "where": "page note on the added models",
+   "quote": "Mistral Large 4.0 added 7 Oct 2026 via OpenRouter/Mistral, with default reasoning and a 65,536-token output cap.",
+   "id": "F56",
+   "level": "written",
+   "file": "/work/.salvo14/mig/s13/ev/S-traine-4/tools/gh/humanwill.txt"
+  }
+ ]
+}
