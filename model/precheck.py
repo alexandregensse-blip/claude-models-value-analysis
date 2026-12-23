@@ -253,6 +253,18 @@ COINCIDENCES = [
                "returns run by its own harness (« gpt-6-luna | high | 50×1/50 | 4.00% », cost per return $0.01); the "
                "costs are printed to the cent, GPT-6 Luna's at its floor ($0.01, $0.03, $0.01), the scores unrelated "
                "(53.04 of 70 against 4 % correct returns)"),
+    dict(groups=("cursorbench40@cursorbench", "cursorbench41@cursorbench"),
+         couples=("haiku-5.5@low", "haiku-5.5@medium", "haiku-5.5@xhigh"),
+         proof="two task sets, two runs (integration 19 C2, 23 Dec 2026): CursorBench 4.1 is a new set of tasks (the board's "
+               "changelog, saved 22 Dec 2026: « Nov 18, 2026 Tasks CursorBench 4.1 Modified instruction following problems. "
+               "Increased agent time limit. »); 11 of the 14 shared couples have different costs, the 3 equal are Haiku 5.5 "
+               "low / medium / xhigh at the cent ($0.08, $0.17, $0.56) with different scores"),
+    dict(groups=("zapierab-1-5-3", "zapierab@zapier#automationbench 1.0.6"),
+         couples=("gpt-6-astra@high", "gpt-6-luna@high", "gpt-6-luna@low", "gpt-6-luna@medium"),
+         proof="two task sets, two runs (integration 19 C2, 23 Dec 2026): leaderboard 1.5.3 is « 100 tasks × 5 trials » (the "
+               "board saved 22 Dec 2026), AutomationBench 1.0.6 « Tasks 657 per effort » (Zapier's GPT-6.2 Astra report: « All "
+               "657 tasks stay in the denominator at every effort »); the costs are printed to the cent, GPT-6 Luna at its "
+               "floor ($0.01, $0.02), GPT-6 Astra high $1.44, the scores unrelated (17 against 37.1)"),
 ]
 
 
