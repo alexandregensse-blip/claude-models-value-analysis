@@ -2234,3 +2234,46 @@ commit; against 00212a8 the effects are in S/s11/integ17/AVANT-APRES.txt and RAP
   **Point 2, prices of 17 Nov**: the two `rereads` of gemini-3.8-flash and glm-5.2 (OpenRouter) now say `listed: true` (the models are listed), with the quote of the saved catalogue (sha256 aa581fea…). **gemini-3.8-flash**: 0.75 / 3.75 / 0.075 → new standard record of 17 Nov 0.825 / 4.125 / 0.0825 (the value the promotion record of 20 Oct to 31 Dec already held; its evidence also gets the 17 Nov capture); **glm-5.2**: 0.6496 / 2.0416 / 0.12064 → new record of 17 Nov 0.007 / 6.8 / 0.006 (the entry price is that of a Wafer fp4 endpoint, ratio about 1,000, written as read at the coordinator's instruction); the old records stay, no end date. prices.json `as_of` 17 Nov. These two prices change no cost row of the build.
   **Effect**: against fd10481 quality kept 23,619 → 23,538, cost 10,389 → 10,376, couples 364 / 298 (cost: qwen3.8-27b@nothink and glm-5.2@nothink are gone again), Claude couples 61 / 59; against 0c5593e (total of the 18) quality 23,517 → 23,538 (+20 BullshitBench V1, +1 glm-5-turbo@think), couples 363 → 364 (qwen3.8-27b@nothink, from V1), cost unchanged 10,376 / 298. Rows of other sources of the 8 models are back to their status of 0c5593e (nothink → nearest level or not established), except: deepseek-v4-flash-0731 of BullshitBench V2 (low → nothink: its run is on 31 Jul, a proven day, with reasoning=none sent) and the links and grok-4.20-multi-agent configurations of 18a/18b, which are not about effort.
   validate 0 error, 221 tests (202 passed, 19 skipped), sealed build without refusal. Precheck without smoke: no blocking, 0 `!!`, one `??` (the declared coincidence of gpt-6-luna).
+
+## Integration 19 (22-23 Dec 2026): salvo s13 (new models of December, the boards, the full arXiv readings), the maintainer's decisions of 22 Dec
+
+(Parts A (registry, d89b0dc to 2d29264), B1 (the 25 lots k13-*, 7377708 to ea9c98a) and B2 (the 18 lots k13-L*, the doubts, the pixel readings, the price
+citations; from cb93d95). No fit, no smoke, no sampling, no agent at the integration, no tag; each point in its own commit; reports and scripts in
+/work/.salvo14/mig/s13/integ19/ (RAPPORT-A.md, RAPPORT-B1.md, RAPPORT-B2.md, py/, py-b1/, py-b2/); the effects against f247572 in AVANT-APRES.txt.)
+
+- **Registry (A).** 17 model keys (opus-5.6, sonnet-5.6, gpt-6.2-astra / -pro, gpt-6.2-sol / -pro, gpt-6.3-astra, gpt-6.2-cyber, gpt-ada, glm-5.4,
+  kimi-k3.1-pro, kimi-k3.2-flash, qwen4-35b-a3b, deepseek-v4.1-flash-1214, gemini-4-neon, gemini-helium, gemini-titanium), 11 of them in the fit's
+  catalogue (the publicly priced ones); 51 price records of the new models, the December changes and 65 records read again; 74 records whose page
+  no longer lists the model get a `rereads` (listed: false), price kept (rule of integration 18); OpenRouter routes; 1,166 setups (one id per
+  benchmark: AA Intelligence Index v5.1 aa-index51, distinct from v5.0.x; LMArena Text / Vision with style control lmarenatext-sc / -vision-sc;
+  Terminal-Bench 4.1, Singularity Gate v2.6, AutomationBench 1.5.3, ParseBench recalculated apart), the lots' renames in RENOMMAGE.json.
+- **The 25 lots (B1).** 591 sources, 32,304 measures; duplicates merged by URL (the fuller quote kept); corrections the sources report (LHTB 2.0's
+  cheating trials: the paper's values before the correction out:contradictory; IdentityBench v6 Deep, a draft: out); chart points read by eye
+  kept as doubts until a pixel reading; the seven doubt flags of the salvo written in the field they concern.
+- **The full arXiv readings (B2).** 630 sources, 27,604 measures, 4,915 setups (one per metric of a paper, headline pending a decision) and 575
+  publishers. A paper whose summary k13-arxiv-a held gets its full reading as a later snapshot (snapshot_of); the summary-only rows that the
+  full reading holds (53, read row by row) leave the findings, one measure per value; the k13-arxiv-a setups left unused leave the registry.
+- **Decision Q1 (every doubt in its field).** The doubts the conversions wrote as notes are written on the fact they concern (model, effort,
+  value, cost; route, run date and setup for the route, the dated or the system doubts, which the build reads with its own rules), by a written
+  rule (py-b2/place.py: the words of the note, read by kind; a doubt note of no known kind goes on the value). A note carrying only a FLAG and
+  none of the seven flags is a flag, not a doubt. The rows formatted by script without a reading by couple (Sage-Med, 6,912 rows) carry « copie
+  par script, couple non relu ». Count per kind in AVANT-APRES.txt.
+- **Decision Q2 (LHTB).** The README's corrected values are the source's own: the lot's `partial` fact becomes a note; the paper's values
+  before the correction stay out:contradictory.
+- **Decision Q3 (pixel readings).** A pixel reading (each axis calibrated on two labelled ticks, the marker located on the saved image, the
+  annotated image and the legend quoted) enters as `read` with precision chart-pixel (rule 36) and its chart object; a point whose written value
+  is already a measure gives it its read cost; a point marked « doute » by the reader stays not-established:ambiguous.
+- **Prices (B2).** Every OpenRouter and Alibaba price of the fit's models cited line by line in the captures of 22 Dec (prix-citations.json);
+  a price read changed is a new record dated from the first capture that shows it, never a correction of the old one.
+- **Effect** (against f247572; S13/integ19/AVANT-APRES.txt): rows kept by lqm, quality 23,538 → 32,972, cost 10,376 → 14,660; couples
+  364 → 414 (quality) and 298 → 346 (cost), 50 and 48 new, none lost; Claude couples 61 → 71 and 59 → 69 (Opus 5.6 and Sonnet 5.6, low to max).
+  The 11 new models of the catalogue, kept rows quality / cost: opus-5.6 307 / 243, sonnet-5.6 285 / 221, gpt-6.2-astra 437 / 185, gpt-6.2-sol
+  442 / 196, gpt-6.3-astra 448 / 233, gemini-4-neon 364 / 199, gemini-helium 284 / 141, deepseek-v4.1-flash-1214 175 / 126, glm-5.4 126 / 7,
+  qwen4-35b-a3b 61 / 3, kimi-k3.1-pro 232 / 137. The full arXiv readings: 0 quality rows (their setups' headlines are pending a decision), 162 cost
+  rows. validate 0 error (5,702 files); --check-files on every added or changed file: 0 error (the two registry errors are those of before);
+  tests 224 passed (.stan venv); one build (data/build.py with the stage cache: two runs stopped by the container's memory at --jobs 4 and 2,
+  the third at --jobs 1 completed from the cache), then the sealed build (data/tests/sealed.py, --no-cache, --jobs 1, 1,477 s): no access
+  outside the repository, outputs byte for byte the same. Precheck without smoke: **blocking**, check 6 (57 pairs of cost groups with identical
+  costs: the Vals category setups of the salvo carrying their run's cost, Terminal-Bench 4.0 / 4.1, CursorBench 4.0 / 4.1, OSWorld 2.1 partial /
+  strict of the Opus 5.6 card, AutomationBench 1.5.3 / 1.0.6, a copy of AA's index cost): to be arbitrated pair by pair, as on 11 Nov
+  (decisions D42–D52); 71 `??`, 202 `!!` of freshness (8 prices, 104 routes, 90 model sheets last read on 16-17 Nov).

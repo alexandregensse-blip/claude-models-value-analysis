@@ -5,6 +5,56 @@ and what moved. The measured rows themselves are in `raw-data.csv`; the method i
 (*How the numbers are built*) and detailed in `METHODOLOGY.md`. Section headings are kept as written at the time, so figures inside an older
 section describe the state after that pass, not today's.
 
+## Intégration 19 : salve s13 (22 déc. 2026)
+
+**Method.** No fit, no smoke, no agent at the integration. The salvo s13 (search agents and conversions of 21-22 Dec,
+instructions S13/CONV.md, proofs in /work/.salvo14/mig/s13/ev/) looked for the December models (Opus 5.6, Sonnet 5.6,
+GPT-6.2 Astra and Sol, GPT-6.3 Astra, Gemini 4 Neon, Gemini Helium, DeepSeek V4.1 Flash 1214, GLM-5.4, Qwen4-35B-A3B,
+Kimi K3.1 Pro), read the boards again (Vals, Artificial Analysis, LMArena, Epoch, the agentic boards) and read the arXiv
+papers of 17 Nov to 22 Dec in full. Three parts, each point in its own commit: A, the registry; B1, the 25 conversion
+lots; B2, the 18 lots of full arXiv readings, the doubts, the pixel readings, the price citations, one build. Every
+quote checked once, at the writing (`validate.py --check-files` on the new and changed files: 0 error).
+
+**Registry (part A).** 17 model keys, 11 of them in the fit's catalogue (opus-5.6, sonnet-5.6, gpt-6.2-astra, gpt-6.2-sol,
+gpt-6.3-astra, gemini-4-neon, gemini-helium, deepseek-v4.1-flash-1214, glm-5.4, qwen4-35b-a3b, kimi-k3.1-pro; the
+restricted gpt-6.2-cyber, gpt-ada, gemini-titanium, the not-yet-served kimi-k3.2-flash and the -pro keys stay in the
+registry only); 39 spellings read in the lots' measures; 51 price records of the new models and the December changes
+(gemini-3.6-flash's introductory price ends on 31 Dec, its list price from 1 Jan 2027; 74 records whose page no longer
+lists the model get a reading `listed: false`, price kept); OpenRouter routes of the 14 new keys; 1,166 setups, 1,163
+families, 174 publishers, one id per benchmark (RENOMMAGE.json: 72 renames).
+
+**The 25 lots (part B1).** 591 sources, 32,304 measures (32,643 converted − 340 duplicates merged by URL + 1 row the kept
+copy lacked: CursorBench 4.1, FrontierSWE, the AA board, LMArena Text and WebDev, SWE-rebench, Vals Index 2.3,
+AutomationBench 1.5.3). Corrections the sources report: LHTB 2.0 (the README's December re-scoring: the paper's values
+before the correction out:contradictory), IdentityBench v6 Deep (a draft: out). The seven doubt flags of the salvo
+written in the field the build reads.
+
+**The full arXiv readings (part B2).** 18 lots, 630 sources, 27,604 measures, 4,915 setups (one per metric of a paper),
+575 publishers. The 55 papers whose summary S-arxiv-1 held get their full reading as a later snapshot; the 53
+summary-only rows the full reading holds leave the findings (one measure per value), the 36 others stay as doubts.
+The three papers read twice (k13-L3a and its complement k13-L3b) are one source. ShellBench's levels (Table 4's
+header) and 2611.26216's efforts (footnote 23) are written; Sage-Med's 6,912 rows formatted by script carry « copie par
+script, couple non relu ».
+
+**The maintainer's decisions of 22 Dec.** Q1: every doubt the conversions left as a note is written on the field it
+concerns (model, effort, value, cost; route, run date and setup are left to the build's rules), by a written rule over
+the words of each note: in process, the rows of the 43 lots waiting on a fit model fell from 14,535 to 12,121 (quality)
+and from 7,279 to 5,947 (cost). Q2: LHTB's corrected rows lose the lot's `partial` (they still stop on their unwritten
+effort). Q3: the pixel readings of the Opus 5.6 / Sonnet 5.6 card (310 points of 10 figures: 248 new measures, 62
+costs on written measures) and of the Neon and Helium blogs (25 points, read by eye before) enter as `read`
+chart-pixel. Prices: the 401 OpenRouter and Alibaba prices of the fit's models cited line by line on 22 Dec (19 new
+records where the price changed, Gemini 4 Carbon and Argon 4 / 20 on OpenRouter as at the maker since 1 Dec).
+
+**Result** (S13/integ19/AVANT-APRES.txt, against f247572; one build, then the sealed build, identical): data.csv 87,560 → 148,571 rows,
+fit-quality 25,342 → 35,841, fit-cost 10,784 → 15,587; rows kept by lqm 23,538 → 32,972 (quality) and 10,376 → 14,660 (cost); couples
+with a kept row 364 → 414 and 298 → 346, none lost; Claude 61 → 71 and 59 → 69 (Opus 5.6 and Sonnet 5.6 at low, medium, high, xhigh
+and max). The new models, rows kept quality / cost: Opus 5.6 307 / 243, Sonnet 5.6 285 / 221, GPT-6.2 Astra 437 / 185, GPT-6.2 Sol
+442 / 196, GPT-6.3 Astra 448 / 233, Gemini 4 Neon 364 / 199, Gemini Helium 284 / 141, DeepSeek V4.1 Flash 1214 175 / 126, GLM-5.4
+126 / 7, Qwen4-35B-A3B 61 / 3, Kimi K3.1 Pro 232 / 137 (the Opus 5.6 / Sonnet 5.6 card, Vals' HLab, Artificial Analysis's model
+pages, ARC Prize, OpenAI's and Google's posts). The full arXiv readings add no quality row yet (their 4,915 setups wait for a headline
+decision) and 162 cost rows. The precheck blocks on 57 pairs of cost groups with identical costs (mostly the Vals category setups that
+repeat their run's cost), to be arbitrated before a fit.
+
 ## The fit of 12 Nov 2026, and the page's header counts
 
 **Fit.** Data of 8e5e27c (the findings chain), `lqm_ext4.stan`, nutpie on both axes, converged: cost R̂ 1.0083, ESS
