@@ -2277,3 +2277,16 @@ citations; from cb93d95). No fit, no smoke, no sampling, no agent at the integra
   costs: the Vals category setups of the salvo carrying their run's cost, Terminal-Bench 4.0 / 4.1, CursorBench 4.0 / 4.1, OSWorld 2.1 partial /
   strict of the Opus 5.6 card, AutomationBench 1.5.3 / 1.0.6, a copy of AA's index cost): to be arbitrated pair by pair, as on 11 Nov
   (decisions D42–D52); 71 `??`, 202 `!!` of freshness (8 prices, 104 routes, 90 model sheets last read on 16-17 Nov).
+- **Part C1 (23 Dec 2026, the maintainer's « 2 ok », « 3 ok »).** The 57 blocking pairs of check 6 arbitrated as on 11 Nov (decisions D69 to
+  D81, data/decisions.json, kind measure, axis cost, status out, facts_hash, the citation in the reason): the cost counted once, on the run's
+  main metric (the global score or the accuracy by which Vals ranks; else one category, the largest group, as lqm keeps one copy; between two
+  versions of the same runs the latest, as D50, D51); re-runs (another cost) and every score stay. D69 HLab v1.1 criteria against accuracy, with
+  the 21 Legal Index copies the simulation found (562 cost rows out), D70 Tax Agent Bench (216), D71 Financial Coaching (24), D72 Immigration
+  (19), D73 ProgramBench (43), D74 SRE-Bench (10), D75 FAB v2.1 / Finance Index (8), D76 Tax Agent Bench in the Finance and Legal Indexes (8),
+  D77 Legal Research v1 / v2 and two captures (51), D78 Vibe Code v1.1 / v1.1.1 (21), D79 Terminal-Bench 4.0 / 4.1 (the 4.0 URL serves 4.1,
+  the same runs re-graded: 24), D80 OSWorld 2.1 strict / partial of the Opus 5.6 card (33, as D56), D81 ginlix's copy of AA's index cost (3).
+  Left: CursorBench 4.0 / 4.1 and AutomationBench 1.5.3 / 1.0.6, not the same runs (declared coincidences in part C2). Display: opus-5.6 and
+  sonnet-5.6 placed before their 5.5 in display_order, their own colours (--opus56 #1D4ED8 / #3D8BFF, --sonnet56 #A3122A / #FF4D5E, the four
+  theme blocks of site/style.css, app.js GMODEL). Neon: a shared note whose doubt excepts rows by name no longer doubts them (the blog's AA Index
+  v5.0.1, the 4 Neon points « seuls les points de Neon portent une étiquette »; arXiv 2612.06874, 2611.36974, 2612.06258, whose note also
+  doubts Claude Opus 5.5's score: on its 3 values); 2612.34691 left (eight rows named, nine configurations).
