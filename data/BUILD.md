@@ -2290,3 +2290,27 @@ citations; from cb93d95). No fit, no smoke, no sampling, no agent at the integra
   theme blocks of site/style.css, app.js GMODEL). Neon: a shared note whose doubt excepts rows by name no longer doubts them (the blog's AA Index
   v5.0.1, the 4 Neon points « seuls les points de Neon portent une étiquette »; arXiv 2612.06874, 2611.36974, 2612.06258, whose note also
   doubts Claude Opus 5.5's score: on its 3 values); 2612.34691 left (eight rows named, nine configurations).
+- **Part C2 (23 Dec 2026).** The headlines of the 4,915 setups of the full arXiv readings (proposals of six headline agents, S13/headline/
+  H1-H6.json) written in the registry with their evidence, run_set and harness; every quote checked as a literal substring of its file
+  (261 rewritten to their literal form) and every sha256 as that of the file cited. Bases: only-metric 1,073, run-share 1,326, judgment
+  357, designated 77, ranked-by 20, pending 2,062. **Composites, one rule** (integration 11, decision b: « The components of a table without
+  a declared composite enter with its final score, all of one run, each 1/k »; no new setup declares a composite, so rule 23's residual
+  does not apply): 62 pending averages enter as run-share in their components' run set (the components' sets merged when the average spans
+  several), 2 judged averages get theirs, 15 stay pending (a condition, another judge, an average over several systems, a doubt on the
+  run). POINTS-INTEG: author or user identification is a privacy quantity (pending); a choice the headline agent called « peu net » is
+  pending; ShellBench's overall Pass@1 pools its three effort levels (pending); conditional rates of a confusion matrix stay pending as
+  components left to the maintainer (integration 10), their accuracy enters on its own basis. Sample review of 30 (5 per group): one error
+  (INTELLECT-4's Table 6 cells are « the higher of the score published ... and the score obtained in our own evaluation »: pending).
+  **B2's doubts read again** (py-c2/doubtdec.py): a doubt note puts its doubt only on the rows it designates and in the field it doubts;
+  a note not overridden keeps B2's reading; lifted with the level before B2 restored: model 1,070, effort 1,029, value 849, route 370,
+  safety 335, setup 162, system 120, run date 100, cost 40 (2,217 rows); added where a read note doubts a field B2 left: model 17, value
+  43. **Cost coincidences** declared in precheck's COINCIDENCES: CursorBench 4.0 / 4.1 (a new task set, 3 Haiku 5.5 costs equal at the
+  cent) and AutomationBench 1.5.3 / 1.0.6 (100 against 657 tasks). **Freshness** (S13/out/P-frais.json): records unchanged on 23 Dec
+  prolonged with their citation (prices 5, routes 743, models 130), records absent from the page get `rereads` `listed: false` (31),
+  codex-cli's « ultra » (« Maximum reasoning with automatic task delegation ») noted, not attached to max; prices.json as_of 23 Dec.
+  Effect (S13/integ19/AVANT-APRES-C.txt, against f9cef86): rows kept quality 32,972 → 34,939 (1,962 from the full arXiv readings), cost
+  14,660 → 13,677 (C1's D69–D81: 1,022 out); couples 414 → 415 (qwen4-max@low) and 346, none lost. validate 0 error (5,702 files);
+  --check-files on the changed files 0 error (the two registry errors of before); tests 224 passed (one test follows the records
+  prolonged to 23 Dec); one build (--jobs 1, 5,939 s, 7.5 GB peak), then the sealed build: no access outside the repository, outputs
+  byte for byte the same. Precheck without smoke: exit 0; `!!` 4 (two F1 values of 2611.31358-t11-c2c-f1 above its 0–1 bounds, two
+  DeepSeek V4.1 Flash price records last read 16 Nov), `??` 123.

@@ -55,6 +55,24 @@ pages, ARC Prize, OpenAI's and Google's posts). The full arXiv readings add no q
 decision) and 162 cost rows. The precheck blocks on 57 pairs of cost groups with identical costs (mostly the Vals category setups that
 repeat their run's cost), to be arbitrated before a fit.
 
+**Part C (23 Dec 2026, the maintainer's « 2 ok », « 3 ok »).** C1 arbitrated the 57 pairs of check 6 (decisions D69–D81: the
+cost counted once, on the run's main metric; 1,022 cost rows out, the scores kept), gave Opus 5.6 and Sonnet 5.6 their place and
+colours on the page, and lifted Neon's effort doubt where the shared note excepts its rows. C2 wrote the headlines of the 4,915
+setups of the full arXiv readings (six headline agents, evidence checked: every quote found in its file, 261 rewritten to their
+literal form, every sha256 that of its file): only-metric 1,073, run-share 1,326, judgment 357, designated 77, ranked-by 20,
+pending 2,062. One composite rule for the six groups, integration 11 decision b: a table's average enters with its components,
+one run set, each 1/k (62 averages entered, 15 kept pending: conditions, judges, several systems, doubts). A sample of 30 (5 per
+group) read against the papers: one error (INTELLECT-4 reports « the higher of the score published ... and the score obtained in
+our own evaluation »: its Table 6 pending). B2's doubts were read again note by note on the rows that now enter: a doubt stays only
+on the rows and in the field its note names (2,217 rows changed). The two cost coincidences left (CursorBench 4.0 / 4.1,
+AutomationBench 1.5.3 / 1.0.6, other task sets) are declared in precheck. Freshness: the 323 lines read on 23 Dec (878 records
+prolonged with their citation, 31 read as no longer listed; codex-cli's « ultra » not attached to max).
+
+**Result** (S13/integ19/AVANT-APRES-C.txt; one build, then the sealed build, identical): rows kept by lqm, quality 32,972 → 34,939
+(1,962 of them from the full arXiv readings), cost 14,660 → 13,677 (C1's decisions); couples 414 → 415 (Qwen4 Max low, from the
+arXiv readings) and 346, none lost; Claude 71 and 69. Against f247572: quality 23,538 → 34,939, cost 10,376 → 13,677, couples
+364 → 415 and 298 → 346. The precheck without smoke no longer blocks (exit 0).
+
 ## The fit of 12 Nov 2026, and the page's header counts
 
 **Fit.** Data of 8e5e27c (the findings chain), `lqm_ext4.stan`, nutpie on both axes, converged: cost R̂ 1.0083, ESS
