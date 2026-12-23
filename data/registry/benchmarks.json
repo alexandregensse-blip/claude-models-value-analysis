@@ -50543,6 +50543,9 @@
   },
   "2611.36255-semeval-2014-implicit-sentiment-analysis-accuracy-la-15f05": {
    "label": "SemEval-2014 implicit sentiment analysis, accuracy % : Laptop, implicit subset (ISA), chain-of-thought prompt"
+  },
+  "sc56-wandr": {
+   "label": "WANDR soft F1 (Opus 5.6 / Sonnet 5.6 card)"
   }
  },
  "setups": {
@@ -597771,6 +597774,42 @@
    "legacy_groups": [],
    "label": "SemEval-2014 implicit sentiment analysis, accuracy % : Laptop, implicit subset (ISA), chain-of-thought prompt",
    "note": "NEW setup (salvo s13, lot k13-L12d3, 22 Dec 2026): arXiv 2611.36255, Investigating the Role of Reasoning Augmentation in Parameter-Efficient Fine-Tun. Label in English written by the converting agent after reading the table or text."
+  },
+  "sc56-wandr": {
+   "family": "sc56-wandr",
+   "benchmark": "WANDR (Perplexity wide-search benchmark), modified by Anthropic",
+   "subset": null,
+   "harness": null,
+   "tools_regime": "with tools",
+   "judge_panel": null,
+   "metric": "score%",
+   "headline": {
+    "metric": "score%",
+    "basis": "only-metric",
+    "level": "written",
+    "evidence": [
+     {
+      "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+      "captured": "2026-12-22",
+      "where": "Figure 8.11.2.A, caption (p. 234)",
+      "quote": "[Figure 8.11.2.A] WANDR soft F1 score versus average cost per task across reasoning effort levels at a 980k-token task budget (log scale).",
+      "file": "/work/.salvo14/mig/s13/ev/S-fab-ant/syscard_flat.txt",
+      "sha256": "e7763da34fbfdb6cdceeea64785d5b7df469491731c03ef0ba979dbe7ce91478"
+     }
+    ]
+   },
+   "bounds": [
+    0,
+    100
+   ],
+   "direction": "higher",
+   "task_type": "reasoning-math",
+   "complexity": "frontier",
+   "kind": "runs",
+   "composite": null,
+   "legacy_groups": [],
+   "label": "WANDR soft F1, 980k-token task budget (Opus 5.6 / Sonnet 5.6 card)",
+   "note": "integration 19 B2 (decision Q3): the setup of Figure 8.11.2.A of the Opus 5.6 / Sonnet 5.6 card (« WANDR soft F1 score versus average cost per task across reasoning effort levels at a 980k-token task budget »; « We ran a modified version of this evaluation »), apart from sc55wandr and scf52-wandr (other cards, another budget not stated the same)"
   }
  },
  "note": "converted from today's catalog by /work/.salvo14/mig/benchmarks/convert.py (wave 2, benchmarks). Setup id = today's group (merged groups folded in as legacy_groups). Families: families.json, else the group itself. Headlines: only obvbench is source-designated; the others are pending (see setup notes). Merged 23 Oct 2026: headline levels as fields."
