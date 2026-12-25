@@ -19,7 +19,8 @@
      DUP_SCORE_SHARE of the scale, are probably two builds or two configurations under one key (20 Oct 2026: ARC
      Prize's dated and undated GPT-5.6 Luna, costs 5× apart, left the cost fit at R̂ 2.0 after an hour). Replicates of
      one configuration agree; these do not. Replicates the source declares (seeds, separate runs of one case) are
-     named in REPLICATES with their exact values and proof, and reported as « -- declared ».
+     named in REPLICATES with their exact values and proof, and reported as « -- declared »; so are the rows of one
+     couple the source establishes as distinct runs (one per harness: a one-group entry of DISTINCT_RUNS).
   6. Identical costs in two cost groups (blocking): two groups of the cost fit table (after lqm.load, whose
      republication rule keeps a copy once) sharing COPY_MIN (3) or more couples whose costs are identical (relative gap
      < COPY_REL, 1e-9) are one set of runs whose cost would count twice; the rule that should have recognised them
@@ -140,6 +141,17 @@ DISTINCT_RUNS = [
                 "Gemini 3.5 Flash): each language is its own translated question set, run apart; Gemini 3.5 Flash's "
                 "accuracy lies within 76-79 % in every language, hence values within 1 %")
      for a, b in (("de", "es"), ("de", "hi"), ("de", "pt"), ("es", "hi"), ("es", "it"), ("hi", "it"), ("hi", "pt"))]
+# Rows of one couple in one group that the source establishes as distinct runs, one per harness the setup does not
+# write (the maintainer's decision of 25 Dec 2026, integration 19 D point 4): the one data.csv group, the harnesses and
+# the proof. Check 5 reports a couple of such a group as « -- declared » while it holds no more rows than harnesses;
+# another row is flagged again.
+DISTINCT_RUNS += [
+    dict(groups=(f"2612.05657-{kind}-{bench}",), harnesses=("Claude Code", "Codex", "Pi"),
+         proof="HarnessTax (arXiv 2612.05657), Table 6 « Success rate of every pair (%), with 95% task-bootstrap "
+               "intervals. » « Model Claude Code Codex Pi » (« Claude Fable 5 97.8 (93.3–100.0) 96.7 (91.1–100.0) 96.7 "
+               "(91.1–100.0) » on SWE-bench Lite), and Table 7 « Mean model token cost per run of every pair (USD) » with "
+               "the same three columns: each model runs in each of the three harnesses, one pair one run")
+    for kind in ("success", "cost") for bench in ("swe-bench-lite", "tb2", "tb4", "tb-science")]
 
 
 # Pairs of groups that are the same runs on purpose and kept (the maintainer, 12 Nov 2026, integration 14 point 6): the
@@ -157,7 +169,12 @@ KEPT_TWINS = [
 
 
 def declared_distinct(g1, g2):
-    return next((d for d in DISTINCT_RUNS if set(d["groups"]) == {g1, g2}), None)
+    return next((d for d in DISTINCT_RUNS if len(d["groups"]) == 2 and set(d["groups"]) == {g1, g2}), None)
+
+
+def declared_distinct_rows(group, rs):
+    """The one-group DISTINCT_RUNS entry covering these rows of one couple: rows no more than its harnesses."""
+    return next((d for d in DISTINCT_RUNS if d["groups"] == (group,) and len(rs) <= len(d["harnesses"])), None)
 
 
 def declared_kept(g1, g2):
@@ -414,11 +431,12 @@ def discordant_twins(data, order, notes=None):
                 why.append(f"scores {min(scores):g}..{max(scores):g}")
         if why:
             msg = f"{g} {m}@{e} ×{len(rs)}: " + ", ".join(why)
-            d = declared_replicates(g, f"{m}@{e}", rs)
-            if d is None:
+            d, dr = declared_replicates(g, f"{m}@{e}", rs), declared_distinct_rows(g, rs)
+            if d is None and dr is None:
                 out.append(msg)
             elif notes is not None:
-                notes.append(f"{msg}; declared replicates: {d['proof']}")
+                notes.append(f"{msg}; " + (f"declared replicates: {d['proof']}" if d else
+                                           f"declared distinct runs ({', '.join(dr['harnesses'])}): {dr['proof']}"))
     return out
 
 
