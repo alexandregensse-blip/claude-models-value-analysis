@@ -576232,18 +576232,9 @@
    "metric": "Balanced accuracy",
    "headline": {
     "metric": "Balanced accuracy",
-    "basis": "run-share",
-    "evidence": [
-     {
-      "url": "https://arxiv.org/abs/2611.33639",
-      "captured": "2026-12-22",
-      "where": "Table 1, Opus 5.5 Low: a value cell of the composite (its components enter with it, one run, each 1/k: BUILD.md, integration 11, decision b)",
-      "quote": "Low 34 (.67) 3 (.08) .628 −.216 [−.357,−.064] 0.0441",
-      "file": "/work/.salvo14/mig/s13/conv/k13-L12c/extractions/2611.33639.txt",
-      "sha256": "2ed2c47faa6dd09f394980218de975142a63eb1e2cbf75a54b53682a84080cac"
-     }
-    ],
-    "level": "written"
+    "basis": "decision",
+    "decision": null,
+    "level": "not-established:assumed"
    },
    "bounds": [
     0,
@@ -576256,8 +576247,7 @@
    "composite": null,
    "legacy_groups": [],
    "label": "More Effort or a Different Model? How AI Code Reviewers Handle Plausible-but-Wrong Patches, Table 1: Balanced accuracy",
-   "note": "NEW setup (salvo s13, lot k13-L12c, 22 Dec 2026): arXiv 2611.33639, More Effort or a Different Model? How AI Code Reviewers Handle Plausible-but-Wrong Patches. AI code reviewers (whole reviewer setting: Claude Code 2.1.311 non-interactive in a clean configuration, or Cursor subagents) judging 90 Django patches from SWE-bench Verified (51 wrong, 39 correct); counts with the rate in parentheses; the paired difference against Opus medium is not converted. | integration 19 C2 (23 Dec 2026): headline run-share (H5, lot k13-L12c): composite of the table without a declared composite: it enters with its components, one run set, each 1/k (BUILD.md, integration 11, decision b); was pending: balanced accuracy = mean of the two class rates (miss and false-alarm), a composite whose components are held",
-   "run_set": "run:2611.33639-t1"
+   "note": "NEW setup (salvo s13, lot k13-L12c, 22 Dec 2026): arXiv 2611.33639, More Effort or a Different Model? How AI Code Reviewers Handle Plausible-but-Wrong Patches. AI code reviewers (whole reviewer setting: Claude Code 2.1.311 non-interactive in a clean configuration, or Cursor subagents) judging 90 Django patches from SWE-bench Verified (51 wrong, 39 correct); counts with the rate in parentheses; the paired difference against Opus medium is not converted. | integration 19 C2 (23 Dec 2026): headline run-share (H5, lot k13-L12c): composite of the table without a declared composite: it enters with its components, one run set, each 1/k (BUILD.md, integration 11, decision b); was pending: balanced accuracy = mean of the two class rates (miss and false-alarm), a composite whose components are held | integration 19 D (25 Dec 2026), the maintainer's decision (point 3): headline pending again, for the doubt: Sonnet 5.5 high is held twice in the setup (Table 1: « High 25 (.49) 5 (.13) .691 » under « Claude Code: Sonnet 5.5 », « Claude Sonnet 5.5, high 26 (.51) 3 (.08) .707 » under « Cursor subagents »: false alarm .13 and .08) and the setup does not write the condition that tells the rows apart, so the composite's run cannot be tied to one pair of components (the build's run doubt: « one setup held twice in the run set and the table row does not separate them »); its run_set run:2611.33639-t1 is taken off (miss and false alarm keep it)"
   },
   "2611.33639-cost": {
    "family": "2611.33639-cost",
