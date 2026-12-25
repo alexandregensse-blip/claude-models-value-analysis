@@ -21,12 +21,21 @@
    "captured": "2026-12-22",
    "file": "/work/.salvo14/mig/s13/ev/S-vals/b/poker_agent.html",
    "note": "page HTML du classement https://www.vals.ai/benchmarks/poker_agent enregistrée le 22 déc. 2026 (tableau visible : noms affichés, coûts avec le signe $, intitulés de colonnes)"
+  },
+  {
+   "id": "S3",
+   "kind": "fetch",
+   "url": "https://www.vals.ai/benchmarks/poker_agent",
+   "captured": "2026-12-25",
+   "file": "/work/.salvo14/mig/s13/ev/integ19-D/poker_agent-2026-12-25.html",
+   "note": "page HTML du classement relue le 25 déc. 2026 (intégration 19 D, point 5 : la main est la tâche du benchmark) ; sha256 e55b7024d067578c90fdcd360c6ad7f1bdebdf6c858f3f58e6f5443edc674e37"
   }
  ],
  "commit": null,
  "sha256": {
   "/work/.salvo14/mig/s13/ev/S-vals/b/poker_agent.html": "b6d09f906adf8a8320dc9be3d1cec0d049b0aea354614821d01aad812c4edbc9",
-  "/work/.salvo14/mig/s13/ev/S-vals/view/poker_agent.json": "fcbe6d14d1bd1ddd104b4054f43a9666eb19267e4dade79ff6e265f3577ecd3c"
+  "/work/.salvo14/mig/s13/ev/S-vals/view/poker_agent.json": "fcbe6d14d1bd1ddd104b4054f43a9666eb19267e4dade79ff6e265f3577ecd3c",
+  "/work/.salvo14/mig/s13/ev/integ19-D/poker_agent-2026-12-25.html": "e55b7024d067578c90fdcd360c6ad7f1bdebdf6c858f3f58e6f5443edc674e37"
  },
  "harvested_at": "2026-12-22T12:00:00Z",
  "published": {
@@ -65,7 +74,7 @@
   },
   {
    "id": "F3",
-   "says": "note",
+   "says": "unit",
    "about": null,
    "value": "Cost / Hand",
    "level": "written",
@@ -73,7 +82,8 @@
    "file": "/work/.salvo14/mig/s13/ev/S-vals/b/poker_agent.html",
    "where": "tableau du classement, en-tête de la colonne du coût",
    "quote": "Cost / Hand",
-   "note": "unité du coût « Cost / Hand » (le fichier de données nomme le champ cost_per_test) ; terme per-hand absent du vocabulaire des unités : écrit en note, proposé dans registry-additions/vocab-proposals.json"
+   "note": "unité du coût « Cost / Hand » : la main est la tâche du benchmark, coût écrit dans l'unité par tâche existante (décision du mainteneur du 25 déc. 2026, intégration 19 D, point 5 ; aucune unité nouvelle). La page du 25 déc. 2026 écrit pour chaque entrée cost_per_hand égal à cost_per_test (F80) et nomme la colonne « Cost / Hand » à côté de « Duration / Test » (F81) : le test de Vals est la main. Était une note (per-hand absent du vocabulaire)",
+   "term": "per-task"
   },
   {
    "id": "F4",
@@ -297,12 +307,12 @@
    "says": "cost",
    "about": "openai/gpt-5.2-2025-12-11",
    "value": "0.08980820242349798",
-   "level": "not-established:ambiguous",
+   "level": "written",
    "form": "data-file",
    "file": "/work/.salvo14/mig/s13/ev/S-vals/view/poker_agent.json",
    "where": "tasks.overall.openai/gpt-5.2-2025-12-11.cost_per_test",
    "quote": "\"openai/gpt-5.2-2025-12-11\":{\"accuracy\":1131.832739229475,\"latency\":145.95231141549124,\"stderr\":0,\"cost_per_test\":0.08980820242349798}",
-   "note": "[level as converted: written] DOUBT (integration 19 B2, Q1): a doubt of the kind « coût (unité, devise, prix) » written by the conversion in a note of this row; put on the cost facts (decision Q1 of 22 Dec 2026: each doubt in the field it concerns; doubt → out)."
+   "note": "[level as converted: written] DOUBT (integration 19 B2, Q1): a doubt of the kind « coût (unité, devise, prix) » written by the conversion in a note of this row; put on the cost facts (decision Q1 of 22 Dec 2026: each doubt in the field it concerns; doubt → out). | integration 19 D (25 Dec 2026), the maintainer's decision (point 5): doubt lifted, the unit is established: « Cost / Hand », the hand being the benchmark's task (the page of 25 Dec writes cost_per_hand equal to cost_per_test, F80), written in the existing per-task unit (F3)"
   },
   {
    "id": "F24",
@@ -407,12 +417,12 @@
    "says": "cost",
    "about": "google/gemini-3-flash-preview",
    "value": "0.00872674530884417",
-   "level": "not-established:ambiguous",
+   "level": "written",
    "form": "data-file",
    "file": "/work/.salvo14/mig/s13/ev/S-vals/view/poker_agent.json",
    "where": "tasks.overall.google/gemini-3-flash-preview.cost_per_test",
    "quote": "\"google/gemini-3-flash-preview\":{\"accuracy\":1100.2125195039544,\"latency\":7.7072606111437345,\"stderr\":0,\"cost_per_test\":0.00872674530884417}",
-   "note": "[level as converted: written] DOUBT (integration 19 B2, Q1): a doubt of the kind « coût (unité, devise, prix) » written by the conversion in a note of this row; put on the cost facts (decision Q1 of 22 Dec 2026: each doubt in the field it concerns; doubt → out)."
+   "note": "[level as converted: written] DOUBT (integration 19 B2, Q1): a doubt of the kind « coût (unité, devise, prix) » written by the conversion in a note of this row; put on the cost facts (decision Q1 of 22 Dec 2026: each doubt in the field it concerns; doubt → out). | integration 19 D (25 Dec 2026), the maintainer's decision (point 5): doubt lifted, the unit is established: « Cost / Hand », the hand being the benchmark's task (the page of 25 Dec writes cost_per_hand equal to cost_per_test, F80), written in the existing per-task unit (F3)"
   },
   {
    "id": "F33",
@@ -529,12 +539,12 @@
    "says": "cost",
    "about": "fireworks/deepseek-v3p2-thinking",
    "value": "0.01352755699978692",
-   "level": "not-established:ambiguous",
+   "level": "written",
    "form": "data-file",
    "file": "/work/.salvo14/mig/s13/ev/S-vals/view/poker_agent.json",
    "where": "tasks.overall.fireworks/deepseek-v3p2-thinking.cost_per_test",
    "quote": "\"fireworks/deepseek-v3p2-thinking\":{\"accuracy\":1090.3042378394075,\"latency\":35.654173868899655,\"stderr\":0,\"cost_per_test\":0.01352755699978692}",
-   "note": "[level as converted: written] DOUBT (integration 19 B2, Q1): a doubt of the kind « coût (unité, devise, prix) » written by the conversion in a note of this row; put on the cost facts (decision Q1 of 22 Dec 2026: each doubt in the field it concerns; doubt → out)."
+   "note": "[level as converted: written] DOUBT (integration 19 B2, Q1): a doubt of the kind « coût (unité, devise, prix) » written by the conversion in a note of this row; put on the cost facts (decision Q1 of 22 Dec 2026: each doubt in the field it concerns; doubt → out). | integration 19 D (25 Dec 2026), the maintainer's decision (point 5): doubt lifted, the unit is established: « Cost / Hand », the hand being the benchmark's task (the page of 25 Dec writes cost_per_hand equal to cost_per_test, F80), written in the existing per-task unit (F3)"
   },
   {
    "id": "F43",
@@ -651,12 +661,12 @@
    "says": "cost",
    "about": "google/gemini-3-pro-preview",
    "value": "0.03343475539568342",
-   "level": "not-established:ambiguous",
+   "level": "written",
    "form": "data-file",
    "file": "/work/.salvo14/mig/s13/ev/S-vals/view/poker_agent.json",
    "where": "tasks.overall.google/gemini-3-pro-preview.cost_per_test",
    "quote": "\"google/gemini-3-pro-preview\":{\"accuracy\":1078.9046046507783,\"latency\":22.353908267671784,\"stderr\":0,\"cost_per_test\":0.03343475539568342}",
-   "note": "[level as converted: written] DOUBT (integration 19 B2, Q1): a doubt of the kind « coût (unité, devise, prix) » written by the conversion in a note of this row; put on the cost facts (decision Q1 of 22 Dec 2026: each doubt in the field it concerns; doubt → out)."
+   "note": "[level as converted: written] DOUBT (integration 19 B2, Q1): a doubt of the kind « coût (unité, devise, prix) » written by the conversion in a note of this row; put on the cost facts (decision Q1 of 22 Dec 2026: each doubt in the field it concerns; doubt → out). | integration 19 D (25 Dec 2026), the maintainer's decision (point 5): doubt lifted, the unit is established: « Cost / Hand », the hand being the benchmark's task (the page of 25 Dec writes cost_per_hand equal to cost_per_test, F80), written in the existing per-task unit (F3)"
   },
   {
    "id": "F53",
@@ -773,12 +783,12 @@
    "says": "cost",
    "about": "grok/grok-4-1-fast-reasoning",
    "value": "0.004366472477375571",
-   "level": "not-established:ambiguous",
+   "level": "written",
    "form": "data-file",
    "file": "/work/.salvo14/mig/s13/ev/S-vals/view/poker_agent.json",
    "where": "tasks.overall.grok/grok-4-1-fast-reasoning.cost_per_test",
    "quote": "\"grok/grok-4-1-fast-reasoning\":{\"accuracy\":1079.2154109067953,\"latency\":14.792755439569213,\"stderr\":0,\"cost_per_test\":0.004366472477375571}",
-   "note": "[level as converted: written] DOUBT (integration 19 B2, Q1): a doubt of the kind « coût (unité, devise, prix) » written by the conversion in a note of this row; put on the cost facts (decision Q1 of 22 Dec 2026: each doubt in the field it concerns; doubt → out)."
+   "note": "[level as converted: written] DOUBT (integration 19 B2, Q1): a doubt of the kind « coût (unité, devise, prix) » written by the conversion in a note of this row; put on the cost facts (decision Q1 of 22 Dec 2026: each doubt in the field it concerns; doubt → out). | integration 19 D (25 Dec 2026), the maintainer's decision (point 5): doubt lifted, the unit is established: « Cost / Hand », the hand being the benchmark's task (the page of 25 Dec writes cost_per_hand equal to cost_per_test, F80), written in the existing per-task unit (F3)"
   },
   {
    "id": "F63",
@@ -858,12 +868,12 @@
    "says": "cost",
    "about": "openai/gpt-5.1-2025-11-13",
    "value": "0.03587991108247422",
-   "level": "not-established:ambiguous",
+   "level": "written",
    "form": "data-file",
    "file": "/work/.salvo14/mig/s13/ev/S-vals/view/poker_agent.json",
    "where": "tasks.overall.openai/gpt-5.1-2025-11-13.cost_per_test",
    "quote": "\"openai/gpt-5.1-2025-11-13\":{\"accuracy\":1038.5925586989251,\"latency\":58.69792635737953,\"stderr\":0,\"cost_per_test\":0.03587991108247422}",
-   "note": "[level as converted: written] DOUBT (integration 19 B2, Q1): a doubt of the kind « coût (unité, devise, prix) » written by the conversion in a note of this row; put on the cost facts (decision Q1 of 22 Dec 2026: each doubt in the field it concerns; doubt → out)."
+   "note": "[level as converted: written] DOUBT (integration 19 B2, Q1): a doubt of the kind « coût (unité, devise, prix) » written by the conversion in a note of this row; put on the cost facts (decision Q1 of 22 Dec 2026: each doubt in the field it concerns; doubt → out). | integration 19 D (25 Dec 2026), the maintainer's decision (point 5): doubt lifted, the unit is established: « Cost / Hand », the hand being the benchmark's task (the page of 25 Dec writes cost_per_hand equal to cost_per_test, F80), written in the existing per-task unit (F3)"
   },
   {
    "id": "F70",
@@ -956,12 +966,12 @@
    "says": "cost",
    "about": "kimi/kimi-k2-thinking",
    "value": "0.02410503610648917",
-   "level": "not-established:ambiguous",
+   "level": "written",
    "form": "data-file",
    "file": "/work/.salvo14/mig/s13/ev/S-vals/view/poker_agent.json",
    "where": "tasks.overall.kimi/kimi-k2-thinking.cost_per_test",
    "quote": "\"kimi/kimi-k2-thinking\":{\"accuracy\":1011.6338984569229,\"latency\":71.72413331456877,\"stderr\":0,\"cost_per_test\":0.02410503610648917}",
-   "note": "[level as converted: written] DOUBT (integration 19 B2, Q1): a doubt of the kind « coût (unité, devise, prix) » written by the conversion in a note of this row; put on the cost facts (decision Q1 of 22 Dec 2026: each doubt in the field it concerns; doubt → out)."
+   "note": "[level as converted: written] DOUBT (integration 19 B2, Q1): a doubt of the kind « coût (unité, devise, prix) » written by the conversion in a note of this row; put on the cost facts (decision Q1 of 22 Dec 2026: each doubt in the field it concerns; doubt → out). | integration 19 D (25 Dec 2026), the maintainer's decision (point 5): doubt lifted, the unit is established: « Cost / Hand », the hand being the benchmark's task (the page of 25 Dec writes cost_per_hand equal to cost_per_test, F80), written in the existing per-task unit (F3)"
   },
   {
    "id": "F78",
@@ -986,6 +996,30 @@
    "where": "tasks.overall.kimi/kimi-k2-thinking.stderr",
    "quote": "\"stderr\":0",
    "note": "champ stderr de l'entrée (unité non écrite)"
+  },
+  {
+   "id": "F80",
+   "says": "note",
+   "about": "openai/gpt-5.2-2025-12-11",
+   "value": "0.08980820242349798",
+   "level": "written",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s13/ev/integ19-D/poker_agent-2026-12-25.html",
+   "where": "charge utile de la page (îlot Astra), entrée openai/gpt-5.2-2025-12-11 : cost_metrics.cost_per_hand et cost_per_test",
+   "quote": "\"cost_metrics\":[0,{\"cost_per_hand\":[0,0.08980820242349798]}],\"cost_per_test\":[0,0.08980820242349798]",
+   "note": "cost_per_hand et cost_per_test valent 0.08980820242349798 ; la page du 25 déc. 2026 écrit les deux champs égaux pour chacune de ses 17 entrées (vérifié entrée par entrée) : le coût par test du fichier de Vals est le coût par main"
+  },
+  {
+   "id": "F81",
+   "says": "note",
+   "about": null,
+   "value": "Cost / Hand",
+   "level": "written",
+   "form": "code",
+   "file": "/work/.salvo14/mig/s13/ev/integ19-D/poker_agent-2026-12-25.html",
+   "where": "métadonnées schema.org de la page (Dataset.variableMeasured)",
+   "quote": "\"variableMeasured\":[\"TrueSkill Rating\",\"Cost / Hand\",\"Duration / Test\"]",
+   "note": "les variables mesurées du classement : le coût par main à côté de la durée par test"
   }
  ]
 }
