@@ -1,0 +1,612 @@
+{
+ "id": "src-eval-sys-mcpmark-verified-2026-12-25",
+ "publisher": "eval-sys/mcpmark",
+ "urls": [
+  "https://mcpmark.ai/leaderboard/verified"
+ ],
+ "wayback": [],
+ "captures": [
+  {
+   "id": "S1",
+   "kind": "fetch",
+   "url": "https://mcpmark.ai/leaderboard/verified",
+   "captured": "2026-12-25",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/mcpmark-verified.html",
+   "note": "saved by the research agent (salvo s14, axis agentic-2); sha256 as in SHA256SUMS"
+  }
+ ],
+ "commit": null,
+ "sha256": {
+  "/work/.salvo14/mig/s14/ev/agentic-2/misc/mcpmark-verified.html": "81700eeffea3354b9fee7676bfe08ef4789852ff9edb614636bfda8b4549dec7",
+  "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt": "f192720afd15135fa7ac8bebb2e5788ca87bdfa44801bbc641ff90bd8b1c32e8"
+ },
+ "extractions": [
+  {
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "from": "/work/.salvo14/mig/s14/ev/agentic-2/misc/mcpmark-verified.html",
+   "tool": "stdlib html.parser, tags to line breaks and table rows on one line with cells joined by |; tools/texts.py"
+  }
+ ],
+ "harvested_at": "2026-12-25T12:00:00Z",
+ "published": null,
+ "salvo": "salvo14/mig/s14 (26 Dec 2026), lot k14-arxiv-a",
+ "agent": "convertisseur k14-arxiv-a (Claude Sonnet 5.5), lecture ligne par ligne",
+ "snapshot_of": null,
+ "facts": [
+  {
+   "says": "run-date",
+   "about": null,
+   "value": "2026-12-25",
+   "level": "not-established:assumed",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "capture date",
+   "note": "no date written in the source for these measures: the capture date is the latest possible date",
+   "id": "F1"
+  },
+  {
+   "says": "model-name",
+   "about": "kimi-k3-max",
+   "value": "kimi-k3-max",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "Verified Leaderboard, rang 1, ligne kimi-k3-max ; temps moyen 793.88s ; Filesystem 93.33%, Github 95.65%, Notion 92.86%, Playwright 100.00%, Postgres 100.00%",
+   "quote": "MoonshotAIkimi-k3-maxkimi-k3 | 96.06% | 793.88s | - | 93.33% | 95.65% | 92.86% | 100.00% | 100.00%",
+   "id": "F2",
+   "note": "[level as converted: written] DOUBT (integration 20, point 6): a doubt of the kind « model » written by the conversion in a note of this row; put on the model fact (decision Q1 of 22 Dec 2026, rule place.py of integration 19). DOUBT (integration 20, point 6): « système entier » (INTEG20: the flags of the salvo leave the fit); put on the model fact."
+  },
+  {
+   "says": "effort-label",
+   "about": "kimi-k3-max",
+   "value": "max",
+   "level": "not-established:ambiguous",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "text of the paper",
+   "quote": "kimi-k3-max",
+   "id": "F3",
+   "note": "[level as converted: written] DOUBT (integration 20, point 6): a doubt of the kind « effort » written by the conversion in a note of this row; put on the effort fact (decision Q1 of 22 Dec 2026, rule place.py of integration 19)."
+  },
+  {
+   "says": "score",
+   "about": "kimi-k3-max",
+   "value": "96.06",
+   "level": "written",
+   "form": "table-cell",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "Verified Leaderboard, rang 1, ligne kimi-k3-max ; temps moyen 793.88s ; Filesystem 93.33%, Github 95.65%, Notion 92.86%, Playwright 100.00%, Postgres 100.00%",
+   "quote": "MoonshotAIkimi-k3-maxkimi-k3 | 96.06% | 793.88s | - | 93.33% | 95.65% | 92.86% | 100.00% | 100.00%",
+   "term": "Pass@1 (run-1, MCPMark Verified, 127 tâches)",
+   "scale": "percent",
+   "precision": {
+    "model": "printed",
+    "step": 0.01
+   },
+   "id": "F4"
+  },
+  {
+   "says": "note",
+   "about": "kimi-k3-max",
+   "value": "DOUBT: Single-run evaluation (run-1) only; whole system (MCPMark agent harness); the name of the row carries the effort and the real model is in actual_model_name",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F5"
+  },
+  {
+   "says": "note",
+   "about": "kimi-k3-max",
+   "value": "research agent note: Les 8 modèles de la page lus un à un (tableau + bloc JSON des tokens). « Single-run evaluation (run-1) only; Pass@4 and Pass^4 are not applicable. » Coût par run : « - » partout (per_run_cost null) ; je donne les tokens (entrée/sortie par run) sans prix. Le nom de la ligne porte l'effort (max, xhigh), le modèle réel est dans actual_model_name. Harnais : MCPMark (agent MCP de l'initiative EVAL SYS), système entier (drapeau) ; la page ne nomme pas de route. Aucun coût en argent. Page mise à jour le 20 juil. 2026 : antérieure à notre dernière salve mais absente de nos findings. La page principale https://mcpmark.ai/ (capturée aussi, mcpmark2.html) ne montre que les 127 tâches et « 8 Models Ranking ».",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F6"
+  },
+  {
+   "says": "note",
+   "about": "kimi-k3-max",
+   "value": "cost/tokens as read by the research agent: cost=- (« Cost per run » : « - », per_run_cost: null) tokens=97101060 entrée + 1266042 sortie par run (per_run_input_tokens, per_run_output_tokens)",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F7"
+  },
+  {
+   "says": "model-name",
+   "about": "gpt-5-5-xhigh",
+   "value": "gpt-5-5-xhigh",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "Verified Leaderboard, rang 2, ligne gpt-5-5-xhigh ; temps moyen 582.08s ; Filesystem 86.67%, Github 95.65%, Notion 89.29%, Playwright 96.00%, Postgres 100.00%",
+   "quote": "OpenAIgpt-5-5-xhighgpt-5.5 | 92.91% | 582.08s | - | 86.67% | 95.65% | 89.29% | 96.00% | 100.00%",
+   "id": "F8",
+   "note": "[level as converted: written] DOUBT (integration 20, point 6): a doubt of the kind « model » written by the conversion in a note of this row; put on the model fact (decision Q1 of 22 Dec 2026, rule place.py of integration 19). DOUBT (integration 20, point 6): « système entier » (INTEG20: the flags of the salvo leave the fit); put on the model fact."
+  },
+  {
+   "says": "effort-label",
+   "about": "gpt-5-5-xhigh",
+   "value": "xhigh",
+   "level": "not-established:ambiguous",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "text of the paper",
+   "quote": "gpt-5-5-xhigh",
+   "id": "F9",
+   "note": "[level as converted: written] DOUBT (integration 20, point 6): a doubt of the kind « effort » written by the conversion in a note of this row; put on the effort fact (decision Q1 of 22 Dec 2026, rule place.py of integration 19)."
+  },
+  {
+   "says": "score",
+   "about": "gpt-5-5-xhigh",
+   "value": "92.91",
+   "level": "written",
+   "form": "table-cell",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "Verified Leaderboard, rang 2, ligne gpt-5-5-xhigh ; temps moyen 582.08s ; Filesystem 86.67%, Github 95.65%, Notion 89.29%, Playwright 96.00%, Postgres 100.00%",
+   "quote": "OpenAIgpt-5-5-xhighgpt-5.5 | 92.91% | 582.08s | - | 86.67% | 95.65% | 89.29% | 96.00% | 100.00%",
+   "term": "Pass@1 (run-1, MCPMark Verified, 127 tâches)",
+   "scale": "percent",
+   "precision": {
+    "model": "printed",
+    "step": 0.01
+   },
+   "id": "F10"
+  },
+  {
+   "says": "note",
+   "about": "gpt-5-5-xhigh",
+   "value": "DOUBT: Single-run evaluation (run-1) only; whole system (MCPMark agent harness); the name of the row carries the effort and the real model is in actual_model_name",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F11"
+  },
+  {
+   "says": "note",
+   "about": "gpt-5-5-xhigh",
+   "value": "research agent note: Les 8 modèles de la page lus un à un (tableau + bloc JSON des tokens). « Single-run evaluation (run-1) only; Pass@4 and Pass^4 are not applicable. » Coût par run : « - » partout (per_run_cost null) ; je donne les tokens (entrée/sortie par run) sans prix. Le nom de la ligne porte l'effort (max, xhigh), le modèle réel est dans actual_model_name. Harnais : MCPMark (agent MCP de l'initiative EVAL SYS), système entier (drapeau) ; la page ne nomme pas de route. Aucun coût en argent. Page mise à jour le 20 juil. 2026 : antérieure à notre dernière salve mais absente de nos findings. La page principale https://mcpmark.ai/ (capturée aussi, mcpmark2.html) ne montre que les 127 tâches et « 8 Models Ranking ».",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F12"
+  },
+  {
+   "says": "note",
+   "about": "gpt-5-5-xhigh",
+   "value": "cost/tokens as read by the research agent: cost=- (« Cost per run » : « - », per_run_cost: null) tokens=104010723 entrée + 1014141 sortie par run (per_run_input_tokens, per_run_output_tokens)",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F13"
+  },
+  {
+   "says": "model-name",
+   "about": "gpt-5-6-sol-max",
+   "value": "gpt-5-6-sol-max",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "Verified Leaderboard, rang 3, ligne gpt-5-6-sol-max ; temps moyen 557.74s ; Filesystem 90.00%, Github 95.65%, Notion 85.71%, Playwright 100.00%, Postgres 95.24%",
+   "quote": "OpenAIgpt-5-6-sol-maxgpt-5.6-sol | 92.91% | 557.74s | - | 90.00% | 95.65% | 85.71% | 100.00% | 95.24%",
+   "id": "F14",
+   "note": "[level as converted: written] DOUBT (integration 20, point 6): a doubt of the kind « model » written by the conversion in a note of this row; put on the model fact (decision Q1 of 22 Dec 2026, rule place.py of integration 19). DOUBT (integration 20, point 6): « système entier » (INTEG20: the flags of the salvo leave the fit); put on the model fact."
+  },
+  {
+   "says": "effort-label",
+   "about": "gpt-5-6-sol-max",
+   "value": "max",
+   "level": "not-established:ambiguous",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "text of the paper",
+   "quote": "gpt-5-6-sol-max",
+   "id": "F15",
+   "note": "[level as converted: written] DOUBT (integration 20, point 6): a doubt of the kind « effort » written by the conversion in a note of this row; put on the effort fact (decision Q1 of 22 Dec 2026, rule place.py of integration 19)."
+  },
+  {
+   "says": "score",
+   "about": "gpt-5-6-sol-max",
+   "value": "92.91",
+   "level": "written",
+   "form": "table-cell",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "Verified Leaderboard, rang 3, ligne gpt-5-6-sol-max ; temps moyen 557.74s ; Filesystem 90.00%, Github 95.65%, Notion 85.71%, Playwright 100.00%, Postgres 95.24%",
+   "quote": "OpenAIgpt-5-6-sol-maxgpt-5.6-sol | 92.91% | 557.74s | - | 90.00% | 95.65% | 85.71% | 100.00% | 95.24%",
+   "term": "Pass@1 (run-1, MCPMark Verified, 127 tâches)",
+   "scale": "percent",
+   "precision": {
+    "model": "printed",
+    "step": 0.01
+   },
+   "id": "F16"
+  },
+  {
+   "says": "note",
+   "about": "gpt-5-6-sol-max",
+   "value": "DOUBT: Single-run evaluation (run-1) only; whole system (MCPMark agent harness); the name of the row carries the effort and the real model is in actual_model_name",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F17"
+  },
+  {
+   "says": "note",
+   "about": "gpt-5-6-sol-max",
+   "value": "research agent note: Les 8 modèles de la page lus un à un (tableau + bloc JSON des tokens). « Single-run evaluation (run-1) only; Pass@4 and Pass^4 are not applicable. » Coût par run : « - » partout (per_run_cost null) ; je donne les tokens (entrée/sortie par run) sans prix. Le nom de la ligne porte l'effort (max, xhigh), le modèle réel est dans actual_model_name. Harnais : MCPMark (agent MCP de l'initiative EVAL SYS), système entier (drapeau) ; la page ne nomme pas de route. Aucun coût en argent. Page mise à jour le 20 juil. 2026 : antérieure à notre dernière salve mais absente de nos findings. La page principale https://mcpmark.ai/ (capturée aussi, mcpmark2.html) ne montre que les 127 tâches et « 8 Models Ranking ».",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F18"
+  },
+  {
+   "says": "note",
+   "about": "gpt-5-6-sol-max",
+   "value": "cost/tokens as read by the research agent: cost=- (« Cost per run » : « - », per_run_cost: null) tokens=119625478 entrée + 1198717 sortie par run (per_run_input_tokens, per_run_output_tokens)",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F19"
+  },
+  {
+   "says": "model-name",
+   "about": "claude-fable-5-max",
+   "value": "claude-fable-5-max",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "Verified Leaderboard, rang 4, ligne claude-fable-5-max ; temps moyen 311.87s ; Filesystem 90.00%, Github 82.61%, Notion 82.14%, Playwright 92.00%, Postgres 85.71%",
+   "quote": "#4 | Claudeclaude-fable-5-maxclaude-fable-5 | 86.61% | 311.87s | - | 90.00% | 82.61% | 82.14% | 92.00% | 85.71%",
+   "id": "F20",
+   "note": "[level as converted: written] DOUBT (integration 20, point 6): a doubt of the kind « model » written by the conversion in a note of this row; put on the model fact (decision Q1 of 22 Dec 2026, rule place.py of integration 19). DOUBT (integration 20, point 6): « système entier » (INTEG20: the flags of the salvo leave the fit); put on the model fact."
+  },
+  {
+   "says": "effort-label",
+   "about": "claude-fable-5-max",
+   "value": "max",
+   "level": "not-established:ambiguous",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "text of the paper",
+   "quote": "claude-fable-5-max",
+   "id": "F21",
+   "note": "[level as converted: written] DOUBT (integration 20, point 6): a doubt of the kind « effort » written by the conversion in a note of this row; put on the effort fact (decision Q1 of 22 Dec 2026, rule place.py of integration 19)."
+  },
+  {
+   "says": "score",
+   "about": "claude-fable-5-max",
+   "value": "86.61",
+   "level": "written",
+   "form": "table-cell",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "Verified Leaderboard, rang 4, ligne claude-fable-5-max ; temps moyen 311.87s ; Filesystem 90.00%, Github 82.61%, Notion 82.14%, Playwright 92.00%, Postgres 85.71%",
+   "quote": "#4 | Claudeclaude-fable-5-maxclaude-fable-5 | 86.61% | 311.87s | - | 90.00% | 82.61% | 82.14% | 92.00% | 85.71%",
+   "term": "Pass@1 (run-1, MCPMark Verified, 127 tâches)",
+   "scale": "percent",
+   "precision": {
+    "model": "printed",
+    "step": 0.01
+   },
+   "id": "F22"
+  },
+  {
+   "says": "note",
+   "about": "claude-fable-5-max",
+   "value": "DOUBT: Single-run evaluation (run-1) only; whole system (MCPMark agent harness); the name of the row carries the effort and the real model is in actual_model_name",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F23"
+  },
+  {
+   "says": "note",
+   "about": "claude-fable-5-max",
+   "value": "research agent note: Les 8 modèles de la page lus un à un (tableau + bloc JSON des tokens). « Single-run evaluation (run-1) only; Pass@4 and Pass^4 are not applicable. » Coût par run : « - » partout (per_run_cost null) ; je donne les tokens (entrée/sortie par run) sans prix. Le nom de la ligne porte l'effort (max, xhigh), le modèle réel est dans actual_model_name. Harnais : MCPMark (agent MCP de l'initiative EVAL SYS), système entier (drapeau) ; la page ne nomme pas de route. Aucun coût en argent. Page mise à jour le 20 juil. 2026 : antérieure à notre dernière salve mais absente de nos findings. La page principale https://mcpmark.ai/ (capturée aussi, mcpmark2.html) ne montre que les 127 tâches et « 8 Models Ranking ».",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F24"
+  },
+  {
+   "says": "note",
+   "about": "claude-fable-5-max",
+   "value": "cost/tokens as read by the research agent: cost=- (« Cost per run » : « - », per_run_cost: null) tokens=87846158 entrée + 1145145 sortie par run (per_run_input_tokens, per_run_output_tokens)",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F25"
+  },
+  {
+   "says": "model-name",
+   "about": "kimi-k2-7-code",
+   "value": "kimi-k2-7-code",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "Verified Leaderboard, rang 5, ligne kimi-k2-7-code ; temps moyen 403.89s ; Filesystem 76.67%, Github 73.91%, Notion 85.71%, Playwright 84.00%, Postgres 90.48%",
+   "quote": "MoonshotAIkimi-k2-7-codekimi-k2.7-code | 81.89% | 403.89s | - | 76.67% | 73.91% | 85.71% | 84.00% | 90.48%",
+   "id": "F26",
+   "note": "[level as converted: written] DOUBT (integration 20, point 6): a doubt of the kind « model » written by the conversion in a note of this row; put on the model fact (decision Q1 of 22 Dec 2026, rule place.py of integration 19). DOUBT (integration 20, point 6): « système entier » (INTEG20: the flags of the salvo leave the fit); put on the model fact."
+  },
+  {
+   "says": "note",
+   "about": "kimi-k2-7-code",
+   "value": "effort not written in the source",
+   "level": "not-established:absent",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F27"
+  },
+  {
+   "says": "score",
+   "about": "kimi-k2-7-code",
+   "value": "81.89",
+   "level": "written",
+   "form": "table-cell",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "Verified Leaderboard, rang 5, ligne kimi-k2-7-code ; temps moyen 403.89s ; Filesystem 76.67%, Github 73.91%, Notion 85.71%, Playwright 84.00%, Postgres 90.48%",
+   "quote": "MoonshotAIkimi-k2-7-codekimi-k2.7-code | 81.89% | 403.89s | - | 76.67% | 73.91% | 85.71% | 84.00% | 90.48%",
+   "term": "Pass@1 (run-1, MCPMark Verified, 127 tâches)",
+   "scale": "percent",
+   "precision": {
+    "model": "printed",
+    "step": 0.01
+   },
+   "id": "F28"
+  },
+  {
+   "says": "note",
+   "about": "kimi-k2-7-code",
+   "value": "DOUBT: Single-run evaluation (run-1) only; whole system (MCPMark agent harness); the name of the row carries the effort and the real model is in actual_model_name",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F29"
+  },
+  {
+   "says": "note",
+   "about": "kimi-k2-7-code",
+   "value": "research agent note: Les 8 modèles de la page lus un à un (tableau + bloc JSON des tokens). « Single-run evaluation (run-1) only; Pass@4 and Pass^4 are not applicable. » Coût par run : « - » partout (per_run_cost null) ; je donne les tokens (entrée/sortie par run) sans prix. Le nom de la ligne porte l'effort (max, xhigh), le modèle réel est dans actual_model_name. Harnais : MCPMark (agent MCP de l'initiative EVAL SYS), système entier (drapeau) ; la page ne nomme pas de route. Aucun coût en argent. Page mise à jour le 20 juil. 2026 : antérieure à notre dernière salve mais absente de nos findings. La page principale https://mcpmark.ai/ (capturée aussi, mcpmark2.html) ne montre que les 127 tâches et « 8 Models Ranking ».",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F30"
+  },
+  {
+   "says": "note",
+   "about": "kimi-k2-7-code",
+   "value": "cost/tokens as read by the research agent: cost=- (« Cost per run » : « - », per_run_cost: null) tokens=101733361 entrée + 1103489 sortie par run (per_run_input_tokens, per_run_output_tokens)",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F31"
+  },
+  {
+   "says": "model-name",
+   "about": "claude-opus-4-8-max",
+   "value": "claude-opus-4-8-max",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "Verified Leaderboard, rang 6, ligne claude-opus-4-8-max ; temps moyen - ; Filesystem 86.67%, Github 56.52%, Notion 78.57%, Playwright 68.00%, Postgres 90.48%",
+   "quote": "#6 | Claudeclaude-opus-4-8-maxclaude-opus-4.8 | 76.38% | - | - | 86.67% | 56.52% | 78.57% | 68.00% | 90.48%",
+   "id": "F32",
+   "note": "[level as converted: written] DOUBT (integration 20, point 6): a doubt of the kind « model » written by the conversion in a note of this row; put on the model fact (decision Q1 of 22 Dec 2026, rule place.py of integration 19). DOUBT (integration 20, point 6): « système entier » (INTEG20: the flags of the salvo leave the fit); put on the model fact."
+  },
+  {
+   "says": "effort-label",
+   "about": "claude-opus-4-8-max",
+   "value": "max",
+   "level": "not-established:ambiguous",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "text of the paper",
+   "quote": "claude-opus-4-8-max",
+   "id": "F33",
+   "note": "[level as converted: written] DOUBT (integration 20, point 6): a doubt of the kind « effort » written by the conversion in a note of this row; put on the effort fact (decision Q1 of 22 Dec 2026, rule place.py of integration 19)."
+  },
+  {
+   "says": "score",
+   "about": "claude-opus-4-8-max",
+   "value": "76.38",
+   "level": "written",
+   "form": "table-cell",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "Verified Leaderboard, rang 6, ligne claude-opus-4-8-max ; temps moyen - ; Filesystem 86.67%, Github 56.52%, Notion 78.57%, Playwright 68.00%, Postgres 90.48%",
+   "quote": "#6 | Claudeclaude-opus-4-8-maxclaude-opus-4.8 | 76.38% | - | - | 86.67% | 56.52% | 78.57% | 68.00% | 90.48%",
+   "term": "Pass@1 (run-1, MCPMark Verified, 127 tâches)",
+   "scale": "percent",
+   "precision": {
+    "model": "printed",
+    "step": 0.01
+   },
+   "id": "F34"
+  },
+  {
+   "says": "note",
+   "about": "claude-opus-4-8-max",
+   "value": "DOUBT: Single-run evaluation (run-1) only; whole system (MCPMark agent harness); the name of the row carries the effort and the real model is in actual_model_name",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F35"
+  },
+  {
+   "says": "note",
+   "about": "claude-opus-4-8-max",
+   "value": "research agent note: Les 8 modèles de la page lus un à un (tableau + bloc JSON des tokens). « Single-run evaluation (run-1) only; Pass@4 and Pass^4 are not applicable. » Coût par run : « - » partout (per_run_cost null) ; je donne les tokens (entrée/sortie par run) sans prix. Le nom de la ligne porte l'effort (max, xhigh), le modèle réel est dans actual_model_name. Harnais : MCPMark (agent MCP de l'initiative EVAL SYS), système entier (drapeau) ; la page ne nomme pas de route. Aucun coût en argent. Page mise à jour le 20 juil. 2026 : antérieure à notre dernière salve mais absente de nos findings. La page principale https://mcpmark.ai/ (capturée aussi, mcpmark2.html) ne montre que les 127 tâches et « 8 Models Ranking ».",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F36"
+  },
+  {
+   "says": "note",
+   "about": "claude-opus-4-8-max",
+   "value": "cost/tokens as read by the research agent: cost=- (« Cost per run » : « - », per_run_cost: null) tokens=non disponible (scores-only)",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F37"
+  },
+  {
+   "says": "model-name",
+   "about": "kimi-k2-6",
+   "value": "kimi-k2-6",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "Verified Leaderboard, rang 7, ligne kimi-k2-6 ; temps moyen - ; Filesystem 70.00%, Github 60.87%, Notion 73.21%, Playwright 76.00%, Postgres 85.71%",
+   "quote": "MoonshotAIkimi-k2-6kimi-k2.6 | 72.83% | - | - | 70.00% | 60.87% | 73.21% | 76.00% | 85.71%",
+   "id": "F38",
+   "note": "[level as converted: written] DOUBT (integration 20, point 6): a doubt of the kind « model » written by the conversion in a note of this row; put on the model fact (decision Q1 of 22 Dec 2026, rule place.py of integration 19). DOUBT (integration 20, point 6): « système entier » (INTEG20: the flags of the salvo leave the fit); put on the model fact."
+  },
+  {
+   "says": "note",
+   "about": "kimi-k2-6",
+   "value": "effort not written in the source",
+   "level": "not-established:absent",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F39"
+  },
+  {
+   "says": "score",
+   "about": "kimi-k2-6",
+   "value": "72.83",
+   "level": "written",
+   "form": "table-cell",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "Verified Leaderboard, rang 7, ligne kimi-k2-6 ; temps moyen - ; Filesystem 70.00%, Github 60.87%, Notion 73.21%, Playwright 76.00%, Postgres 85.71%",
+   "quote": "MoonshotAIkimi-k2-6kimi-k2.6 | 72.83% | - | - | 70.00% | 60.87% | 73.21% | 76.00% | 85.71%",
+   "term": "Pass@1 (run-1, MCPMark Verified, 127 tâches)",
+   "scale": "percent",
+   "precision": {
+    "model": "printed",
+    "step": 0.01
+   },
+   "id": "F40"
+  },
+  {
+   "says": "note",
+   "about": "kimi-k2-6",
+   "value": "DOUBT: Single-run evaluation (run-1) only; whole system (MCPMark agent harness); the name of the row carries the effort and the real model is in actual_model_name",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F41"
+  },
+  {
+   "says": "note",
+   "about": "kimi-k2-6",
+   "value": "research agent note: Les 8 modèles de la page lus un à un (tableau + bloc JSON des tokens). « Single-run evaluation (run-1) only; Pass@4 and Pass^4 are not applicable. » Coût par run : « - » partout (per_run_cost null) ; je donne les tokens (entrée/sortie par run) sans prix. Le nom de la ligne porte l'effort (max, xhigh), le modèle réel est dans actual_model_name. Harnais : MCPMark (agent MCP de l'initiative EVAL SYS), système entier (drapeau) ; la page ne nomme pas de route. Aucun coût en argent. Page mise à jour le 20 juil. 2026 : antérieure à notre dernière salve mais absente de nos findings. La page principale https://mcpmark.ai/ (capturée aussi, mcpmark2.html) ne montre que les 127 tâches et « 8 Models Ranking ».",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F42"
+  },
+  {
+   "says": "note",
+   "about": "kimi-k2-6",
+   "value": "cost/tokens as read by the research agent: cost=- (« Cost per run » : « - », per_run_cost: null) tokens=non disponible (scores-only)",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F43"
+  },
+  {
+   "says": "model-name",
+   "about": "deepseek-v4-pro-max",
+   "value": "deepseek-v4-pro-max",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "Verified Leaderboard, rang 8, ligne deepseek-v4-pro-max ; temps moyen 147.98s ; Filesystem 76.67%, Github 47.83%, Notion 71.43%, Playwright 72.00%, Postgres 90.48%",
+   "quote": "DeepSeekdeepseek-v4-pro-maxdeepseek-v4-pro | 71.65% | 147.98s | - | 76.67% | 47.83% | 71.43% | 72.00% | 90.48%",
+   "id": "F44",
+   "note": "[level as converted: written] DOUBT (integration 20, point 6): a doubt of the kind « model » written by the conversion in a note of this row; put on the model fact (decision Q1 of 22 Dec 2026, rule place.py of integration 19). DOUBT (integration 20, point 6): « système entier » (INTEG20: the flags of the salvo leave the fit); put on the model fact."
+  },
+  {
+   "says": "effort-label",
+   "about": "deepseek-v4-pro-max",
+   "value": "max",
+   "level": "not-established:ambiguous",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "text of the paper",
+   "quote": "deepseek-v4-pro-max",
+   "id": "F45",
+   "note": "[level as converted: written] DOUBT (integration 20, point 6): a doubt of the kind « effort » written by the conversion in a note of this row; put on the effort fact (decision Q1 of 22 Dec 2026, rule place.py of integration 19)."
+  },
+  {
+   "says": "score",
+   "about": "deepseek-v4-pro-max",
+   "value": "71.65",
+   "level": "written",
+   "form": "table-cell",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "Verified Leaderboard, rang 8, ligne deepseek-v4-pro-max ; temps moyen 147.98s ; Filesystem 76.67%, Github 47.83%, Notion 71.43%, Playwright 72.00%, Postgres 90.48%",
+   "quote": "DeepSeekdeepseek-v4-pro-maxdeepseek-v4-pro | 71.65% | 147.98s | - | 76.67% | 47.83% | 71.43% | 72.00% | 90.48%",
+   "term": "Pass@1 (run-1, MCPMark Verified, 127 tâches)",
+   "scale": "percent",
+   "precision": {
+    "model": "printed",
+    "step": 0.01
+   },
+   "id": "F46"
+  },
+  {
+   "says": "note",
+   "about": "deepseek-v4-pro-max",
+   "value": "DOUBT: Single-run evaluation (run-1) only; whole system (MCPMark agent harness); the name of the row carries the effort and the real model is in actual_model_name",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F47"
+  },
+  {
+   "says": "note",
+   "about": "deepseek-v4-pro-max",
+   "value": "research agent note: Les 8 modèles de la page lus un à un (tableau + bloc JSON des tokens). « Single-run evaluation (run-1) only; Pass@4 and Pass^4 are not applicable. » Coût par run : « - » partout (per_run_cost null) ; je donne les tokens (entrée/sortie par run) sans prix. Le nom de la ligne porte l'effort (max, xhigh), le modèle réel est dans actual_model_name. Harnais : MCPMark (agent MCP de l'initiative EVAL SYS), système entier (drapeau) ; la page ne nomme pas de route. Aucun coût en argent. Page mise à jour le 20 juil. 2026 : antérieure à notre dernière salve mais absente de nos findings. La page principale https://mcpmark.ai/ (capturée aussi, mcpmark2.html) ne montre que les 127 tâches et « 8 Models Ranking ».",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F48"
+  },
+  {
+   "says": "note",
+   "about": "deepseek-v4-pro-max",
+   "value": "cost/tokens as read by the research agent: cost=- (« Cost per run » : « - », per_run_cost: null) tokens=146776305 entrée + 1175426 sortie par run (per_run_input_tokens, per_run_output_tokens)",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/mcpmark-verified.txt",
+   "where": "research note / conversion reading",
+   "id": "F49"
+  }
+ ]
+}

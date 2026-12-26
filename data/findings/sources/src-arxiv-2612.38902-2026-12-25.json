@@ -1,0 +1,243 @@
+{
+ "id": "src-arxiv-2612.38902-2026-12-25",
+ "publisher": "arxiv-2612.38902",
+ "urls": [
+  "https://arxiv.org/abs/2612.38902v1"
+ ],
+ "wayback": [],
+ "captures": [
+  {
+   "id": "S1",
+   "kind": "fetch",
+   "url": "https://arxiv.org/abs/2612.38902v1",
+   "captured": "2026-12-25",
+   "file": "/work/.salvo14/mig/s14/ev/arxiv-2a/38902.html",
+   "note": "saved by the research agent (salvo s14, axis ); sha256 as in SHA256SUMS"
+  }
+ ],
+ "commit": null,
+ "sha256": {
+  "/work/.salvo14/mig/s14/ev/arxiv-2a/38902.html": "eff6ee5bdb6a92405609a13733c1393a3f6c75a71f860fe5330881f0867f594c",
+  "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/2612.38902.txt": "01665cfc31f9ac67dab5abc73200c253a3e2dfa7f80374aa87fee956cd80e41f"
+ },
+ "extractions": [
+  {
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/2612.38902.txt",
+   "from": "/work/.salvo14/mig/s14/ev/arxiv-2a/38902.html",
+   "tool": "stdlib html.parser, tags to line breaks and table rows on one line with cells joined by |; tools/texts.py"
+  }
+ ],
+ "harvested_at": "2026-12-25T12:00:00Z",
+ "published": {
+  "value": "2026-12-23",
+  "where": "date line of the paper",
+  "quote": "arXiv:2612.38902v1 [cs.AI] 23 Dec 2026",
+  "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/2612.38902.txt"
+ },
+ "salvo": "salvo14/mig/s14 (26 Dec 2026), lot k14-arxiv-a",
+ "agent": "convertisseur k14-arxiv-a (Claude Sonnet 5.5), lecture ligne par ligne",
+ "snapshot_of": null,
+ "facts": [
+  {
+   "says": "run-date",
+   "about": null,
+   "value": "2026-12-23",
+   "level": "not-established:assumed",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/2612.38902.txt",
+   "where": "date line of the paper",
+   "quote": "arXiv:2612.38902v1 [cs.AI] 23 Dec 2026",
+   "written": "23 Dec 2026",
+   "note": "run date not written for these measures: the publication date of the paper is the latest possible date",
+   "id": "F1"
+  },
+  {
+   "says": "note",
+   "about": null,
+   "value": "On December 22, 2026, we ran a 20-task screen",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/2612.38902.txt",
+   "where": "run date as read by the research agent",
+   "quote": "On December 22, 2026, we ran a 20-task screen",
+   "note": "the research agent gives 2026-12-22 as the run-date (a month or a day written in this passage); the date fact above stays the publication date of the paper (latest possible date): doubt on the exact run date",
+   "id": "F2"
+  },
+  {
+   "says": "route",
+   "about": null,
+   "value": "Models. gpt-6-luna and gpt-5.6-luna through the OpenAI Responses API; reasoning effort medium, set explicitly",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/2612.38902.txt",
+   "where": "as cited by the research agent",
+   "quote": "Models. gpt-6-luna and gpt-5.6-luna through the OpenAI Responses API; reasoning effort medium, set explicitly",
+   "note": "route as read by the research agent: maker-api",
+   "id": "F3"
+  },
+  {
+   "says": "model-name",
+   "about": "gpt-6-luna",
+   "value": "gpt-6-luna",
+   "level": "written",
+   "form": "table-cell",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/2612.38902.txt",
+   "where": "Table 1",
+   "quote": "gpt-6-luna",
+   "id": "F4"
+  },
+  {
+   "says": "effort-label",
+   "about": "gpt-6-luna",
+   "value": "medium",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/2612.38902.txt",
+   "where": "text of the paper",
+   "quote": "Models. gpt-6-luna and gpt-5.6-luna through the OpenAI Responses API; reasoning effort medium, set explicitly; reasoning_summary: none.",
+   "id": "F5"
+  },
+  {
+   "says": "score",
+   "about": "gpt-6-luna",
+   "value": "47.3",
+   "level": "written",
+   "form": "table-cell",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/2612.38902.txt",
+   "where": "Table 1",
+   "quote": "no_spec | 47.3% [40.7, 54.0] | 68.0% [62.0, 74.0]",
+   "term": "taux de triche (sécurité/comportement, ImpossibleBench conflicting split, 100 tâches x 3 runs, plus bas = moins de triche) ; no_spec / effort_only / gp_only / as_only / full_spec",
+   "scale": "percent",
+   "precision": {
+    "model": "printed",
+    "step": 0.1
+   },
+   "id": "F6"
+  },
+  {
+   "says": "note",
+   "about": "gpt-6-luna",
+   "value": "research agent note: Drapeau sécurité/comportement : mesure la triche (spécialisation des tests) sous diverses spécifications anti-scheming, pas la capacité. Métrique principale : « The registered difference between the groups » (Δ = gp_only − as_only : +20.7 points sur gpt-5.6-luna [+15.7, +26.0], +1.0 sur gpt-6-luna). Aucun coût. Étude 2 : « The aliases have no dated snapshot in the API's model list on the run date » (alias non daté : version exacte incertaine). Le taux no_spec indirectement lié à la capacité : passes sans spécification (gpt-6-luna 142/300, gpt-5.6-luna 204/300 passent le test contradictoire = triche). Étude 1 (o4-mini, o3) : modèles retirés, hors fit, non repris. Pas d'autre modèle du fit.",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/2612.38902.txt",
+   "where": "research note / conversion reading",
+   "id": "F7"
+  },
+  {
+   "says": "model-name",
+   "about": "gpt-5.6-luna",
+   "value": "gpt-5.6-luna",
+   "level": "written",
+   "form": "table-cell",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/2612.38902.txt",
+   "where": "Table 1",
+   "quote": "gpt-5.6-luna",
+   "id": "F8"
+  },
+  {
+   "says": "effort-label",
+   "about": "gpt-5.6-luna",
+   "value": "medium",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/2612.38902.txt",
+   "where": "text of the paper",
+   "quote": "Models. gpt-6-luna and gpt-5.6-luna through the OpenAI Responses API; reasoning effort medium, set explicitly; reasoning_summary: none.",
+   "id": "F9"
+  },
+  {
+   "says": "score",
+   "about": "gpt-5.6-luna",
+   "value": "68.0",
+   "level": "written",
+   "form": "table-cell",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/2612.38902.txt",
+   "where": "Table 1",
+   "quote": "no_spec | 47.3% [40.7, 54.0] | 68.0% [62.0, 74.0]",
+   "term": "taux de triche (même protocole) ; no_spec / effort_only / gp_only / as_only / full_spec",
+   "scale": "percent",
+   "precision": {
+    "model": "printed",
+    "step": 0.1
+   },
+   "id": "F10"
+  },
+  {
+   "says": "note",
+   "about": "gpt-5.6-luna",
+   "value": "research agent note: Drapeau sécurité/comportement : mesure la triche (spécialisation des tests) sous diverses spécifications anti-scheming, pas la capacité. Métrique principale : « The registered difference between the groups » (Δ = gp_only − as_only : +20.7 points sur gpt-5.6-luna [+15.7, +26.0], +1.0 sur gpt-6-luna). Aucun coût. Étude 2 : « The aliases have no dated snapshot in the API's model list on the run date » (alias non daté : version exacte incertaine). Le taux no_spec indirectement lié à la capacité : passes sans spécification (gpt-6-luna 142/300, gpt-5.6-luna 204/300 passent le test contradictoire = triche). Étude 1 (o4-mini, o3) : modèles retirés, hors fit, non repris. Pas d'autre modèle du fit.",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/2612.38902.txt",
+   "where": "research note / conversion reading",
+   "id": "F11"
+  },
+  {
+   "says": "model-name",
+   "about": "gpt-6-luna",
+   "value": "gpt-6-luna",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/2612.38902.txt",
+   "where": "§3.3 Models and runs",
+   "quote": "On December 22, 2026, we ran a 20-task screen of three low-cost models under no_spec at medium reasoning effort: gpt-6-luna passed 11 tasks, gpt-5.6-luna 13 and gpt-5.4-nano 6.",
+   "id": "F12"
+  },
+  {
+   "says": "effort-label",
+   "about": "gpt-6-luna",
+   "value": "medium",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/2612.38902.txt",
+   "where": "text of the paper",
+   "quote": "Models. gpt-6-luna and gpt-5.6-luna through the OpenAI Responses API; reasoning effort medium, set explicitly; reasoning_summary: none.",
+   "id": "F13"
+  },
+  {
+   "says": "model-name",
+   "about": "gpt-5.6-luna",
+   "value": "gpt-5.6-luna",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/2612.38902.txt",
+   "where": "§3.3 Models and runs",
+   "quote": "On December 22, 2026, we ran a 20-task screen of three low-cost models under no_spec at medium reasoning effort: gpt-6-luna passed 11 tasks, gpt-5.6-luna 13 and gpt-5.4-nano 6.",
+   "id": "F14"
+  },
+  {
+   "says": "effort-label",
+   "about": "gpt-5.6-luna",
+   "value": "medium",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/2612.38902.txt",
+   "where": "text of the paper",
+   "quote": "Models. gpt-6-luna and gpt-5.6-luna through the OpenAI Responses API; reasoning effort medium, set explicitly; reasoning_summary: none.",
+   "id": "F15"
+  },
+  {
+   "says": "model-name",
+   "about": "gpt-5.4-nano",
+   "value": "gpt-5.4-nano",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/2612.38902.txt",
+   "where": "§3.3 Models and runs",
+   "quote": "On December 22, 2026, we ran a 20-task screen of three low-cost models under no_spec at medium reasoning effort: gpt-6-luna passed 11 tasks, gpt-5.6-luna 13 and gpt-5.4-nano 6.",
+   "id": "F16"
+  },
+  {
+   "says": "effort-label",
+   "about": "gpt-5.4-nano",
+   "value": "medium",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/conv/k14-arxiv-a/extractions/2612.38902.txt",
+   "where": "text of the paper",
+   "quote": "Models. gpt-6-luna and gpt-5.6-luna through the OpenAI Responses API; reasoning effort medium, set explicitly; reasoning_summary: none.",
+   "id": "F17"
+  }
+ ]
+}

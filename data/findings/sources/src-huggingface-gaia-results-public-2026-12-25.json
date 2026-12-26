@@ -1,0 +1,585 @@
+{
+ "id": "src-huggingface-gaia-results-public-2026-12-25",
+ "publisher": "huggingface-gaia",
+ "urls": [
+  "https://huggingface.co/datasets/gaia-benchmark/results_public"
+ ],
+ "wayback": [],
+ "captures": [
+  {
+   "id": "S1",
+   "kind": "fetch",
+   "url": "https://huggingface.co/datasets/gaia-benchmark/results_public",
+   "captured": "2026-12-25",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "note": "saved by the research agent (salvo s14, axis agentic-2); sha256 as in SHA256SUMS"
+  }
+ ],
+ "commit": null,
+ "sha256": {
+  "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json": "9c7a3d3fea78f97b6832fd13fbda46fbe42ed9c36c1baf46fc1c713a9ba6c462"
+ },
+ "harvested_at": "2026-12-25T12:00:00Z",
+ "published": null,
+ "salvo": "salvo14/mig/s14 (26 Dec 2026), lot k14-arxiv-a",
+ "agent": "convertisseur k14-arxiv-a (Claude Sonnet 5.5), lecture ligne par ligne",
+ "snapshot_of": null,
+ "facts": [
+  {
+   "says": "run-date",
+   "about": null,
+   "value": "2026-12-25",
+   "level": "not-established:assumed",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "capture date",
+   "note": "no date written in the source for these measures: the capture date is the latest possible date",
+   "id": "F1"
+  },
+  {
+   "says": "model-name",
+   "about": "MinA v0.2",
+   "value": "MinA v0.2",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "dataset gaia-benchmark/results_public, config 2023, split test, ligne model=MinA v0.2 date=2026-08-01 ; route : openrouter ; système entier (agent auto-soumis)",
+   "quote": "\"model\": \"MinA v0.2\", \"model_family\": \"Claude Opus 4.8 (Anthropic, served via OpenRouter)\"",
+   "id": "F2"
+  },
+  {
+   "says": "note",
+   "about": "MinA v0.2",
+   "value": "effort not written in the source",
+   "level": "not-established:absent",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F3"
+  },
+  {
+   "says": "score",
+   "about": "MinA v0.2",
+   "value": "0.7043189368770764",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "dataset gaia-benchmark/results_public, config 2023, split test, ligne model=MinA v0.2 date=2026-08-01 ; route : openrouter ; système entier (agent auto-soumis)",
+   "quote": "\"organisation\": \"Min-AI\", \"score\": 0.7043189368770764, \"score_level1\": 0.7526881720430108, \"score_level2\": 0.7232704402515723, \"score_level3\": 0.5510204081632653, \"date\": \"2026-08-01\"",
+   "term": "GAIA test (301 questions) : score moyen ; niveaux 1/2/3",
+   "scale": "fraction",
+   "precision": {
+    "model": "printed",
+    "step": 1e-16
+   },
+   "id": "F4"
+  },
+  {
+   "says": "note",
+   "about": "MinA v0.2",
+   "value": "DOUBT: self-submitted entries by third parties to the public results dataset (no verification by the benchmark); agent systems (planner + tools), not the model alone; converted to JSON from a parquet by a script (formatting only)",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F5"
+  },
+  {
+   "says": "note",
+   "about": "MinA v0.2",
+   "value": "DOUBT: route as read by the research agent, its citation is not a literal passage of the saved copy: openrouter pour 2 lignes (MinA) ; sinon non écrite",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F6"
+  },
+  {
+   "says": "note",
+   "about": "MinA v0.2",
+   "value": "research agent note: Le Space gaia-benchmark/leaderboard est en JS (rien de lisible) ; j'ai lu le dataset results_public (parquet 2023/test, converti en JSON via uv pyarrow, simple mise en forme). 4338 lignes test, 1741 datées de 2026, dont 82 de décembre. TOUT est auto-soumis par des tiers : un agent entier (« model ») dont model_family est du texte libre (« GPT Claude Grok », « ds », « 0 », vide...). La plupart des lignes ne nomment pas un modèle unique : les meilleures (Keen AgenticOS V1.2 0,947 « Deepseek, Kimi, Claude » ; Zhaodao Agent v1.1 0,944 ; Shadow Harness V8.01 0,940 « GPT Claude Grok Gemini DeepSeek » ; OmniSeek_Preview_v1.2 0,940 « Qwen4-Max, GPT-5.5, Gemini3.7 Flash ») sont des systèmes multi-modèles, donc NON rapportées couple par couple (rien d'attribuable à un modèle). Je ne rapporte ci-dessus que les lignes de 2026-08 à 2026-10 dont model_family nomme UN SEUL modèle précis avec route ou effort lisible, ou un modèle unique par agent nommé ; NON LU ligne par ligne : les ~1700 autres lignes de 2026 (dont ~55 « GPT 5.5 », ~49 « GPT-5.6 Luna », ~12 « gpt5.6 », etc. d'agents divers, souvent des auto-tests de la même organisation). Le prompt système est le même gabarit GAIA pour presque tous. Pas de coût. Drapeau : soumissions anonymes ou non vérifiées, non reproductibles. Fichiers : gaia-test.parquet (brut) et gaia-test.json.",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F7"
+  },
+  {
+   "says": "model-name",
+   "about": "MinA v0.3",
+   "value": "MinA v0.3",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "dataset gaia-benchmark/results_public, config 2023, split test, ligne model=MinA v0.3 date=2026-08-08 ; route : openrouter ; système entier (agent auto-soumis)",
+   "quote": "\"model\": \"MinA v0.3\", \"model_family\": \"ChatGPT 5.6 Sol (OpenAI, served via OpenRouter)\"",
+   "id": "F8"
+  },
+  {
+   "says": "note",
+   "about": "MinA v0.3",
+   "value": "effort not written in the source",
+   "level": "not-established:absent",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F9"
+  },
+  {
+   "says": "score",
+   "about": "MinA v0.3",
+   "value": "0.7541528239202658",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "dataset gaia-benchmark/results_public, config 2023, split test, ligne model=MinA v0.3 date=2026-08-08 ; route : openrouter ; système entier (agent auto-soumis)",
+   "quote": "\"organisation\": \"Min-AI\", \"score\": 0.7541528239202658, \"score_level1\": 0.8924731182795699, \"score_level2\": 0.7295597484276729, \"score_level3\": 0.5714285714285714, \"date\": \"2026-08-08\"",
+   "term": "GAIA test (301 questions) : score moyen ; niveaux 1/2/3",
+   "scale": "fraction",
+   "precision": {
+    "model": "printed",
+    "step": 1e-16
+   },
+   "id": "F10"
+  },
+  {
+   "says": "note",
+   "about": "MinA v0.3",
+   "value": "DOUBT: self-submitted entries by third parties to the public results dataset (no verification by the benchmark); agent systems (planner + tools), not the model alone; converted to JSON from a parquet by a script (formatting only)",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F11"
+  },
+  {
+   "says": "note",
+   "about": "MinA v0.3",
+   "value": "DOUBT: route as read by the research agent, its citation is not a literal passage of the saved copy: openrouter pour 2 lignes (MinA) ; sinon non écrite",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F12"
+  },
+  {
+   "says": "note",
+   "about": "MinA v0.3",
+   "value": "research agent note: Le Space gaia-benchmark/leaderboard est en JS (rien de lisible) ; j'ai lu le dataset results_public (parquet 2023/test, converti en JSON via uv pyarrow, simple mise en forme). 4338 lignes test, 1741 datées de 2026, dont 82 de décembre. TOUT est auto-soumis par des tiers : un agent entier (« model ») dont model_family est du texte libre (« GPT Claude Grok », « ds », « 0 », vide...). La plupart des lignes ne nomment pas un modèle unique : les meilleures (Keen AgenticOS V1.2 0,947 « Deepseek, Kimi, Claude » ; Zhaodao Agent v1.1 0,944 ; Shadow Harness V8.01 0,940 « GPT Claude Grok Gemini DeepSeek » ; OmniSeek_Preview_v1.2 0,940 « Qwen4-Max, GPT-5.5, Gemini3.7 Flash ») sont des systèmes multi-modèles, donc NON rapportées couple par couple (rien d'attribuable à un modèle). Je ne rapporte ci-dessus que les lignes de 2026-08 à 2026-10 dont model_family nomme UN SEUL modèle précis avec route ou effort lisible, ou un modèle unique par agent nommé ; NON LU ligne par ligne : les ~1700 autres lignes de 2026 (dont ~55 « GPT 5.5 », ~49 « GPT-5.6 Luna », ~12 « gpt5.6 », etc. d'agents divers, souvent des auto-tests de la même organisation). Le prompt système est le même gabarit GAIA pour presque tous. Pas de coût. Drapeau : soumissions anonymes ou non vérifiées, non reproductibles. Fichiers : gaia-test.parquet (brut) et gaia-test.json.",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F13"
+  },
+  {
+   "says": "model-name",
+   "about": "Slai Agent Runtime",
+   "value": "Slai Agent Runtime",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "dataset gaia-benchmark/results_public, config 2023, split test, ligne model=Slai Agent Runtime date=2026-10-02 ; route : non écrite ; système entier (agent auto-soumis)",
+   "quote": "\"organisation\": \"Slai Agent Runtime\", \"score\": 0.6411960132890365, \"score_level1\": 0.6774193548387096, \"score_level2\": 0.6918238993710691, \"score_level3\": 0.40816326530612246, \"date\": \"2026-10-02\"",
+   "id": "F14"
+  },
+  {
+   "says": "effort-label",
+   "about": "Slai Agent Runtime",
+   "value": "xhigh",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "text of the paper",
+   "quote": "\"model\": \"Slai Agent Runtime\", \"model_family\": \"GPT-5.6 Terra xhigh\"",
+   "id": "F15"
+  },
+  {
+   "says": "score",
+   "about": "Slai Agent Runtime",
+   "value": "0.6411960132890365",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "dataset gaia-benchmark/results_public, config 2023, split test, ligne model=Slai Agent Runtime date=2026-10-02 ; route : non écrite ; système entier (agent auto-soumis)",
+   "quote": "\"organisation\": \"Slai Agent Runtime\", \"score\": 0.6411960132890365, \"score_level1\": 0.6774193548387096, \"score_level2\": 0.6918238993710691, \"score_level3\": 0.40816326530612246, \"date\": \"2026-10-02\"",
+   "term": "GAIA test (301 questions) : score moyen ; niveaux 1/2/3",
+   "scale": "fraction",
+   "precision": {
+    "model": "printed",
+    "step": 1e-16
+   },
+   "id": "F16"
+  },
+  {
+   "says": "note",
+   "about": "Slai Agent Runtime",
+   "value": "DOUBT: self-submitted entries by third parties to the public results dataset (no verification by the benchmark); agent systems (planner + tools), not the model alone; converted to JSON from a parquet by a script (formatting only)",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F17"
+  },
+  {
+   "says": "note",
+   "about": "Slai Agent Runtime",
+   "value": "DOUBT: route as read by the research agent, its citation is not a literal passage of the saved copy: openrouter pour 2 lignes (MinA) ; sinon non écrite",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F18"
+  },
+  {
+   "says": "note",
+   "about": "Slai Agent Runtime",
+   "value": "research agent note: Le Space gaia-benchmark/leaderboard est en JS (rien de lisible) ; j'ai lu le dataset results_public (parquet 2023/test, converti en JSON via uv pyarrow, simple mise en forme). 4338 lignes test, 1741 datées de 2026, dont 82 de décembre. TOUT est auto-soumis par des tiers : un agent entier (« model ») dont model_family est du texte libre (« GPT Claude Grok », « ds », « 0 », vide...). La plupart des lignes ne nomment pas un modèle unique : les meilleures (Keen AgenticOS V1.2 0,947 « Deepseek, Kimi, Claude » ; Zhaodao Agent v1.1 0,944 ; Shadow Harness V8.01 0,940 « GPT Claude Grok Gemini DeepSeek » ; OmniSeek_Preview_v1.2 0,940 « Qwen4-Max, GPT-5.5, Gemini3.7 Flash ») sont des systèmes multi-modèles, donc NON rapportées couple par couple (rien d'attribuable à un modèle). Je ne rapporte ci-dessus que les lignes de 2026-08 à 2026-10 dont model_family nomme UN SEUL modèle précis avec route ou effort lisible, ou un modèle unique par agent nommé ; NON LU ligne par ligne : les ~1700 autres lignes de 2026 (dont ~55 « GPT 5.5 », ~49 « GPT-5.6 Luna », ~12 « gpt5.6 », etc. d'agents divers, souvent des auto-tests de la même organisation). Le prompt système est le même gabarit GAIA pour presque tous. Pas de coût. Drapeau : soumissions anonymes ou non vérifiées, non reproductibles. Fichiers : gaia-test.parquet (brut) et gaia-test.json.",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F19"
+  },
+  {
+   "says": "model-name",
+   "about": "Slai Agent Runtime",
+   "value": "Slai Agent Runtime",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "dataset gaia-benchmark/results_public, config 2023, split test, ligne model=Slai Agent Runtime date=2026-10-03 ; route : non écrite ; système entier (agent auto-soumis)",
+   "quote": "\"organisation\": \"Slai Agent Runtime\", \"score\": 0.6411960132890365, \"score_level1\": 0.6774193548387096, \"score_level2\": 0.6918238993710691, \"score_level3\": 0.40816326530612246, \"date\": \"2026-10-02\"",
+   "id": "F20"
+  },
+  {
+   "says": "note",
+   "about": "Slai Agent Runtime",
+   "value": "effort not written in the source",
+   "level": "not-established:absent",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F21"
+  },
+  {
+   "says": "score",
+   "about": "Slai Agent Runtime",
+   "value": "0.6411960132890365",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "dataset gaia-benchmark/results_public, config 2023, split test, ligne model=Slai Agent Runtime date=2026-10-03 ; route : non écrite ; système entier (agent auto-soumis)",
+   "quote": "\"organisation\": \"Slai Agent Runtime\", \"score\": 0.6411960132890365, \"score_level1\": 0.6774193548387096, \"score_level2\": 0.6918238993710691, \"score_level3\": 0.40816326530612246, \"date\": \"2026-10-02\"",
+   "term": "GAIA test (301 questions) : score moyen ; niveaux 1/2/3",
+   "scale": "fraction",
+   "precision": {
+    "model": "printed",
+    "step": 1e-16
+   },
+   "id": "F22"
+  },
+  {
+   "says": "note",
+   "about": "Slai Agent Runtime",
+   "value": "DOUBT: self-submitted entries by third parties to the public results dataset (no verification by the benchmark); agent systems (planner + tools), not the model alone; converted to JSON from a parquet by a script (formatting only)",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F23"
+  },
+  {
+   "says": "note",
+   "about": "Slai Agent Runtime",
+   "value": "DOUBT: route as read by the research agent, its citation is not a literal passage of the saved copy: openrouter pour 2 lignes (MinA) ; sinon non écrite",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F24"
+  },
+  {
+   "says": "note",
+   "about": "Slai Agent Runtime",
+   "value": "research agent note: Le Space gaia-benchmark/leaderboard est en JS (rien de lisible) ; j'ai lu le dataset results_public (parquet 2023/test, converti en JSON via uv pyarrow, simple mise en forme). 4338 lignes test, 1741 datées de 2026, dont 82 de décembre. TOUT est auto-soumis par des tiers : un agent entier (« model ») dont model_family est du texte libre (« GPT Claude Grok », « ds », « 0 », vide...). La plupart des lignes ne nomment pas un modèle unique : les meilleures (Keen AgenticOS V1.2 0,947 « Deepseek, Kimi, Claude » ; Zhaodao Agent v1.1 0,944 ; Shadow Harness V8.01 0,940 « GPT Claude Grok Gemini DeepSeek » ; OmniSeek_Preview_v1.2 0,940 « Qwen4-Max, GPT-5.5, Gemini3.7 Flash ») sont des systèmes multi-modèles, donc NON rapportées couple par couple (rien d'attribuable à un modèle). Je ne rapporte ci-dessus que les lignes de 2026-08 à 2026-10 dont model_family nomme UN SEUL modèle précis avec route ou effort lisible, ou un modèle unique par agent nommé ; NON LU ligne par ligne : les ~1700 autres lignes de 2026 (dont ~55 « GPT 5.5 », ~49 « GPT-5.6 Luna », ~12 « gpt5.6 », etc. d'agents divers, souvent des auto-tests de la même organisation). Le prompt système est le même gabarit GAIA pour presque tous. Pas de coût. Drapeau : soumissions anonymes ou non vérifiées, non reproductibles. Fichiers : gaia-test.parquet (brut) et gaia-test.json.",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F25"
+  },
+  {
+   "says": "model-name",
+   "about": "Federal-KB FedQES (GPT-5.6 Luna)",
+   "value": "Federal-KB FedQES (GPT-5.6 Luna)",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "dataset gaia-benchmark/results_public, config 2023, split test, ligne model=Federal-KB FedQES (GPT-5.6 Luna) date=2026-09-22 ; route : non écrite ; système entier (agent auto-soumis)",
+   "quote": "\"model\": \"Federal-KB FedQES (GPT-5.6 Luna)\", \"model_family\": \"GPT-5.6 Luna (manager, search, retrieval); GPT-4o (vision); Whisper-1 (audio)\"",
+   "id": "F26"
+  },
+  {
+   "says": "note",
+   "about": "Federal-KB FedQES (GPT-5.6 Luna)",
+   "value": "effort not written in the source",
+   "level": "not-established:absent",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F27"
+  },
+  {
+   "says": "score",
+   "about": "Federal-KB FedQES (GPT-5.6 Luna)",
+   "value": "0.5116279069767442",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "dataset gaia-benchmark/results_public, config 2023, split test, ligne model=Federal-KB FedQES (GPT-5.6 Luna) date=2026-09-22 ; route : non écrite ; système entier (agent auto-soumis)",
+   "quote": "\"organisation\": \"Federal-KB\", \"score\": 0.5116279069767442, \"score_level1\": 0.6881720430107527, \"score_level2\": 0.48427672955974843, \"score_level3\": 0.2653061224489796, \"date\": \"2026-09-22\"",
+   "term": "GAIA test (301 questions) : score moyen ; niveaux 1/2/3",
+   "scale": "fraction",
+   "precision": {
+    "model": "printed",
+    "step": 1e-16
+   },
+   "id": "F28"
+  },
+  {
+   "says": "note",
+   "about": "Federal-KB FedQES (GPT-5.6 Luna)",
+   "value": "DOUBT: self-submitted entries by third parties to the public results dataset (no verification by the benchmark); agent systems (planner + tools), not the model alone; converted to JSON from a parquet by a script (formatting only)",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F29"
+  },
+  {
+   "says": "note",
+   "about": "Federal-KB FedQES (GPT-5.6 Luna)",
+   "value": "DOUBT: route as read by the research agent, its citation is not a literal passage of the saved copy: openrouter pour 2 lignes (MinA) ; sinon non écrite",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F30"
+  },
+  {
+   "says": "note",
+   "about": "Federal-KB FedQES (GPT-5.6 Luna)",
+   "value": "research agent note: Le Space gaia-benchmark/leaderboard est en JS (rien de lisible) ; j'ai lu le dataset results_public (parquet 2023/test, converti en JSON via uv pyarrow, simple mise en forme). 4338 lignes test, 1741 datées de 2026, dont 82 de décembre. TOUT est auto-soumis par des tiers : un agent entier (« model ») dont model_family est du texte libre (« GPT Claude Grok », « ds », « 0 », vide...). La plupart des lignes ne nomment pas un modèle unique : les meilleures (Keen AgenticOS V1.2 0,947 « Deepseek, Kimi, Claude » ; Zhaodao Agent v1.1 0,944 ; Shadow Harness V8.01 0,940 « GPT Claude Grok Gemini DeepSeek » ; OmniSeek_Preview_v1.2 0,940 « Qwen4-Max, GPT-5.5, Gemini3.7 Flash ») sont des systèmes multi-modèles, donc NON rapportées couple par couple (rien d'attribuable à un modèle). Je ne rapporte ci-dessus que les lignes de 2026-08 à 2026-10 dont model_family nomme UN SEUL modèle précis avec route ou effort lisible, ou un modèle unique par agent nommé ; NON LU ligne par ligne : les ~1700 autres lignes de 2026 (dont ~55 « GPT 5.5 », ~49 « GPT-5.6 Luna », ~12 « gpt5.6 », etc. d'agents divers, souvent des auto-tests de la même organisation). Le prompt système est le même gabarit GAIA pour presque tous. Pas de coût. Drapeau : soumissions anonymes ou non vérifiées, non reproductibles. Fichiers : gaia-test.parquet (brut) et gaia-test.json.",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F31"
+  },
+  {
+   "says": "model-name",
+   "about": "Leblab Hermes",
+   "value": "Leblab Hermes",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "dataset gaia-benchmark/results_public, config 2023, split test, ligne model=Leblab Hermes date=2026-10-22 ; route : non écrite ; système entier (agent auto-soumis)",
+   "quote": "\"model\": \"Leblab Hermes\", \"model_family\": \"Claude Opus (single model, Hermes agent: planner-actor-rater)\"",
+   "id": "F32"
+  },
+  {
+   "says": "note",
+   "about": "Leblab Hermes",
+   "value": "effort not written in the source",
+   "level": "not-established:absent",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F33"
+  },
+  {
+   "says": "score",
+   "about": "Leblab Hermes",
+   "value": "0.867109634551495",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "dataset gaia-benchmark/results_public, config 2023, split test, ligne model=Leblab Hermes date=2026-10-22 ; route : non écrite ; système entier (agent auto-soumis)",
+   "quote": "\"organisation\": \"Leblab\", \"score\": 0.867109634551495, \"score_level1\": 0.9354838709677419, \"score_level2\": 0.8679245283018868, \"score_level3\": 0.7346938775510204, \"date\": \"2026-10-22\"",
+   "term": "GAIA test (301 questions) : score moyen ; niveaux 1/2/3",
+   "scale": "fraction",
+   "precision": {
+    "model": "printed",
+    "step": 1e-15
+   },
+   "id": "F34"
+  },
+  {
+   "says": "note",
+   "about": "Leblab Hermes",
+   "value": "DOUBT: self-submitted entries by third parties to the public results dataset (no verification by the benchmark); agent systems (planner + tools), not the model alone; converted to JSON from a parquet by a script (formatting only)",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F35"
+  },
+  {
+   "says": "note",
+   "about": "Leblab Hermes",
+   "value": "DOUBT: route as read by the research agent, its citation is not a literal passage of the saved copy: openrouter pour 2 lignes (MinA) ; sinon non écrite",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F36"
+  },
+  {
+   "says": "note",
+   "about": "Leblab Hermes",
+   "value": "research agent note: Le Space gaia-benchmark/leaderboard est en JS (rien de lisible) ; j'ai lu le dataset results_public (parquet 2023/test, converti en JSON via uv pyarrow, simple mise en forme). 4338 lignes test, 1741 datées de 2026, dont 82 de décembre. TOUT est auto-soumis par des tiers : un agent entier (« model ») dont model_family est du texte libre (« GPT Claude Grok », « ds », « 0 », vide...). La plupart des lignes ne nomment pas un modèle unique : les meilleures (Keen AgenticOS V1.2 0,947 « Deepseek, Kimi, Claude » ; Zhaodao Agent v1.1 0,944 ; Shadow Harness V8.01 0,940 « GPT Claude Grok Gemini DeepSeek » ; OmniSeek_Preview_v1.2 0,940 « Qwen4-Max, GPT-5.5, Gemini3.7 Flash ») sont des systèmes multi-modèles, donc NON rapportées couple par couple (rien d'attribuable à un modèle). Je ne rapporte ci-dessus que les lignes de 2026-08 à 2026-10 dont model_family nomme UN SEUL modèle précis avec route ou effort lisible, ou un modèle unique par agent nommé ; NON LU ligne par ligne : les ~1700 autres lignes de 2026 (dont ~55 « GPT 5.5 », ~49 « GPT-5.6 Luna », ~12 « gpt5.6 », etc. d'agents divers, souvent des auto-tests de la même organisation). Le prompt système est le même gabarit GAIA pour presque tous. Pas de coût. Drapeau : soumissions anonymes ou non vérifiées, non reproductibles. Fichiers : gaia-test.parquet (brut) et gaia-test.json.",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F37"
+  },
+  {
+   "says": "model-name",
+   "about": "FedQES-Test-301-Final-20260903",
+   "value": "FedQES-Test-301-Final-20260903",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "dataset gaia-benchmark/results_public, config 2023, split test, ligne model=FedQES-Test-301-Final-20260903 date=2026-09-03 ; route : Vertex AI MaaS ; système entier (agent auto-soumis)",
+   "quote": "\"model\": \"FedQES-Test-301-Final-20260903\", \"model_family\": \"Qwen3-Next-80B-A3B-Instruct (Vertex AI MaaS)\"",
+   "id": "F38"
+  },
+  {
+   "says": "note",
+   "about": "FedQES-Test-301-Final-20260903",
+   "value": "effort not written in the source",
+   "level": "not-established:absent",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F39"
+  },
+  {
+   "says": "score",
+   "about": "FedQES-Test-301-Final-20260903",
+   "value": "0.26245847176079734",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "dataset gaia-benchmark/results_public, config 2023, split test, ligne model=FedQES-Test-301-Final-20260903 date=2026-09-03 ; route : Vertex AI MaaS ; système entier (agent auto-soumis)",
+   "quote": "\"organisation\": \"FedAgentKE\", \"score\": 0.26245847176079734, \"score_level1\": 0.43010752688172044, \"score_level2\": 0.22012578616352202, \"score_level3\": 0.08163265306122448, \"date\": \"2026-09-03\"",
+   "term": "GAIA test (301 questions) : score moyen ; niveaux 1/2/3",
+   "scale": "fraction",
+   "precision": {
+    "model": "printed",
+    "step": 1e-17
+   },
+   "id": "F40"
+  },
+  {
+   "says": "note",
+   "about": "FedQES-Test-301-Final-20260903",
+   "value": "DOUBT: self-submitted entries by third parties to the public results dataset (no verification by the benchmark); agent systems (planner + tools), not the model alone; converted to JSON from a parquet by a script (formatting only)",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F41"
+  },
+  {
+   "says": "note",
+   "about": "FedQES-Test-301-Final-20260903",
+   "value": "DOUBT: route as read by the research agent, its citation is not a literal passage of the saved copy: openrouter pour 2 lignes (MinA) ; sinon non écrite",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F42"
+  },
+  {
+   "says": "note",
+   "about": "FedQES-Test-301-Final-20260903",
+   "value": "research agent note: Le Space gaia-benchmark/leaderboard est en JS (rien de lisible) ; j'ai lu le dataset results_public (parquet 2023/test, converti en JSON via uv pyarrow, simple mise en forme). 4338 lignes test, 1741 datées de 2026, dont 82 de décembre. TOUT est auto-soumis par des tiers : un agent entier (« model ») dont model_family est du texte libre (« GPT Claude Grok », « ds », « 0 », vide...). La plupart des lignes ne nomment pas un modèle unique : les meilleures (Keen AgenticOS V1.2 0,947 « Deepseek, Kimi, Claude » ; Zhaodao Agent v1.1 0,944 ; Shadow Harness V8.01 0,940 « GPT Claude Grok Gemini DeepSeek » ; OmniSeek_Preview_v1.2 0,940 « Qwen4-Max, GPT-5.5, Gemini3.7 Flash ») sont des systèmes multi-modèles, donc NON rapportées couple par couple (rien d'attribuable à un modèle). Je ne rapporte ci-dessus que les lignes de 2026-08 à 2026-10 dont model_family nomme UN SEUL modèle précis avec route ou effort lisible, ou un modèle unique par agent nommé ; NON LU ligne par ligne : les ~1700 autres lignes de 2026 (dont ~55 « GPT 5.5 », ~49 « GPT-5.6 Luna », ~12 « gpt5.6 », etc. d'agents divers, souvent des auto-tests de la même organisation). Le prompt système est le même gabarit GAIA pour presque tous. Pas de coût. Drapeau : soumissions anonymes ou non vérifiées, non reproductibles. Fichiers : gaia-test.parquet (brut) et gaia-test.json.",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F43"
+  },
+  {
+   "says": "model-name",
+   "about": "FedQES L1 rerun 20260929 - original L2 L3",
+   "value": "FedQES L1 rerun 20260929 - original L2 L3",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "dataset gaia-benchmark/results_public, config 2023, split test, ligne model=FedQES L1 rerun 20260929 - original L2 L3 date=2026-09-30 ; route : Vertex MaaS ; système entier (agent auto-soumis)",
+   "quote": "\"model\": \"FedQES L1 rerun 20260929 - original L2 L3\", \"model_family\": \"Qwen3-Next-80B-A3B-Instruct (Vertex MaaS)\"",
+   "id": "F44"
+  },
+  {
+   "says": "note",
+   "about": "FedQES L1 rerun 20260929 - original L2 L3",
+   "value": "effort not written in the source",
+   "level": "not-established:absent",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F45"
+  },
+  {
+   "says": "score",
+   "about": "FedQES L1 rerun 20260929 - original L2 L3",
+   "value": "0.2956810631229236",
+   "level": "written",
+   "form": "prose",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "dataset gaia-benchmark/results_public, config 2023, split test, ligne model=FedQES L1 rerun 20260929 - original L2 L3 date=2026-09-30 ; route : Vertex MaaS ; système entier (agent auto-soumis)",
+   "quote": "\"organisation\": \"FedAgentKE\", \"score\": 0.2956810631229236, \"score_level1\": 0.4731182795698925, \"score_level2\": 0.24528301886792453, \"score_level3\": 0.12244897959183673, \"date\": \"2026-09-30\"",
+   "term": "GAIA test (301 questions) : score moyen ; niveaux 1/2/3",
+   "scale": "fraction",
+   "precision": {
+    "model": "printed",
+    "step": 1e-16
+   },
+   "id": "F46"
+  },
+  {
+   "says": "note",
+   "about": "FedQES L1 rerun 20260929 - original L2 L3",
+   "value": "DOUBT: self-submitted entries by third parties to the public results dataset (no verification by the benchmark); agent systems (planner + tools), not the model alone; converted to JSON from a parquet by a script (formatting only)",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F47"
+  },
+  {
+   "says": "note",
+   "about": "FedQES L1 rerun 20260929 - original L2 L3",
+   "value": "DOUBT: route as read by the research agent, its citation is not a literal passage of the saved copy: openrouter pour 2 lignes (MinA) ; sinon non écrite",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F48"
+  },
+  {
+   "says": "note",
+   "about": "FedQES L1 rerun 20260929 - original L2 L3",
+   "value": "research agent note: Le Space gaia-benchmark/leaderboard est en JS (rien de lisible) ; j'ai lu le dataset results_public (parquet 2023/test, converti en JSON via uv pyarrow, simple mise en forme). 4338 lignes test, 1741 datées de 2026, dont 82 de décembre. TOUT est auto-soumis par des tiers : un agent entier (« model ») dont model_family est du texte libre (« GPT Claude Grok », « ds », « 0 », vide...). La plupart des lignes ne nomment pas un modèle unique : les meilleures (Keen AgenticOS V1.2 0,947 « Deepseek, Kimi, Claude » ; Zhaodao Agent v1.1 0,944 ; Shadow Harness V8.01 0,940 « GPT Claude Grok Gemini DeepSeek » ; OmniSeek_Preview_v1.2 0,940 « Qwen4-Max, GPT-5.5, Gemini3.7 Flash ») sont des systèmes multi-modèles, donc NON rapportées couple par couple (rien d'attribuable à un modèle). Je ne rapporte ci-dessus que les lignes de 2026-08 à 2026-10 dont model_family nomme UN SEUL modèle précis avec route ou effort lisible, ou un modèle unique par agent nommé ; NON LU ligne par ligne : les ~1700 autres lignes de 2026 (dont ~55 « GPT 5.5 », ~49 « GPT-5.6 Luna », ~12 « gpt5.6 », etc. d'agents divers, souvent des auto-tests de la même organisation). Le prompt système est le même gabarit GAIA pour presque tous. Pas de coût. Drapeau : soumissions anonymes ou non vérifiées, non reproductibles. Fichiers : gaia-test.parquet (brut) et gaia-test.json.",
+   "level": "not-established:ambiguous",
+   "form": "data-file",
+   "file": "/work/.salvo14/mig/s14/ev/agentic-2/misc/gaia-test.json",
+   "where": "research note / conversion reading",
+   "id": "F49"
+  }
+ ]
+}
