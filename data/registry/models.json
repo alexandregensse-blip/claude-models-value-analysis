@@ -585,6 +585,24 @@
        "where": "2026-04-24 entry",
        "quote": "these two model names point to the non-thinking mode and thinking mode of deepseek-v4-flash"
       }
+     ],
+     "rereads": [
+      {
+       "on": "2026-12-25",
+       "listed": false,
+       "evidence": [
+        {
+         "url": "https://api-docs.deepseek.com/quick_start/pricing",
+         "captured": "2026-12-25T20:23:32Z",
+         "file": "/work/.salvo14/mig/s14/ev/effort/deepseek/pricing.txt",
+         "sha256": "d4f632eeed346c4f5f05eae45e5e05b3bc83a7819e565507acb1b55acfe1cd55",
+         "where": "the page read on 25 Dec 2026 does not list the model (quote: Nothing else concluded. v3.2-speciale likewise absent.)",
+         "quote": "MODEL | deepseek-flash(1) | deepseek-v4-pro |",
+         "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
+        }
+       ],
+       "note": "integration 20 (salvo s14): the page of 25 Dec 2026 does not list this model; nothing removed (rule of integration 18)"
+      }
      ]
     },
     {
@@ -610,6 +628,24 @@
        "sha256": "9d8229bcdf081b76493a4a6e707ab0bcda0f97e4b61994a009ae1e03f797e45f",
        "where": "2026-04-24 entry",
        "quote": "point to the non-thinking mode and thinking mode of deepseek-v4-flash"
+      }
+     ],
+     "rereads": [
+      {
+       "on": "2026-12-25",
+       "listed": false,
+       "evidence": [
+        {
+         "url": "https://api-docs.deepseek.com/quick_start/pricing",
+         "captured": "2026-12-25T20:23:32Z",
+         "file": "/work/.salvo14/mig/s14/ev/effort/deepseek/pricing.txt",
+         "sha256": "d4f632eeed346c4f5f05eae45e5e05b3bc83a7819e565507acb1b55acfe1cd55",
+         "where": "the page read on 25 Dec 2026 does not list the model (quote: Nothing else concluded. v3.2-speciale likewise absent.)",
+         "quote": "MODEL | deepseek-flash(1) | deepseek-v4-pro |",
+         "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
+        }
+       ],
+       "note": "integration 20 (salvo s14): the page of 25 Dec 2026 does not list this model; nothing removed (rule of integration 18)"
       }
      ]
     }
@@ -862,7 +898,7 @@
    "default": [],
    "conversions": [],
    "modes": [],
-   "note": "Legacy names: deepseek-chat (non-thinking) and deepseek-reasoner (thinking). Thinking on/off only, no level. Documented default for the bare API id not found: default left empty. DATA-PIPELINE step 3 handles the names."
+   "note": "Legacy names: deepseek-chat (non-thinking) and deepseek-reasoner (thinking). Thinking on/off only, no level. Documented default for the bare API id not found: default left empty. DATA-PIPELINE step 3 handles the names. | integration 20 (salvo s14): absent from the maker's page read on 25 Dec 2026 (absent from the pricing/model page (only deepseek-flash and deepseek-v4-pro); thinking page: no v3.2 statement)"
   },
   "deepseek-v4-flash-0731": {
    "label": "DeepSeek V4 Flash 0731",
@@ -1404,7 +1440,7 @@
     }
    ],
    "modes": [],
-   "note": "Flash-0731 build (HF card: reasoning_effort supports low, high, max). Medium is not in the 31 Jul / 5-10 Aug table: no medium row before 13 Aug. Interval ends 9 Sep (routed on 10 Sep)."
+   "note": "Flash-0731 build (HF card: reasoning_effort supports low, high, max). Medium is not in the 31 Jul / 5-10 Aug table: no medium row before 13 Aug. Interval ends 9 Sep (routed on 10 Sep). | integration 20 (salvo s14): DeepSeek's page of 25 Dec 2026 names only the alias deepseek-v4-flash (retired, served by 1214); nothing on the 0731 build (doubt of the effort axis)"
   },
   "deepseek-v4-flash-preview": {
    "label": "DeepSeek V4 Flash Preview",
@@ -2204,7 +2240,7 @@
    ],
    "conversions": [],
    "modes": [],
-   "note": "Low/medium/xhigh not established for this name (the thinking guide does not name the Vision model). Routed to V4.1 Flash on 10 Sep."
+   "note": "Low/medium/xhigh not established for this name (the thinking guide does not name the Vision model). Routed to V4.1 Flash on 10 Sep. | integration 20 (salvo s14): DeepSeek's pricing page of 25 Dec 2026: the legacy name is still accepted but « the corresponding models have been retired », requests served by DeepSeek-V4.1-Flash-1214 at the Flash price (retirement date not written)"
   },
   "deepseek-v4-pro-0813": {
    "label": "DeepSeek V4 Pro 0813",
@@ -2582,7 +2618,7 @@
     {
      "configuration": "high",
      "from": "2026-08-13",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "stated",
      "to_basis": "last-capture",
      "evidence": [
@@ -2627,6 +2663,15 @@
        "where": "Thinking mode page, mapping table (live capture 16 Nov, recheck)",
        "quote": "Requested effort Actual mapped effort minimal low low low medium high high high xhigh high max max ultra max",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://api-docs.deepseek.com/guides/thinking_mode",
+       "captured": "2026-12-25T20:23:32Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/deepseek/thinking.txt",
+       "sha256": "a1d18103f85c4935c593046178b994f9d44eed64592b730867070ae7d92d99e8",
+       "where": "Thinking Mode Toggle and Effort Control, footnote (1)",
+       "quote": "(1) Thinking mode is enabled by default, with the default effort being high",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -2756,7 +2801,7 @@
     }
    ],
    "modes": [],
-   "note": "GA build. The 10 Sep table is not model-specific (single column): applied to this name. 'ultra' is not a configuration id."
+   "note": "GA build. The 10 Sep table is not model-specific (single column): applied to this name. 'ultra' is not a configuration id. | integration 20 (salvo s14): DeepSeek's thinking page of 25 Dec 2026 still writes the conversion medium -> high, xhigh -> high in a table that names no model: not applied to pro-0813 after its last naming capture (doubt of the effort axis)"
   },
   "deepseek-v4-pro-preview": {
    "label": "DeepSeek V4 Pro Preview",
@@ -6483,7 +6528,7 @@
    "default": [
     {
      "from": "2025-12-17",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -6567,6 +6612,15 @@
        "where": "Controlling thinking, model table (Default Thinking / Levels Supported)) (live capture 16 Nov, integ15)",
        "quote": "| gemini-3-flash-preview | On (high) | minimal, low, medium, high |",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://ai.google.dev/gemini-api/docs/thinking",
+       "captured": "2026-12-25T20:25:41Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/google/thinking.md.txt",
+       "sha256": "87ef0341b014dd7ab808cee3cad89daf6c34850ad08c8ff79e23b8ec132df745",
+       "where": "Controlling thinking, table Model / Default Thinking / Levels Supported",
+       "quote": "| gemini-3-flash-preview | On (high) | minimal, low, medium, high |",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ],
      "configuration": "high"
@@ -7139,7 +7193,7 @@
    "default": [
     {
      "from": "2026-05-07",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -7239,6 +7293,15 @@
        "where": "Gemini 3 developer guide (live, 26 Oct 2026): same table (live capture 16 Nov, recheck)",
        "quote": "gemini-3.1-flash-lite | On (minimal) | minimal, low, medium, high",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://ai.google.dev/gemini-api/docs/thinking",
+       "captured": "2026-12-25T20:25:41Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/google/thinking.md.txt",
+       "sha256": "87ef0341b014dd7ab808cee3cad89daf6c34850ad08c8ff79e23b8ec132df745",
+       "where": "Controlling thinking, table Model / Default Thinking / Levels Supported",
+       "quote": "| gemini-3.1-flash-lite | On (minimal) | minimal, low, medium, high |",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ],
      "configuration": "minimal"
@@ -7876,7 +7939,7 @@
    "default": [
     {
      "from": "2026-02-19",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -7952,6 +8015,15 @@
        "where": "Controlling thinking, model table (Default Thinking / Levels Supported)) (live capture 16 Nov, integ15)",
        "quote": "| gemini-3.1-pro-preview | On (high) | low, medium, high |",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://ai.google.dev/gemini-api/docs/thinking",
+       "captured": "2026-12-25T20:25:41Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/google/thinking.md.txt",
+       "sha256": "87ef0341b014dd7ab808cee3cad89daf6c34850ad08c8ff79e23b8ec132df745",
+       "where": "Controlling thinking, table Model / Default Thinking / Levels Supported",
+       "quote": "| gemini-3.1-pro-preview | On (high) | low, medium, high |",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ],
      "configuration": "high"
@@ -8671,7 +8743,7 @@
    "default": [
     {
      "from": "2026-07-26",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -8731,6 +8803,15 @@
        "where": "Controlling thinking, model table (Default Thinking / Levels Supported)) (live capture 16 Nov, integ15)",
        "quote": "| gemini-3.5-flash-lite | On (minimal) | minimal, low, medium, high |",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://ai.google.dev/gemini-api/docs/thinking",
+       "captured": "2026-12-25T20:25:41Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/google/thinking.md.txt",
+       "sha256": "87ef0341b014dd7ab808cee3cad89daf6c34850ad08c8ff79e23b8ec132df745",
+       "where": "Controlling thinking, table Model / Default Thinking / Levels Supported",
+       "quote": "| gemini-3.5-flash-lite | On (minimal) | minimal, low, medium, high |",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ],
      "configuration": "minimal"
@@ -9028,7 +9109,7 @@
    "default": [
     {
      "from": "2026-07-26",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -9088,6 +9169,15 @@
        "where": "Controlling thinking, model table (Default Thinking / Levels Supported)) (live capture 16 Nov, integ15)",
        "quote": "| gemini-3.6-flash | On (medium) | minimal, low, medium, high |",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://ai.google.dev/gemini-api/docs/thinking",
+       "captured": "2026-12-25T20:25:41Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/google/thinking.md.txt",
+       "sha256": "87ef0341b014dd7ab808cee3cad89daf6c34850ad08c8ff79e23b8ec132df745",
+       "where": "Controlling thinking, table Model / Default Thinking / Levels Supported",
+       "quote": "| gemini-3.6-flash | On (medium) | minimal, low, medium, high |",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ],
      "configuration": "medium"
@@ -9658,7 +9748,7 @@
    "default": [
     {
      "from": "2026-09-02",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -9718,6 +9808,15 @@
        "where": "Controlling thinking, model table (Default Thinking / Levels Supported)) (live capture 16 Nov, integ15)",
        "quote": "| gemini-3.8-flash | On (medium) | low, medium, high |",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://ai.google.dev/gemini-api/docs/thinking",
+       "captured": "2026-12-25T20:25:41Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/google/thinking.md.txt",
+       "sha256": "87ef0341b014dd7ab808cee3cad89daf6c34850ad08c8ff79e23b8ec132df745",
+       "where": "Controlling thinking, table Model / Default Thinking / Levels Supported",
+       "quote": "| gemini-3.8-flash | On (medium) | low, medium, high |",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ],
      "configuration": "medium"
@@ -10040,7 +10139,8 @@
     }
    ],
    "conversions": [],
-   "modes": []
+   "modes": [],
+   "note": "integration 20 (salvo s14): Google's deprecations page (25 Dec 2026): « Effective December 15, 2026, API requests to `gemini-4-argon` from existing projects automatically route to `gemini-4-carbon`. » A call to gemini-4-argon on or after 15 Dec is served by Carbon: its API measures dated 15 Dec or later carry a model doubt (point 6), nothing else changed here"
   },
   "gemini-4-carbon": {
    "label": "Gemini 4 Carbon",
@@ -10281,7 +10381,7 @@
    "default": [
     {
      "from": "2026-11-10",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "release",
      "to_basis": "last-capture",
      "evidence": [
@@ -10341,6 +10441,15 @@
        "where": "Thinking levels",
        "quote": "Carbon supports thinking levels LOW , MEDIUM (default on gemini-4-carbon ), and HIGH (default on gemini-4-carbon-cyber-permissive )",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://ai.google.dev/gemini-api/docs/thinking",
+       "captured": "2026-12-25T20:25:41Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/google/thinking.md.txt",
+       "sha256": "87ef0341b014dd7ab808cee3cad89daf6c34850ad08c8ff79e23b8ec132df745",
+       "where": "Controlling thinking, table Model / Default Thinking / Levels Supported",
+       "quote": "| gemini-4-carbon | On (medium) | low, medium, high |",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ],
      "configuration": "medium"
@@ -12093,7 +12202,7 @@
     {
      "configuration": "think",
      "from": "2025-12-22",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -12146,6 +12255,15 @@
        "where": "GLM-4.7 page (our fetch of 20 Oct) (live capture 16 Nov, integ15)",
        "quote": "Optional: \"disabled\" or \"enabled\", default is \"enabled\"",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://docs.z.ai/guides/capabilities/thinking-mode.md",
+       "captured": "2026-12-25T20:33:53Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/zai/guides_capabilities_thinking-mode.md",
+       "sha256": "b903e37493503e5e9244ca523046850e4ef8e75f7caef7db52080bbd17d97a21",
+       "where": "Default Thinking Behaviour",
+       "quote": "Thinking is activated by default in GLM-5.4 GLM-5.3 GLM-5.3-Flash GLM-5.2 GLM-5.1 GLM-5 GLM-4.7 series",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -12379,7 +12497,7 @@
     {
      "configuration": "think",
      "from": "2026-02-11",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -12423,6 +12541,15 @@
        "where": "GLM-5 page (our fetch of 20 Oct) (live capture 16 Nov, integ15)",
        "quote": "Optional: \"disabled\" or \"enabled\", default is \"enabled\"",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://docs.z.ai/guides/capabilities/thinking-mode.md",
+       "captured": "2026-12-25T20:33:53Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/zai/guides_capabilities_thinking-mode.md",
+       "sha256": "b903e37493503e5e9244ca523046850e4ef8e75f7caef7db52080bbd17d97a21",
+       "where": "Default Thinking Behaviour",
+       "quote": "Thinking is activated by default in GLM-5.4 GLM-5.3 GLM-5.3-Flash GLM-5.2 GLM-5.1 GLM-5 GLM-4.7 series",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -12871,7 +12998,7 @@
     {
      "configuration": "think",
      "from": "2026-05-15",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -12915,6 +13042,15 @@
        "where": "GLM-5.1 page (our fetch of 20 Oct) (live capture 16 Nov, integ15)",
        "quote": "Optional: \"disabled\" or \"enabled\", default is \"enabled\"",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://docs.z.ai/guides/capabilities/thinking-mode.md",
+       "captured": "2026-12-25T20:33:53Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/zai/guides_capabilities_thinking-mode.md",
+       "sha256": "b903e37493503e5e9244ca523046850e4ef8e75f7caef7db52080bbd17d97a21",
+       "where": "Default Thinking Behaviour",
+       "quote": "Thinking is activated by default in GLM-5.4 GLM-5.3 GLM-5.3-Flash GLM-5.2 GLM-5.1 GLM-5 GLM-4.7 series",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -13401,7 +13537,7 @@
     {
      "configuration": "max",
      "from": "2026-06-17",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -13486,6 +13622,15 @@
        "where": "API reference (live fetch 26 Oct): same mapping) (live capture 16 Nov, integ15)",
        "quote": "passing none or minimal will cause the model to skip thinking; low and medium will be mapped to high ; xhigh will be mapped to max",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://docs.z.ai/guides/llm/glm-5.2.md",
+       "captured": "2026-12-25T20:33:53Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/zai/guides_llm_glm-5.2.md",
+       "sha256": "381d3b117c6f525c36b5b094ed9ba56a108ea742adaf3000df98053a5e054385",
+       "where": "model page",
+       "quote": "\"reasoning_effort\": \"max\",",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -14133,7 +14278,7 @@
     {
      "configuration": "max",
      "from": "2026-08-26",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -14209,6 +14354,15 @@
        "where": "thinking guide, reasoning_effort (live copy 29 Oct)) (live capture 16 Nov, integ15)",
        "quote": "max (default and recommended, deep inference)",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://docs.z.ai/guides/llm/glm-5.3.md",
+       "captured": "2026-12-25T20:33:53Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/zai/guides_llm_glm-5.3.md",
+       "sha256": "d107c24151f8788ee4f66e4377a0ed0177859e6f0eae7ef0029b7b2c245bf9ef",
+       "where": "model page",
+       "quote": "GLM-5.3 always operates with reasoning enabled and supports three reasoning effort levels: `low`, `high`, and `max`.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -14505,7 +14659,7 @@
     {
      "configuration": "max",
      "from": "2026-09-08",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -14565,6 +14719,15 @@
        "where": "thinking guide, reasoning_effort (live copy 29 Oct)) (live capture 16 Nov, integ15)",
        "quote": "max (default and recommended, deep inference)",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://docs.z.ai/guides/vlm/glm-5.3-flash.md",
+       "captured": "2026-12-25T20:33:53Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/zai/guides_vlm_glm-5.3-flash.md",
+       "sha256": "ece4d55d9e75fb4e8c0283376462f95c7e9de4b346ac7f884c1e8e4cc21f5d56",
+       "where": "model page",
+       "quote": "`thinking.type` only supports `enabled`; we recommend setting `thinking.clear_thinking: false`.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -15025,7 +15188,7 @@
     {
      "configuration": "nothink",
      "from": "2025-11-13",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "stated",
      "to_basis": "last-capture",
      "evidence": [
@@ -15085,6 +15248,15 @@
        "where": "model page (live)) (live capture 16 Nov, integ15)",
        "quote": "Reasoning.effort supports: none (default), low, medium, and high.",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://developers.openai.com/api/docs/models/gpt-5.1",
+       "captured": "2026-12-25T20:20:15Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/openai/gpt-5.1.md",
+       "sha256": "ae3b6b9f838f3facb3cf55e8dccf8dfebd3b0cbca6086fc9ea3c8d427ec1588b",
+       "where": "model page (.md)",
+       "quote": "Reasoning.effort supports: none (default), low, medium, and high.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -16033,7 +16205,7 @@
    "default": [],
    "conversions": [],
    "modes": [],
-   "note": "Levels and default from the Codex repository (commit 927a6acbea, 2025-12-17; earliest copy of the file held); the API document does not state them."
+   "note": "Levels and default from the Codex repository (commit 927a6acbea, 2025-12-17; earliest copy of the file held); the API document does not state them. | integration 20 (salvo s14): the model page of 25 Dec 2026 writes « Status: Shut down » (deprecations: 23 Jul 2026, replaced by gpt-5.6-terra); the configurations are left open (no end date written from a page that does not date it)"
   },
   "gpt-5.2": {
    "label": "GPT-5.2",
@@ -16288,7 +16460,7 @@
     {
      "configuration": "nothink",
      "from": "2026-01-30",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -16348,6 +16520,15 @@
        "where": "model page (live)) (live capture 16 Nov, integ15)",
        "quote": "Reasoning.effort supports: none (default), low, medium, high and xhigh.",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://developers.openai.com/api/docs/models/gpt-5.2",
+       "captured": "2026-12-25T20:20:15Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/openai/gpt-5.2.md",
+       "sha256": "bd3f043557df283f937ae230f76db1aaf2cf6bb7fd1c5235ea5e726997fd4270",
+       "where": "model page (.md)",
+       "quote": "Reasoning.effort supports: none (default), low, medium, high and xhigh.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -18005,7 +18186,7 @@
     {
      "configuration": "nothink",
      "from": "2026-03-05",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -18065,6 +18246,15 @@
        "where": "model page (live)) (live capture 16 Nov, integ15)",
        "quote": "Reasoning.effort supports: none (default), low, medium, high and xhigh.",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://developers.openai.com/api/docs/models/gpt-5.4",
+       "captured": "2026-12-25T20:20:15Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/openai/gpt-5.4.md",
+       "sha256": "a80a314220696f48201cefd34839abf04d275f579bf78fe531b50f888e066b0d",
+       "where": "model page (.md)",
+       "quote": "Reasoning.effort supports: none (default), low, medium, high and xhigh.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -18325,7 +18515,7 @@
     {
      "configuration": "nothink",
      "from": "2026-07-03",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -18385,6 +18575,15 @@
        "where": "model page (live)) (live capture 16 Nov, integ15)",
        "quote": "Reasoning.effort supports: none (default), low, medium, high and xhigh.",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+       "captured": "2026-12-25T20:20:15Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/openai/gpt-5.4-mini.md",
+       "sha256": "c63957463b8a9e5499d3e48bff4dd60f7bc91caf07b7ca75b4854806ce45439b",
+       "where": "model page (.md)",
+       "quote": "Reasoning.effort supports: none (default), low, medium, high and xhigh.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -18662,7 +18861,7 @@
     {
      "configuration": "nothink",
      "from": "2026-07-02",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -18722,6 +18921,15 @@
        "where": "model page (live)) (live capture 16 Nov, integ15)",
        "quote": "Reasoning.effort supports: none (default), low, medium, high and xhigh.",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://developers.openai.com/api/docs/models/gpt-5.4-nano",
+       "captured": "2026-12-25T20:20:15Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/openai/gpt-5.4-nano.md",
+       "sha256": "1478dfb0485afb54037906e3d96b3e83f2623f72e2e48e598ccfc63e7ab86697",
+       "where": "model page (.md)",
+       "quote": "Reasoning.effort supports: none (default), low, medium, high and xhigh.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -18971,7 +19179,7 @@
     {
      "configuration": "medium",
      "from": "2026-06-28",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -19031,6 +19239,15 @@
        "where": "model page (live)) (live capture 16 Nov, integ15)",
        "quote": "Reasoning.effort supports: medium (default), high and xhigh.",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://developers.openai.com/api/docs/models/gpt-5.4-pro",
+       "captured": "2026-12-25T20:20:15Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/openai/gpt-5.4-pro.md",
+       "sha256": "cac68dc26c4a0d6ae27c036b891a94ea14f665f2f36cab723751deb894cfb0ac",
+       "where": "model page (.md)",
+       "quote": "Reasoning.effort supports: medium (default), high and xhigh.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -19299,7 +19516,7 @@
     {
      "configuration": "medium",
      "from": "2026-04-24",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "stated",
      "to_basis": "last-capture",
      "evidence": [
@@ -19359,6 +19576,15 @@
        "where": "model page (live)) (live capture 16 Nov, integ15)",
        "quote": "Reasoning.effort supports: none, low, medium (default), high and xhigh.",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://developers.openai.com/api/docs/models/gpt-5.5",
+       "captured": "2026-12-25T20:20:15Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/openai/gpt-5.5.md",
+       "sha256": "7c71cbe86ce883129128daf640cad6063043fbecc10c29506393f9d0b6f0351f",
+       "where": "model page (.md)",
+       "quote": "Reasoning.effort supports: none, low, medium (default), high and xhigh.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -19584,7 +19810,7 @@
     {
      "configuration": "high",
      "from": "2026-07-07",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -19644,6 +19870,15 @@
        "where": "model page (live)) (live capture 16 Nov, integ15)",
        "quote": "Reasoning.effort supports: medium, high (default) and xhigh.",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://developers.openai.com/api/docs/models/gpt-5.5-pro",
+       "captured": "2026-12-25T20:20:15Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/openai/gpt-5.5-pro.md",
+       "sha256": "96fd21404c38f99f5be5dd11bc817ccf2eb5df3105013e37c3eb7a38b5f89fea",
+       "where": "model page (.md)",
+       "quote": "Reasoning.effort supports: medium, high (default) and xhigh.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -19971,7 +20206,7 @@
     {
      "configuration": "medium",
      "from": "2026-07-10",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -20080,6 +20315,15 @@
        "where": "Reasoning mode section",
        "quote": "On supported GPT-5.6 and GPT-6 models, set `reasoning.mode` to `pro` for difficult tasks",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://developers.openai.com/api/docs/models/gpt-5.6-luna",
+       "captured": "2026-12-25T20:20:15Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/openai/gpt-5.6-luna.md",
+       "sha256": "30077bb8d8eb2a06d5b69254e4f65097bfc709f4fd641eb98dc8868eedbd7cbc",
+       "where": "model page (.md)",
+       "quote": "Reasoning.effort supports: none, low, medium (default), high, xhigh, and max.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -20469,7 +20713,7 @@
     {
      "configuration": "medium",
      "from": "2026-07-10",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -20529,6 +20773,15 @@
        "where": "reasoning guide, 'Reasoning mode' section (live copy) (live capture 16 Nov, integ15)",
        "quote": "If you omit `reasoning.effort`, GPT-5.6 defaults to `medium` in both modes.",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://developers.openai.com/api/docs/guides/reasoning",
+       "captured": "2026-12-25T20:20:24Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/openai/guide-reasoning.md",
+       "sha256": "412897733d870e71d16523831e142f69cb09b7ed2d9fb6818b569154f4891577",
+       "where": "Reasoning mode section",
+       "quote": "If you omit `reasoning.effort`, GPT-5.6 defaults to `medium` in both modes. GPT-6.1 Sol, GPT-6 Sol, and GPT-6 Luna also default to `medium` reasoning effort.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -20856,7 +21109,7 @@
     {
      "configuration": "medium",
      "from": "2026-07-10",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -20965,6 +21218,15 @@
        "where": "Reasoning mode section",
        "quote": "On supported GPT-5.6 and GPT-6 models, set `reasoning.mode` to `pro` for difficult tasks",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://developers.openai.com/api/docs/models/gpt-5.6-sol",
+       "captured": "2026-12-25T20:20:15Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/openai/gpt-5.6-sol.md",
+       "sha256": "1241938a13848cccd21ca60c4ce1a2845c660325a074cde7afa945fe01baab54",
+       "where": "model page (.md)",
+       "quote": "Reasoning.effort supports: none, low, medium (default), high, xhigh, and max.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -21404,7 +21666,7 @@
     {
      "configuration": "medium",
      "from": "2026-07-10",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -21464,6 +21726,15 @@
        "where": "reasoning guide, 'Reasoning mode' section (live copy) (live capture 16 Nov, integ15)",
        "quote": "If you omit `reasoning.effort`, GPT-5.6 defaults to `medium` in both modes.",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://developers.openai.com/api/docs/guides/reasoning",
+       "captured": "2026-12-25T20:20:24Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/openai/guide-reasoning.md",
+       "sha256": "412897733d870e71d16523831e142f69cb09b7ed2d9fb6818b569154f4891577",
+       "where": "Reasoning mode section",
+       "quote": "If you omit `reasoning.effort`, GPT-5.6 defaults to `medium` in both modes. GPT-6.1 Sol, GPT-6 Sol, and GPT-6 Luna also default to `medium` reasoning effort.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -21767,7 +22038,7 @@
     {
      "configuration": "medium",
      "from": "2026-07-10",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -21876,6 +22147,15 @@
        "where": "Reasoning mode section",
        "quote": "On supported GPT-5.6 and GPT-6 models, set `reasoning.mode` to `pro` for difficult tasks",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://developers.openai.com/api/docs/models/gpt-5.6-terra",
+       "captured": "2026-12-25T20:20:15Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/openai/gpt-5.6-terra.md",
+       "sha256": "abbba8549af4122de682f68475d2dbe1bd2195ff0f2c8432e90cfbca174dd038",
+       "where": "model page (.md)",
+       "quote": "Reasoning.effort supports: none, low, medium (default), high, xhigh, and max.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -22265,7 +22545,7 @@
     {
      "configuration": "medium",
      "from": "2026-07-10",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -22325,6 +22605,15 @@
        "where": "reasoning guide, 'Reasoning mode' section (live copy) (live capture 16 Nov, integ15)",
        "quote": "If you omit `reasoning.effort`, GPT-5.6 defaults to `medium` in both modes.",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://developers.openai.com/api/docs/guides/reasoning",
+       "captured": "2026-12-25T20:20:24Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/openai/guide-reasoning.md",
+       "sha256": "412897733d870e71d16523831e142f69cb09b7ed2d9fb6818b569154f4891577",
+       "where": "Reasoning mode section",
+       "quote": "If you omit `reasoning.effort`, GPT-5.6 defaults to `medium` in both modes. GPT-6.1 Sol, GPT-6 Sol, and GPT-6 Luna also default to `medium` reasoning effort.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -23196,7 +23485,7 @@
     {
      "configuration": "medium",
      "from": "2026-09-22",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -23265,6 +23554,15 @@
        "where": "Reasoning mode section",
        "quote": "On supported GPT-5.6 and GPT-6 models, set `reasoning.mode` to `pro` for difficult tasks",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+       "captured": "2026-12-25T20:20:15Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/openai/gpt-6-luna.md",
+       "sha256": "d9ca7ed2544fb392016a6527e404ccf1148c593ef79d91511665164e6c48cde8",
+       "where": "model page (.md)",
+       "quote": "`reasoning.effort` supports `none`, `low`, `medium` (default), `high`, `xhigh`, and `max`.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -23653,7 +23951,7 @@
     {
      "configuration": "medium",
      "from": "2026-09-29",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -23713,6 +24011,15 @@
        "where": "reasoning guide (live copy); GPT-6 Astra is not named in this sentence (live capture 16 Nov, integ15)",
        "quote": "GPT-6.1 Sol, GPT-6 Sol, and GPT-6 Luna also default to `medium` reasoning effort",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://developers.openai.com/api/docs/guides/reasoning",
+       "captured": "2026-12-25T20:20:24Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/openai/guide-reasoning.md",
+       "sha256": "412897733d870e71d16523831e142f69cb09b7ed2d9fb6818b569154f4891577",
+       "where": "Reasoning mode section",
+       "quote": "If you omit `reasoning.effort`, GPT-5.6 defaults to `medium` in both modes. GPT-6.1 Sol, GPT-6 Sol, and GPT-6 Luna also default to `medium` reasoning effort.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -23968,7 +24275,7 @@
     {
      "configuration": "medium",
      "from": "2026-09-22",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -24037,6 +24344,15 @@
        "where": "Reasoning mode section",
        "quote": "On supported GPT-5.6 and GPT-6 models, set `reasoning.mode` to `pro` for difficult tasks",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://developers.openai.com/api/docs/models/gpt-6-sol",
+       "captured": "2026-12-25T20:20:15Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/openai/gpt-6-sol.md",
+       "sha256": "ba1dfacd4d5a2725cceb6aa7ef5b353b5fdc6bc54194c793f274e39476a2d21d",
+       "where": "model page (.md)",
+       "quote": "`reasoning.effort` supports `none`, `low`, `medium` (default), `high`, `xhigh`, and `max`.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -24425,7 +24741,7 @@
     {
      "configuration": "medium",
      "from": "2026-09-29",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -24485,6 +24801,15 @@
        "where": "reasoning guide (live copy); GPT-6 Astra is not named in this sentence (live capture 16 Nov, integ15)",
        "quote": "GPT-6.1 Sol, GPT-6 Sol, and GPT-6 Luna also default to `medium` reasoning effort",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://developers.openai.com/api/docs/guides/reasoning",
+       "captured": "2026-12-25T20:20:24Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/openai/guide-reasoning.md",
+       "sha256": "412897733d870e71d16523831e142f69cb09b7ed2d9fb6818b569154f4891577",
+       "where": "Reasoning mode section",
+       "quote": "If you omit `reasoning.effort`, GPT-5.6 defaults to `medium` in both modes. GPT-6.1 Sol, GPT-6 Sol, and GPT-6 Luna also default to `medium` reasoning effort.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -24747,7 +25072,7 @@
     {
      "configuration": "medium",
      "from": "2026-09-29",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -24816,6 +25141,15 @@
        "where": "Reasoning mode section",
        "quote": "On supported GPT-5.6 and GPT-6 models, set `reasoning.mode` to `pro` for difficult tasks",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+       "captured": "2026-12-25T20:20:15Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/openai/gpt-6.1-sol.md",
+       "sha256": "2e2fc3ea4d5f7d5cb89ebf93e5445275d43d97db5aceecf8cf0d0c5cd52342f3",
+       "where": "model page (.md)",
+       "quote": "`reasoning.effort` supports `low`, `medium` (default), `high`, `xhigh`, and\n`max`.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -25177,7 +25511,7 @@
     {
      "configuration": "medium",
      "from": "2026-09-29",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -25237,6 +25571,15 @@
        "where": "reasoning guide (live copy); GPT-6 Astra is not named in this sentence (live capture 16 Nov, integ15)",
        "quote": "GPT-6.1 Sol, GPT-6 Sol, and GPT-6 Luna also default to `medium` reasoning effort",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://developers.openai.com/api/docs/guides/reasoning",
+       "captured": "2026-12-25T20:20:24Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/openai/guide-reasoning.md",
+       "sha256": "412897733d870e71d16523831e142f69cb09b7ed2d9fb6818b569154f4891577",
+       "where": "Reasoning mode section",
+       "quote": "If you omit `reasoning.effort`, GPT-5.6 defaults to `medium` in both modes. GPT-6.1 Sol, GPT-6 Sol, and GPT-6 Luna also default to `medium` reasoning effort.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -27913,7 +28256,7 @@
    "default": [
     {
      "from": "2026-09-12",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -27982,6 +28325,15 @@
        "where": "Reasoning effort section",
        "quote": "\"xhigh\" is available on grok-4. 6 and later. On grok-4. 5 , requests with \"xhigh\" are treated as \"high\"",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line); read: default low; read: xhigh -> high (grok-4.5 named); the page names grok-4.5 as the example of a model that treats xhigh as high; grok-4.3 is not named (same wording as the 16 Nov reading); the grok-4.3 page itself lists xhigh among its Reasoning efforts: doubt kept"
+      },
+      {
+       "url": "https://docs.x.ai/developers/model-capabilities/text/reasoning",
+       "captured": "2026-12-25T20:33:22Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/xai/reasoning.txt",
+       "sha256": "b07a2bbc3742962c9f9fe62f3967eb8639118fb7556b97e041c40f530d60620f",
+       "where": "reasoning guide, reasoning_effort parameter",
+       "quote": "If not specified, reasoning_effort uses the model's default: \"high\" on grok-4.7, grok-4.6, and grok-4.5, and \"low\" on grok-4.3.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ],
      "configuration": "low"
@@ -28051,7 +28403,7 @@
     }
    ],
    "modes": [],
-   "note": "Release date is the first capture of the model page (no dated announcement found); effort rows appear on the page from 12 Sep 2026 (first capture showing them). The grok-4-1-fast ids redirect here from 15 May 2026 12:00 PT (retirement page): reasoning ids to low, non-reasoning to none."
+   "note": "Release date is the first capture of the model page (no dated announcement found); effort rows appear on the page from 12 Sep 2026 (first capture showing them). The grok-4-1-fast ids redirect here from 15 May 2026 12:00 PT (retirement page): reasoning ids to low, non-reasoning to none. | integration 20 (salvo s14): xAI's model page of 25 Dec 2026 lists « none, low, medium, high, xhigh · default low », the reasoning guide none / low / medium only: xhigh not recorded (contradiction, doubt), it stays out of the fit at xhigh"
   },
   "grok-4.5": {
    "label": "Grok 4.5",
@@ -28340,7 +28692,7 @@
    "default": [
     {
      "from": "2026-07-08",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "stated",
      "to_basis": "last-capture",
      "evidence": [
@@ -28409,6 +28761,15 @@
        "where": "Reasoning effort section",
        "quote": "\"xhigh\" is available on grok-4. 6 and later. On grok-4. 5 , requests with \"xhigh\" are treated as \"high\"",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://docs.x.ai/developers/models/grok-4.5",
+       "captured": "2026-12-25T20:33:10Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/xai/grok-4.5.txt",
+       "sha256": "94c64c8172e5739d3a208522fec02803fa139b0c9186a2ac85ecd2b249aa1012",
+       "where": "model page, Reasoning efforts row",
+       "quote": "Reasoning efforts | low, medium, high, xhigh · default high |",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ],
      "configuration": "high"
@@ -28753,7 +29114,7 @@
    "default": [
     {
      "from": "2026-08-12",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "stated",
      "to_basis": "last-capture",
      "evidence": [
@@ -28813,6 +29174,15 @@
        "where": "Details block of the model page",
        "quote": "Reasoning efforts low, medium, high, xhigh · default high",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://docs.x.ai/developers/models/grok-4.6",
+       "captured": "2026-12-25T20:33:10Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/xai/grok-4.6.txt",
+       "sha256": "0ad55ba838939e6d73d60ef4a32212387efeda739ab3e5dc6c05c230c8ba186f",
+       "where": "model page, Reasoning efforts row",
+       "quote": "Reasoning efforts | low, medium, high, xhigh · default high |",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ],
      "configuration": "high"
@@ -29095,7 +29465,7 @@
    "default": [
     {
      "from": "2026-09-21",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "stated",
      "to_basis": "last-capture",
      "evidence": [
@@ -29155,6 +29525,15 @@
        "where": "Details block of the model page",
        "quote": "Reasoning efforts low, medium, high, xhigh · default high",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://docs.x.ai/developers/models/grok-4.7",
+       "captured": "2026-12-25T20:33:10Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/xai/grok-4.7.txt",
+       "sha256": "c9d06f8ec1f3c70930487921946b8ac1120dcac1118a51ff1ab7ff664621a881",
+       "where": "model page, Reasoning efforts row",
+       "quote": "Reasoning efforts | low, medium, high, xhigh · default high |",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ],
      "configuration": "high"
@@ -30943,7 +31322,7 @@
     {
      "configuration": "think",
      "from": "2026-11-17",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -30964,6 +31343,15 @@
        "where": "Model Parameter Reference (Kimi API Platform), table row `thinking`, column `kimi-k2.6` (live page read on 17 Nov 2026, ",
        "quote": "Optional. Thinking is on by default; reasoning from previous turns is not preserved by default.",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://platform.kimi.ai/docs/api/models-overview.md",
+       "captured": "2026-12-25T20:34:20Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/moonshot/api_models-overview.md",
+       "sha256": "f235c262d57ad09ca39dbbbda914c4c64ca69b7df960435e6a57035922a8a1d8",
+       "where": "Model Parameter Reference, table",
+       "quote": "| `reasoning_effort` | Not supported | Not supported |",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -31350,7 +31738,7 @@
     {
      "configuration": "max",
      "from": "2026-07-24",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -31426,6 +31814,15 @@
        "where": "reasoning effort guide: default (live copy 29 Oct)) (live capture 16 Nov, integ15)",
        "quote": "with \"max\" as the default",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://platform.kimi.ai/docs/api/models-overview.md",
+       "captured": "2026-12-25T20:34:20Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/moonshot/api_models-overview.md",
+       "sha256": "f235c262d57ad09ca39dbbbda914c4c64ca69b7df960435e6a57035922a8a1d8",
+       "where": "Model Parameter Reference, table",
+       "quote": "`reasoning_effort` | `\"low\"` / `\"high\"` / `\"max\"` (default `\"max\"`) | `\"low\"` / `\"high\"` / `\"max\"` (default `\"max\"`) | `\"low\"` / `\"medium\"` / `\"high\"` / `\"xhigh\"` / `\"max\"` (default `\"max\"`) |",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -38369,7 +38766,7 @@
     {
      "configuration": "think",
      "from": "2026-10-19",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "stated",
      "to_basis": "last-capture",
      "evidence": [
@@ -38421,6 +38818,15 @@
        "where": "Alibaba deep-thinking page (Last Updated Oct 19, 2026)) (live capture 16 Nov, integ15)",
        "quote": "Qwen3.5 Flash series (Hybrid thinking mode, Thinking mode enabled by default ): qwen3.5-flash, qwen3.5-flash-2026-02-23",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://www.alibabacloud.com/help/en/model-studio/deep-thinking",
+       "captured": "2026-12-25T20:35:00Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/alibaba/deep-thinking.txt",
+       "sha256": "2a2778571b24ac553424be689cb717c5728ea77428b5a7bb780484610f67eca8",
+       "where": "Supported Models (text extraction of the saved .html)",
+       "quote": "Qwen3.5 Flash series (Hybrid thinking mode, Thinking mode enabled by default): qwen3.5-flash, qwen3.5-flash-2026-02-23",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -39282,7 +39688,7 @@
     {
      "configuration": "think",
      "from": "2026-10-19",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "stated",
      "to_basis": "last-capture",
      "evidence": [
@@ -39334,6 +39740,15 @@
        "where": "Alibaba deep-thinking page (Last Updated Oct 19, 2026)) (live capture 16 Nov, integ15)",
        "quote": "Qwen3.5 Plus Series (Hybrid Thinking Mode, Thinking mode enabled by default ): qwen3.5-plus, qwen3.5-plus-2026-02-15",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://www.alibabacloud.com/help/en/model-studio/deep-thinking",
+       "captured": "2026-12-25T20:35:00Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/alibaba/deep-thinking.txt",
+       "sha256": "2a2778571b24ac553424be689cb717c5728ea77428b5a7bb780484610f67eca8",
+       "where": "Supported Models (text extraction of the saved .html)",
+       "quote": "Qwen3.5 Plus Series (Hybrid Thinking Mode, Thinking mode enabled by default): qwen3.5-plus, qwen3.5-plus-2026-02-15",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -39799,7 +40214,7 @@
     {
      "configuration": "think",
      "from": "2026-04-16",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -39835,6 +40250,15 @@
        "where": "model card: default thinking (live capture 16 Nov, integ15)",
        "quote": "operate in thinking mode by default",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://www.alibabacloud.com/help/en/model-studio/deep-thinking",
+       "captured": "2026-12-25T20:35:00Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/alibaba/deep-thinking.txt",
+       "sha256": "2a2778571b24ac553424be689cb717c5728ea77428b5a7bb780484610f67eca8",
+       "where": "Supported Models (text extraction of the saved .html)",
+       "quote": "Qwen3.6 Open Source Edition: qwen3.6-35b-a3b",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -39942,6 +40366,63 @@
        "sha256": "962d7f97788da0099f2603cee611e3b716dc09d439278c21b282990345dd7b81",
        "where": "data[id=qwen/qwen3.6-flash].reasoning",
        "quote": "\"reasoning\":{\"mandatory\":false}"
+      }
+     ]
+    },
+    {
+     "id": "low",
+     "served": "itself",
+     "from": "2026-12-25",
+     "to": null,
+     "from_basis": "earliest-capture",
+     "to_basis": "open",
+     "evidence": [
+      {
+       "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-chat-completions",
+       "captured": "2026-12-25T20:35:00Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/alibaba/qwen-api-via-openai-chat-completions.txt",
+       "sha256": "c7bc749b1daa8512f0b191d32322e65ca2ccee89093462dba70f750cbd48e8f1",
+       "where": "reasoning_effort parameter (text extraction of the saved .html)",
+       "quote": "qwen3.8-max, qwen3.8-max-0902, qwen3.8-flash, qwen3.8-2.4t-a95b, qwen3.8-27b, qwen3.6-flash: the default value isxhigh",
+       "note": "integration 20 (salvo s14): the reasoning_effort parameter of Alibaba's reference read on 25 Dec 2026: qwen3.6-flash now listed with the Qwen3.8 set (low, medium, xhigh; none disables thinking), default xhigh"
+      }
+     ]
+    },
+    {
+     "id": "medium",
+     "served": "itself",
+     "from": "2026-12-25",
+     "to": null,
+     "from_basis": "earliest-capture",
+     "to_basis": "open",
+     "evidence": [
+      {
+       "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-chat-completions",
+       "captured": "2026-12-25T20:35:00Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/alibaba/qwen-api-via-openai-chat-completions.txt",
+       "sha256": "c7bc749b1daa8512f0b191d32322e65ca2ccee89093462dba70f750cbd48e8f1",
+       "where": "reasoning_effort parameter (text extraction of the saved .html)",
+       "quote": "qwen3.8-max, qwen3.8-max-0902, qwen3.8-flash, qwen3.8-2.4t-a95b, qwen3.8-27b, qwen3.6-flash: the default value isxhigh",
+       "note": "integration 20 (salvo s14): the reasoning_effort parameter of Alibaba's reference read on 25 Dec 2026: qwen3.6-flash now listed with the Qwen3.8 set (low, medium, xhigh; none disables thinking), default xhigh"
+      }
+     ]
+    },
+    {
+     "id": "xhigh",
+     "served": "itself",
+     "from": "2026-12-25",
+     "to": null,
+     "from_basis": "earliest-capture",
+     "to_basis": "open",
+     "evidence": [
+      {
+       "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-chat-completions",
+       "captured": "2026-12-25T20:35:00Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/alibaba/qwen-api-via-openai-chat-completions.txt",
+       "sha256": "c7bc749b1daa8512f0b191d32322e65ca2ccee89093462dba70f750cbd48e8f1",
+       "where": "reasoning_effort parameter (text extraction of the saved .html)",
+       "quote": "qwen3.8-max, qwen3.8-max-0902, qwen3.8-flash, qwen3.8-2.4t-a95b, qwen3.8-27b, qwen3.6-flash: the default value isxhigh",
+       "note": "integration 20 (salvo s14): the reasoning_effort parameter of Alibaba's reference read on 25 Dec 2026: qwen3.6-flash now listed with the Qwen3.8 set (low, medium, xhigh; none disables thinking), default xhigh"
       }
      ]
     }
@@ -40151,11 +40632,29 @@
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
       }
      ]
+    },
+    {
+     "configuration": "xhigh",
+     "from": "2026-12-25",
+     "to": "2026-12-25",
+     "from_basis": "earliest-capture",
+     "to_basis": "last-capture",
+     "evidence": [
+      {
+       "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-chat-completions",
+       "captured": "2026-12-25T20:35:00Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/alibaba/qwen-api-via-openai-chat-completions.txt",
+       "sha256": "c7bc749b1daa8512f0b191d32322e65ca2ccee89093462dba70f750cbd48e8f1",
+       "where": "reasoning_effort parameter (text extraction of the saved .html)",
+       "quote": "qwen3.8-max, qwen3.8-max-0902, qwen3.8-flash, qwen3.8-2.4t-a95b, qwen3.8-27b, qwen3.6-flash: the default value isxhigh",
+       "note": "integration 20 (salvo s14): the reasoning_effort parameter of Alibaba's reference read on 25 Dec 2026: qwen3.6-flash now listed with the Qwen3.8 set (low, medium, xhigh; none disables thinking), default xhigh"
+      }
+     ]
     }
    ],
    "conversions": [],
    "modes": [],
-   "note": "Release = snapshot id date; no Alibaba text naming it before Oct 19, 2026 in our captures."
+   "note": "Release = snapshot id date; no Alibaba text naming it before Oct 19, 2026 in our captures. | integration 20 (salvo s14): from the page of 25 Dec 2026 the model takes reasoning_effort low / medium / xhigh (default xhigh), recorded from that capture (the day of the change is not known; the earlier think default ends at its last capture, 23 Dec)"
   },
   "qwen3.6-plus": {
    "label": "Qwen3.6 Plus",
@@ -40453,7 +40952,7 @@
     {
      "configuration": "think",
      "from": "2026-10-19",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "stated",
      "to_basis": "last-capture",
      "evidence": [
@@ -40505,6 +41004,15 @@
        "where": "Alibaba deep-thinking page (Last Updated Oct 19, 2026)) (live capture 16 Nov, integ15)",
        "quote": "Qwen3.6 Plus Series (Hybrid Thinking Mode, Thinking mode enabled by default ): qwen3.6-plus, qwen3.6-plus-2026-04-02",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://www.alibabacloud.com/help/en/model-studio/deep-thinking",
+       "captured": "2026-12-25T20:35:00Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/alibaba/deep-thinking.txt",
+       "sha256": "2a2778571b24ac553424be689cb717c5728ea77428b5a7bb780484610f67eca8",
+       "where": "Supported Models (text extraction of the saved .html)",
+       "quote": "Qwen3.6 Plus Series (Hybrid Thinking Mode, Thinking mode enabled by default): qwen3.6-plus, qwen3.6-plus-2026-04-02",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -40736,7 +41244,7 @@
     {
      "configuration": "think",
      "from": "2026-10-19",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "stated",
      "to_basis": "last-capture",
      "evidence": [
@@ -40788,6 +41296,15 @@
        "where": "Alibaba deep-thinking page (Last Updated Oct 19, 2026)) (live capture 16 Nov, integ15)",
        "quote": "Qwen3.7 Flash series (Hybrid thinking mode, thinking mode enabled by default ): qwen3.7-flash, qwen3.7-flash-2026-07-15",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://www.alibabacloud.com/help/en/model-studio/deep-thinking",
+       "captured": "2026-12-25T20:35:00Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/alibaba/deep-thinking.txt",
+       "sha256": "2a2778571b24ac553424be689cb717c5728ea77428b5a7bb780484610f67eca8",
+       "where": "Supported Models (text extraction of the saved .html)",
+       "quote": "Qwen3.7 Flash series (Hybrid thinking mode, thinking mode enabled by default): qwen3.7-flash, qwen3.7-flash-2026-07-15",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -41074,7 +41591,7 @@
     {
      "configuration": "think",
      "from": "2026-10-19",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "stated",
      "to_basis": "last-capture",
      "evidence": [
@@ -41126,6 +41643,15 @@
        "where": "Alibaba deep-thinking page (Last Updated Oct 19, 2026)) (live capture 16 Nov, integ15)",
        "quote": "Qwen3.7 Max series (Hybrid thinking mode, thinking mode enabled by default ): qwen3.7-max, qwen3.7-max-2026-05-20, qwen3.7-max-2026-06-08",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://www.alibabacloud.com/help/en/model-studio/deep-thinking",
+       "captured": "2026-12-25T20:35:00Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/alibaba/deep-thinking.txt",
+       "sha256": "2a2778571b24ac553424be689cb717c5728ea77428b5a7bb780484610f67eca8",
+       "where": "Supported Models (text extraction of the saved .html)",
+       "quote": "Qwen3.7 Max series (Hybrid thinking mode, thinking mode enabled by default): qwen3.7-max, qwen3.7-max-2026-05-20, qwen3.7-max-2026-06-08",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -41554,7 +42080,7 @@
     {
      "configuration": "think",
      "from": "2026-10-19",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "stated",
      "to_basis": "last-capture",
      "evidence": [
@@ -41606,6 +42132,15 @@
        "where": "Alibaba deep-thinking page (Last Updated Oct 19, 2026)) (live capture 16 Nov, integ15)",
        "quote": "Qwen3.7 Plus series (Hybrid thinking mode, thinking mode enabled by default ): qwen3.7-plus, qwen3.7-plus-2026-05-26",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://www.alibabacloud.com/help/en/model-studio/deep-thinking",
+       "captured": "2026-12-25T20:35:00Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/alibaba/deep-thinking.txt",
+       "sha256": "2a2778571b24ac553424be689cb717c5728ea77428b5a7bb780484610f67eca8",
+       "where": "Supported Models (text extraction of the saved .html)",
+       "quote": "Qwen3.7 Plus series (Hybrid thinking mode, thinking mode enabled by default): qwen3.7-plus, qwen3.7-plus-2026-05-26",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -41846,7 +42381,7 @@
     {
      "configuration": "xhigh",
      "from": "2026-08-09",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -41915,6 +42450,15 @@
        "where": "reasoning_effort parameter, mapping table",
        "quote": "reasoning_effort Actual level minimal , low low medium medium high , xhigh , max xhigh none Disables thinking",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-chat-completions",
+       "captured": "2026-12-25T20:35:00Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/alibaba/qwen-api-via-openai-chat-completions.txt",
+       "sha256": "c7bc749b1daa8512f0b191d32322e65ca2ccee89093462dba70f750cbd48e8f1",
+       "where": "reasoning_effort parameter (text extraction of the saved .html)",
+       "quote": "qwen3.8-max, qwen3.8-max-0902, qwen3.8-flash, qwen3.8-2.4t-a95b, qwen3.8-27b, qwen3.6-flash: the default value isxhigh",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -42351,7 +42895,7 @@
     {
      "configuration": "xhigh",
      "from": "2026-10-20",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "stated",
      "to_basis": "last-capture",
      "evidence": [
@@ -42388,6 +42932,15 @@
        "where": "reasoning_effort parameter, mapping table",
        "quote": "reasoning_effort Actual level minimal , low low medium medium high , xhigh , max xhigh none Disables thinking",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-chat-completions",
+       "captured": "2026-12-25T20:35:00Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/alibaba/qwen-api-via-openai-chat-completions.txt",
+       "sha256": "c7bc749b1daa8512f0b191d32322e65ca2ccee89093462dba70f750cbd48e8f1",
+       "where": "reasoning_effort parameter (text extraction of the saved .html)",
+       "quote": "qwen3.8-max, qwen3.8-max-0902, qwen3.8-flash, qwen3.8-2.4t-a95b, qwen3.8-27b, qwen3.6-flash: the default value isxhigh",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -42922,7 +43475,7 @@
     {
      "configuration": "xhigh",
      "from": "2026-10-20",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "stated",
      "to_basis": "last-capture",
      "evidence": [
@@ -42991,6 +43544,15 @@
        "where": "reasoning_effort parameter, mapping table",
        "quote": "reasoning_effort Actual level minimal , low low medium medium high , xhigh , max xhigh none Disables thinking",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-chat-completions",
+       "captured": "2026-12-25T20:35:00Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/alibaba/qwen-api-via-openai-chat-completions.txt",
+       "sha256": "c7bc749b1daa8512f0b191d32322e65ca2ccee89093462dba70f750cbd48e8f1",
+       "where": "reasoning_effort parameter (text extraction of the saved .html)",
+       "quote": "qwen3.8-max, qwen3.8-max-0902, qwen3.8-flash, qwen3.8-2.4t-a95b, qwen3.8-27b, qwen3.6-flash: the default value isxhigh",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -43901,7 +44463,7 @@
     {
      "configuration": "xhigh",
      "from": "2026-08-03",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "stated",
      "to_basis": "last-capture",
      "evidence": [
@@ -43978,6 +44540,15 @@
        "where": "reasoning_effort parameter, mapping table",
        "quote": "reasoning_effort Actual level minimal , low low medium medium high , xhigh , max xhigh none Disables thinking",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-chat-completions",
+       "captured": "2026-12-25T20:35:00Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/alibaba/qwen-api-via-openai-chat-completions.txt",
+       "sha256": "c7bc749b1daa8512f0b191d32322e65ca2ccee89093462dba70f750cbd48e8f1",
+       "where": "reasoning_effort parameter (text extraction of the saved .html)",
+       "quote": "qwen3.8-max, qwen3.8-max-0902, qwen3.8-flash, qwen3.8-2.4t-a95b, qwen3.8-27b, qwen3.6-flash: the default value isxhigh",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -45393,7 +45964,7 @@
     {
      "configuration": "xhigh",
      "from": "2026-10-20",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "stated",
      "to_basis": "last-capture",
      "evidence": [
@@ -45462,6 +46033,15 @@
        "where": "reasoning_effort parameter, mapping table",
        "quote": "reasoning_effort Actual level minimal , low low medium medium high , xhigh , max xhigh none Disables thinking",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-chat-completions",
+       "captured": "2026-12-25T20:35:00Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/alibaba/qwen-api-via-openai-chat-completions.txt",
+       "sha256": "c7bc749b1daa8512f0b191d32322e65ca2ccee89093462dba70f750cbd48e8f1",
+       "where": "reasoning_effort parameter (text extraction of the saved .html)",
+       "quote": "qwen3.8-max, qwen3.8-max-0902, qwen3.8-flash, qwen3.8-2.4t-a95b, qwen3.8-27b, qwen3.6-flash: the default value isxhigh",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -45988,7 +46568,7 @@
     {
      "configuration": "xhigh",
      "from": "2026-09-18",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "stated",
      "to_basis": "last-capture",
      "evidence": [
@@ -46057,6 +46637,15 @@
        "where": "Omni page: compatibility mapping (Last Updated Sep 18, 2026) (live capture 16 Nov, integ15)",
        "quote": "For compatibility, minimal maps to low , high and max map to xhigh , and none disables thinking.",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-chat-completions",
+       "captured": "2026-12-25T20:35:00Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/alibaba/qwen-api-via-openai-chat-completions.txt",
+       "sha256": "c7bc749b1daa8512f0b191d32322e65ca2ccee89093462dba70f750cbd48e8f1",
+       "where": "reasoning_effort parameter (text extraction of the saved .html)",
+       "quote": "Qwen3.8-Omni-Flashqwen3.8-omni-flash has thinking enabled by default, and reasoning_effort defaults to xhigh.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -49746,6 +50335,24 @@
        "where": "Hugging Face API: repository published",
        "quote": "\"id\":\"deepseek-ai/DeepSeek-V3.2-Speciale\""
       }
+     ],
+     "rereads": [
+      {
+       "on": "2026-12-25",
+       "listed": false,
+       "evidence": [
+        {
+         "url": "https://api-docs.deepseek.com/quick_start/pricing",
+         "captured": "2026-12-25T20:23:32Z",
+         "file": "/work/.salvo14/mig/s14/ev/effort/deepseek/pricing.txt",
+         "sha256": "d4f632eeed346c4f5f05eae45e5e05b3bc83a7819e565507acb1b55acfe1cd55",
+         "where": "the page read on 25 Dec 2026 does not list the model (quote: a row the page lists)",
+         "quote": "MODEL | deepseek-flash(1) | deepseek-v4-pro |",
+         "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
+        }
+       ],
+       "note": "integration 20 (salvo s14): the page of 25 Dec 2026 does not list this model; nothing removed (rule of integration 18)"
+      }
      ]
     }
    ],
@@ -49819,7 +50426,7 @@
    "default": [],
    "conversions": [],
    "modes": [],
-   "note": "The API id of the 1 Dec 2025 temporary endpoint is not stated (news: base_url only), so only the Hugging Face repository id is registered. Thinking only: the card's 'designed exclusively for deep reasoning' (no toggle stated, so solo, not think). Served on the API until 15 Dec 2025 15:59 UTC. Gaps6 (26 Oct): solo extended to open: the 15 Dec 2025 end is the temporary API endpoint's; the weights are published and hosts serve them (registry-fix rule for open weights)."
+   "note": "The API id of the 1 Dec 2025 temporary endpoint is not stated (news: base_url only), so only the Hugging Face repository id is registered. Thinking only: the card's 'designed exclusively for deep reasoning' (no toggle stated, so solo, not think). Served on the API until 15 Dec 2025 15:59 UTC. Gaps6 (26 Oct): solo extended to open: the 15 Dec 2025 end is the temporary API endpoint's; the weights are published and hosts serve them (registry-fix rule for open weights). | integration 20 (salvo s14): absent from the maker's page read on 25 Dec 2026 (absent from the pricing/model page)"
   },
   "glm-5.3-flashx": {
    "label": "GLM-5.3-FlashX",
@@ -50085,7 +50692,7 @@
     {
      "configuration": "max",
      "from": "2026-10-20",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "earliest-capture",
      "to_basis": "last-capture",
      "evidence": [
@@ -50113,6 +50720,15 @@
        "where": "API reference: reasoning_effort default (live capture 16 Nov, integ15)",
        "quote": "Default is max , supported by GLM-5",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://docs.z.ai/guides/vlm/glm-5.3-flash.md",
+       "captured": "2026-12-25T20:33:53Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/zai/guides_vlm_glm-5.3-flash.md",
+       "sha256": "ece4d55d9e75fb4e8c0283376462f95c7e9de4b346ac7f884c1e8e4cc21f5d56",
+       "where": "model page",
+       "quote": "`thinking.type` only supports `enabled`; we recommend setting `thinking.clear_thinking: false`.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -89246,7 +89862,7 @@
     }
    ],
    "default": [],
-   "note": "A separate endpoint of Gemini 3.1 Pro Preview 'better at prioritizing custom tools, for users building with a mix of bash and tools' (changelog 19 Feb 2026); the Gemini 3 guide tells users whose tools are ignored to try it instead. Kept as its own key (a variant that behaves differently from gemini-3.1-pro-preview); whether the weights differ is not stated. Configurations NOT established (no maker document read for this build's thinking modes); every measure of the key gets out:effort-not-established. "
+   "note": "A separate endpoint of Gemini 3.1 Pro Preview 'better at prioritizing custom tools, for users building with a mix of bash and tools' (changelog 19 Feb 2026); the Gemini 3 guide tells users whose tools are ignored to try it instead. Kept as its own key (a variant that behaves differently from gemini-3.1-pro-preview); whether the weights differ is not stated. Configurations NOT established (no maker document read for this build's thinking modes); every measure of the key gets out:effort-not-established.  | integration 20 (salvo s14): absent from the maker's page read on 25 Dec 2026 (absent from the thinking table of the Gemini API docs (no levels given))"
   },
   "gpt-4-0314": {
    "label": "GPT-4 (0314)",
@@ -96414,7 +97030,7 @@
     }
    ],
    "default": [],
-   "note": "Limited-access pilot (the post: 'exclusively available to' governments and defenders); no API id in Google's models page of 20 Oct 2026. Configurations NOT established (the maker's documents consulted do not state them); every measure of the key gets out:effort-not-established. "
+   "note": "Limited-access pilot (the post: 'exclusively available to' governments and defenders); no API id in Google's models page of 20 Oct 2026. Configurations NOT established (the maker's documents consulted do not state them); every measure of the key gets out:effort-not-established.  | integration 20 (salvo s14): absent from the maker's page read on 25 Dec 2026 (absent from the thinking table of the Gemini API docs (no levels given))"
   },
   "gemini-3.8-flash-cyber": {
    "label": "Gemini 3.8 Flash Cyber",
@@ -96478,7 +97094,7 @@
     }
    ],
    "default": [],
-   "note": "Announced with Gemini 3.8 Flash; no API id in Google's models page of 20 Oct 2026. Configurations NOT established (the maker's documents consulted do not state them); every measure of the key gets out:effort-not-established. "
+   "note": "Announced with Gemini 3.8 Flash; no API id in Google's models page of 20 Oct 2026. Configurations NOT established (the maker's documents consulted do not state them); every measure of the key gets out:effort-not-established.  | integration 20 (salvo s14): absent from the maker's page read on 25 Dec 2026 (absent from the thinking table of the Gemini API docs (no levels given))"
   },
   "gemini-3-deepthink-preview": {
    "label": "Gemini 3 Deep Think (Nov 2025 preview)",
@@ -96558,7 +97174,7 @@
     }
    ],
    "default": [],
-   "note": "First version of the Deep Think reasoning mode (introduced 18 Nov 2025, safety testers first, then Google AI Ultra); replaced by the 12 Feb 2026 upgrade (key gemini-3-deepthink). A product mode, not an API id. Configurations NOT established (the maker's documents consulted do not state them); every measure of the key gets out:effort-not-established. "
+   "note": "First version of the Deep Think reasoning mode (introduced 18 Nov 2025, safety testers first, then Google AI Ultra); replaced by the 12 Feb 2026 upgrade (key gemini-3-deepthink). A product mode, not an API id. Configurations NOT established (the maker's documents consulted do not state them); every measure of the key gets out:effort-not-established.  | integration 20 (salvo s14): absent from the maker's page read on 25 Dec 2026 (absent from the thinking table of the Gemini API docs (no levels given))"
   },
   "gemini-3-deepthink": {
    "label": "Gemini 3 Deep Think (Feb 2026 upgrade)",
@@ -96656,7 +97272,7 @@
     }
    ],
    "default": [],
-   "note": "Major upgrade of the Deep Think mode released 12 Feb 2026 (Gemini app for Google AI Ultra; Gemini API early access on request). The deepmind.google Deep Think page headers the same table 'Gemini 3.1 Deep Think Feb 2026' (cited in the legacy flags): the name 'Gemini 3.1 Deep Think' is not registered. Configurations NOT established (the maker's documents consulted do not state them); every measure of the key gets out:effort-not-established. "
+   "note": "Major upgrade of the Deep Think mode released 12 Feb 2026 (Gemini app for Google AI Ultra; Gemini API early access on request). The deepmind.google Deep Think page headers the same table 'Gemini 3.1 Deep Think Feb 2026' (cited in the legacy flags): the name 'Gemini 3.1 Deep Think' is not registered. Configurations NOT established (the maker's documents consulted do not state them); every measure of the key gets out:effort-not-established.  | integration 20 (salvo s14): absent from the maker's page read on 25 Dec 2026 (absent from the thinking table of the Gemini API docs (no levels given))"
   },
   "gpt-5.3-codex-spark": {
    "label": "GPT-5.3-Codex-Spark",
@@ -100890,7 +101506,7 @@
     {
      "configuration": "medium",
      "from": "2026-10-26",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "release",
      "to_basis": "last-capture",
      "evidence": [
@@ -100926,6 +101542,15 @@
        "where": "model page (live capture 16 Nov, integ15)",
        "quote": "`reasoning.effort` supports `none`, `low`, `medium` (default), `high`, `xhigh`, and `max`.",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+       "captured": "2026-12-25T20:20:15Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/openai/gpt-6.1-terra.md",
+       "sha256": "3eb28c6585b046ab96d4349f2bd828ed0e2caf050417f450bcd8d0c0f1935ad0",
+       "where": "model page (.md)",
+       "quote": "`reasoning.effort` supports `none`, `low`, `medium` (default), `high`,\n`xhigh`, and `max`.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -101167,7 +101792,7 @@
    "default": [
     {
      "from": "2026-11-12",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "release",
      "to_basis": "last-capture",
      "evidence": [
@@ -101203,6 +101828,15 @@
        "where": "table Default Thinking / Levels Supported",
        "quote": "| gemini-4-hydrogen | On (high) | low, medium, high, xhigh |",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://ai.google.dev/gemini-api/docs/thinking",
+       "captured": "2026-12-25T20:25:41Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/google/thinking.md.txt",
+       "sha256": "87ef0341b014dd7ab808cee3cad89daf6c34850ad08c8ff79e23b8ec132df745",
+       "where": "Controlling thinking, table Model / Default Thinking / Levels Supported",
+       "quote": "| gemini-4-hydrogen | On (high) | low, medium, high, xhigh |",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ],
      "configuration": "high"
@@ -101648,7 +102282,7 @@
    "default": [
     {
      "from": "2026-11-16",
-     "to": "2026-12-23",
+     "to": "2026-12-25",
      "from_basis": "stated",
      "to_basis": "last-capture",
      "configuration": "high",
@@ -101677,6 +102311,15 @@
        "where": "corps",
        "quote": "Thinking is enabled by default at high reasoning effort, with low, high and xhigh settings available.",
        "note": "integration 19 C2: P-frais reading of 23 Dec 2026 (axis P-frais, line by line)"
+      },
+      {
+       "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-chat-completions",
+       "captured": "2026-12-25T20:35:00Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/alibaba/qwen-api-via-openai-chat-completions.txt",
+       "sha256": "c7bc749b1daa8512f0b191d32322e65ca2ccee89093462dba70f750cbd48e8f1",
+       "where": "reasoning_effort parameter (text extraction of the saved .html)",
+       "quote": "Default value: reasoning_effort=high.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -103989,7 +104632,7 @@
     {
      "configuration": "medium",
      "from": "2026-12-11",
-     "to": "2026-12-22",
+     "to": "2026-12-25",
      "from_basis": "release",
      "to_basis": "last-capture",
      "evidence": [
@@ -104001,6 +104644,15 @@
        "where": "Reasoning effort section",
        "quote": "When you omit effort in either API, the model defaults to `medium`.",
        "note": "The sentence is in a paragraph about gpt-6.3-astra text requests without tools."
+      },
+      {
+       "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+       "captured": "2026-12-25T20:20:15Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/openai/gpt-6.3-astra.md",
+       "sha256": "80500627f25b9deb1b49d732b50323a97fa3f43eb8969d459e8037ec4d20c45a",
+       "where": "model page (.md)",
+       "quote": "For a fixed [reasoning effort](/api/docs/guides/reasoning#reasoning-effort), choose `low`, `medium`, `high`, `xhigh`, or `max`. Omit reasoning effort when you use persistent reasoning.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -104840,7 +105492,7 @@
     {
      "configuration": "max",
      "from": "2026-11-23",
-     "to": "2026-12-22",
+     "to": "2026-12-25",
      "from_basis": "release",
      "to_basis": "last-capture",
      "evidence": [
@@ -104859,6 +105511,15 @@
        "sha256": "46893a840cf386e5080d6d17cd12af4b4c4504841070f80d9325184845e08cb1",
        "where": "How to Use, Recommended Settings",
        "quote": "`reasoning_effort: max`. `thinking.type` only supports `enabled`"
+      },
+      {
+       "url": "https://docs.z.ai/guides/llm/glm-5.4.md",
+       "captured": "2026-12-25T20:33:53Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/zai/guides_llm_glm-5.4.md",
+       "sha256": "46893a840cf386e5080d6d17cd12af4b4c4504841070f80d9325184845e08cb1",
+       "where": "model page",
+       "quote": "`thinking.type` only supports `enabled`",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -105361,7 +106022,7 @@
     {
      "configuration": "max",
      "from": "2026-10-24",
-     "to": "2026-12-22",
+     "to": "2026-12-25",
      "from_basis": "release",
      "to_basis": "last-capture",
      "evidence": [
@@ -105388,6 +106049,15 @@
        "sha256": "5daa13793292c65cf198b2f4997c69a21378a1688c40c8b3dbdf48a27dd15085",
        "where": "5. Model Usage",
        "quote": "supports `\"low\"`, `\"high\"`, and `\"max\"` (default `\"max\"`)"
+      },
+      {
+       "url": "https://platform.kimi.ai/docs/api/models-overview.md",
+       "captured": "2026-12-25T20:34:20Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/moonshot/api_models-overview.md",
+       "sha256": "f235c262d57ad09ca39dbbbda914c4c64ca69b7df960435e6a57035922a8a1d8",
+       "where": "Model Parameter Reference, table",
+       "quote": "`kimi-k3.1-pro-highspeed` has the same parameters as `kimi-k3.1-pro`.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -106227,7 +106897,7 @@
     {
      "configuration": "high",
      "from": "2026-12-03",
-     "to": "2026-12-22",
+     "to": "2026-12-25",
      "from_basis": "release",
      "to_basis": "last-capture",
      "evidence": [
@@ -106254,6 +106924,15 @@
        "sha256": "3fc521d7b8e1294e9d51266a181f0353709d86c8eee60a2bbd3cb3ac4d4dd80c",
        "where": "Supported Models: Qwen4",
        "quote": "(Hybrid thinking mode, \nthinking mode enabled by default\n): qwen4-max"
+      },
+      {
+       "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-chat-completions",
+       "captured": "2026-12-25T20:35:00Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/alibaba/qwen-api-via-openai-chat-completions.txt",
+       "sha256": "c7bc749b1daa8512f0b191d32322e65ca2ccee89093462dba70f750cbd48e8f1",
+       "where": "reasoning_effort parameter (text extraction of the saved .html)",
+       "quote": "Default value: reasoning_effort=high.",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -106733,7 +107412,7 @@
     {
      "configuration": "high",
      "from": "2026-12-14",
-     "to": "2026-12-22",
+     "to": "2026-12-25",
      "from_basis": "stated",
      "to_basis": "last-capture",
      "evidence": [
@@ -106752,6 +107431,15 @@
        "sha256": "25d1ccf902a3945a027dfcbc370b20a94a02b6464846aabbc9e0b49edf749822",
        "where": "row THINKING MODE",
        "quote": "THINKING MODE | Supports both non-thinking and thinking (default) modes"
+      },
+      {
+       "url": "https://api-docs.deepseek.com/guides/thinking_mode",
+       "captured": "2026-12-25T20:23:32Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/deepseek/thinking.txt",
+       "sha256": "a1d18103f85c4935c593046178b994f9d44eed64592b730867070ae7d92d99e8",
+       "where": "Thinking Mode Toggle and Effort Control, footnote (1)",
+       "quote": "(1) Thinking mode is enabled by default, with the default effort being high",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -107136,7 +107824,7 @@
     {
      "configuration": "high",
      "from": "2026-11-18",
-     "to": "2026-12-22",
+     "to": "2026-12-25",
      "from_basis": "release",
      "to_basis": "last-capture",
      "evidence": [
@@ -107163,6 +107851,15 @@
        "sha256": "8f00953504083aeee4f5c61dd8410522354e61abf7320b34e698f8498ab99e77",
        "where": "Thinking levels (Vertex)",
        "quote": "Neon supports thinking levels LOW, MEDIUM, HIGH (default), and XHIGH."
+      },
+      {
+       "url": "https://ai.google.dev/gemini-api/docs/thinking",
+       "captured": "2026-12-25T20:25:41Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/google/thinking.md.txt",
+       "sha256": "87ef0341b014dd7ab808cee3cad89daf6c34850ad08c8ff79e23b8ec132df745",
+       "where": "Controlling thinking, table Model / Default Thinking / Levels Supported",
+       "quote": "| gemini-4-neon | On (high) | low, medium, high, xhigh |",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
@@ -107545,7 +108242,7 @@
     {
      "configuration": "high",
      "from": "2026-12-18",
-     "to": "2026-12-22",
+     "to": "2026-12-25",
      "from_basis": "release",
      "to_basis": "last-capture",
      "evidence": [
@@ -107580,6 +108277,15 @@
        "sha256": "2b9422f0566ef64b3ac20a68c565b251d1d6012d6b863e912c3210a952d05651",
        "where": "Vertex page, key capabilities",
        "quote": "MINIMAL (for low-latency, high-volume calls), LOW, MEDIUM, HIGH (default), and XHIGH."
+      },
+      {
+       "url": "https://ai.google.dev/gemini-api/docs/thinking",
+       "captured": "2026-12-25T20:25:41Z",
+       "file": "/work/.salvo14/mig/s14/ev/effort/google/thinking.md.txt",
+       "sha256": "87ef0341b014dd7ab808cee3cad89daf6c34850ad08c8ff79e23b8ec132df745",
+       "where": "Controlling thinking, table Model / Default Thinking / Levels Supported",
+       "quote": "| gemini-helium | On (high) | minimal, low, medium, high, xhigh |",
+       "note": "integration 20 (salvo s14): read on 25 Dec 2026 (effort axis)"
       }
      ]
     }
