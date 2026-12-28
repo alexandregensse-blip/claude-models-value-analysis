@@ -1,0 +1,258 @@
+{
+ "id": "src-arxiv-2612.41368-2026-12-24",
+ "publisher": "arxiv-2612.41368",
+ "urls": [
+  "https://arxiv.org/abs/2612.41368"
+ ],
+ "wayback": [],
+ "captures": [
+  {
+   "id": "S1",
+   "kind": "fetch",
+   "url": "https://arxiv.org/abs/2612.41368",
+   "captured": "2026-12-28",
+   "note": "saved by the research agent (salvo s15, axe arxiv); sha256 of the copy checked against the file",
+   "file": "/work/.salvo14/mig/s15/ev/arxiv/2612.41368v1.html"
+  }
+ ],
+ "commit": null,
+ "sha256": {
+  "/work/.salvo14/mig/s15/ev/arxiv/2612.41368v1.html": "ecb6b9788cc378c6dba014ff93ba99e5c31aae9b61e8f6fdcc2066bd601dc553",
+  "/work/.salvo14/mig/s15/conv/k15-arxiv/extractions/2612.41368v1.html.txt": "b23a95b7d3a1070143fdc34b5dcc233e2c6083b40894792fd0dbaf3db13d6954"
+ },
+ "harvested_at": "2026-12-28T12:00:00Z",
+ "published": {
+  "value": "2026-12-24",
+  "where": "arXiv stamp on the saved copy",
+  "quote": "arXiv:2612.41368v1 [cs.AI] 24 Dec 2026",
+  "file": "/work/.salvo14/mig/s15/conv/k15-arxiv/extractions/2612.41368v1.html.txt"
+ },
+ "salvo": "salvo14/mig/s15 (28 Dec 2026), lot k15-arxiv",
+ "agent": "conversion k15-arxiv (Claude Sonnet 5.5), reading of the saved copies, values and quotes of the research rows checked against the copies",
+ "snapshot_of": null,
+ "extractions": [
+  {
+   "file": "/work/.salvo14/mig/s15/conv/k15-arxiv/extractions/2612.41368v1.html.txt",
+   "from": "/work/.salvo14/mig/s15/ev/arxiv/2612.41368v1.html",
+   "tool": "conv/k15-arxiv/tools/texts.py (visible text of the saved page, one block per line, table rows on one line with \" | \"; PDF: pypdf)"
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "says": "model-name",
+   "about": "DeepSeek-V4.1-Flash-1017",
+   "value": "DeepSeek-V4.1-Flash-1017",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "where": "§4.1.2 Harness Evolution Results (texte)",
+   "file": "/work/.salvo14/mig/s15/conv/k15-arxiv/extractions/2612.41368v1.html.txt",
+   "quote": "high-efficiency passing traces—including hard cases unreachable by static retries—into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (\\gain+6.33+6.33 pp), MCPMark Verified (\\gain+5.51+5.51 pp), and SkillsBench (\\gain+4.79+4.79 pp), and reproduces gains on Codex (avg. \\gain+4.48+4.48 pp), concentrated on non-Easy tasks. At",
+   "note": "[level as converted: written] DOUBT (integration 21, point 6): a doubt of the kind « model » written by the conversion in a note of this row; put on the model fact (decision Q1 of 22 Dec 2026, rule place.py of integration 19). DOUBT (integration 21, point 6): « système entier » (INTEG21: the flags of the salvo leave the fit); put on the model fact."
+  },
+  {
+   "id": "F2",
+   "says": "effort-setting",
+   "about": null,
+   "value": "reasoning effort set to max",
+   "level": "not-established:ambiguous",
+   "form": "prose",
+   "where": "effort statement",
+   "file": "/work/.salvo14/mig/s15/conv/k15-arxiv/extractions/2612.41368v1.html.txt",
+   "quote": "We use DeepSeek-V4.1-Flash-1017 (reasoning effort set to max)",
+   "note": "[level as converted: written] DOUBT (integration 21, point 6): a doubt of the kind « effort » written by the conversion in a note of this row; put on the effort fact (decision Q1 of 22 Dec 2026, rule place.py of integration 19)."
+  },
+  {
+   "id": "F3",
+   "says": "harness",
+   "about": "DeepSeek-V4.1-Flash-1017",
+   "value": "ReAct",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "where": "harness statement",
+   "file": "/work/.salvo14/mig/s15/conv/k15-arxiv/extractions/2612.41368v1.html.txt",
+   "quote": "k unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop (Codex, Claude Code, DeepSeek Harness, Pi, ReAct) and optimizes five selectively activated modules—Prompt, Plan, Tool (executable helper synthesis), Memory, and Compact—per task via a bounded Generate →\\to Analyze →\\to Evolve loop under preflight checks and five-stage scalar-only sandbox isolation",
+   "note": "[level as converted: written] DOUBT (integration 21, point 6): a doubt of the kind « system » written by the conversion in a note of this row; put on the setup and harness facts (decision Q1 of 22 Dec 2026, rule place.py of integration 19)."
+  },
+  {
+   "id": "F4",
+   "says": "score",
+   "about": "DeepSeek-V4.1-Flash-1017",
+   "value": "60.00",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "where": "§4.1.2 Harness Evolution Results (texte); metric: RSI-Galaxy AutomationBench, ReAct harness, base h0 harness (pass%)",
+   "file": "/work/.salvo14/mig/s15/conv/k15-arxiv/extractions/2612.41368v1.html.txt",
+   "quote": "d fixed. Starting directly from the unmodified ReAct base harness, frozen evolved harnesses h∗h^{*} raise AutomationBench pass rate by \\gain+6.33 pp (60.00→66.3360.00\\rightarrow 66.33), MCPMark Verified pass rate by \\gain+5.51 pp (85.04→90.5585.04\\rightarrow 90.55), and SkillsBench full-set mean reward by \\gain+4.79 pp (75.61→80.4075.61\\rightarrow 80.40), lifting the three-benchmark macro average from",
+   "term": "pass%",
+   "scale": "percent",
+   "note": "[level as converted: written] DOUBT (integration 21, point 6): a doubt of the kind « value » written by the conversion in a note of this row; put on the value (score and cost) (decision Q1 of 22 Dec 2026, rule place.py of integration 19)."
+  },
+  {
+   "id": "F5",
+   "says": "score",
+   "about": "DeepSeek-V4.1-Flash-1017",
+   "value": "66.33",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "where": "§4.1.2 Harness Evolution Results (texte); metric: RSI-Galaxy AutomationBench, ReAct harness, evolved h* harness (pass%)",
+   "file": "/work/.salvo14/mig/s15/conv/k15-arxiv/extractions/2612.41368v1.html.txt",
+   "quote": "d. Starting directly from the unmodified ReAct base harness, frozen evolved harnesses h∗h^{*} raise AutomationBench pass rate by \\gain+6.33 pp (60.00→66.3360.00\\rightarrow 66.33), MCPMark Verified pass rate by \\gain+5.51 pp (85.04→90.5585.04\\rightarrow 90.55), and SkillsBench full-set mean reward by \\gain+4.79 pp (75.61→80.4075.61\\rightarrow 80.40), lifting the three-benchmark macro average from 73.55%",
+   "term": "pass%",
+   "scale": "percent",
+   "note": "[level as converted: written] DOUBT (integration 21, point 6): a doubt of the kind « value » written by the conversion in a note of this row; put on the value (score and cost) (decision Q1 of 22 Dec 2026, rule place.py of integration 19)."
+  },
+  {
+   "id": "F6",
+   "says": "score",
+   "about": "DeepSeek-V4.1-Flash-1017",
+   "value": "85.04",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "where": "§4.1.2 Harness Evolution Results (texte); metric: RSI-Galaxy MCPMark Verified, ReAct harness, base h0 harness (pass%)",
+   "file": "/work/.salvo14/mig/s15/conv/k15-arxiv/extractions/2612.41368v1.html.txt",
+   "quote": "harnesses h∗h^{*} raise AutomationBench pass rate by \\gain+6.33 pp (60.00→66.3360.00\\rightarrow 66.33), MCPMark Verified pass rate by \\gain+5.51 pp (85.04→90.5585.04\\rightarrow 90.55), and SkillsBench full-set mean reward by \\gain+4.79 pp (75.61→80.4075.61\\rightarrow 80.40), lifting the three-benchmark macro average from 73.55%73.55\\% to 79.10%79.10\\% (\\gain+5.55 pp). Plugging the exact same evolution",
+   "term": "pass%",
+   "scale": "percent",
+   "note": "[level as converted: written] DOUBT (integration 21, point 6): a doubt of the kind « value » written by the conversion in a note of this row; put on the value (score and cost) (decision Q1 of 22 Dec 2026, rule place.py of integration 19)."
+  },
+  {
+   "id": "F7",
+   "says": "score",
+   "about": "DeepSeek-V4.1-Flash-1017",
+   "value": "90.55",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "where": "§4.1.2 Harness Evolution Results (texte); metric: RSI-Galaxy MCPMark Verified, ReAct harness, evolved h* harness (pass%)",
+   "file": "/work/.salvo14/mig/s15/conv/k15-arxiv/extractions/2612.41368v1.html.txt",
+   "quote": "sses h∗h^{*} raise AutomationBench pass rate by \\gain+6.33 pp (60.00→66.3360.00\\rightarrow 66.33), MCPMark Verified pass rate by \\gain+5.51 pp (85.04→90.5585.04\\rightarrow 90.55), and SkillsBench full-set mean reward by \\gain+4.79 pp (75.61→80.4075.61\\rightarrow 80.40), lifting the three-benchmark macro average from 73.55%73.55\\% to 79.10%79.10\\% (\\gain+5.55 pp). Plugging the exact same evolutionary lo",
+   "term": "pass%",
+   "scale": "percent",
+   "note": "[level as converted: written] DOUBT (integration 21, point 6): a doubt of the kind « value » written by the conversion in a note of this row; put on the value (score and cost) (decision Q1 of 22 Dec 2026, rule place.py of integration 19)."
+  },
+  {
+   "id": "F8",
+   "says": "score",
+   "about": "DeepSeek-V4.1-Flash-1017",
+   "value": "75.61",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "where": "§4.1.2 Harness Evolution Results (texte); metric: RSI-Galaxy SkillsBench, ReAct harness, base h0 harness (full-set-mean-reward)",
+   "file": "/work/.salvo14/mig/s15/conv/k15-arxiv/extractions/2612.41368v1.html.txt",
+   "quote": "arrow 66.33), MCPMark Verified pass rate by \\gain+5.51 pp (85.04→90.5585.04\\rightarrow 90.55), and SkillsBench full-set mean reward by \\gain+4.79 pp (75.61→80.4075.61\\rightarrow 80.40), lifting the three-benchmark macro average from 73.55%73.55\\% to 79.10%79.10\\% (\\gain+5.55 pp). Plugging the exact same evolutionary loop onto the Codex harness reproduces consistent gains across every benchmark: \\gain+5",
+   "term": "full-set-mean-reward",
+   "scale": "raw",
+   "note": "[level as converted: written] DOUBT (integration 21, point 6): a doubt of the kind « value » written by the conversion in a note of this row; put on the value (score and cost) (decision Q1 of 22 Dec 2026, rule place.py of integration 19)."
+  },
+  {
+   "id": "F9",
+   "says": "score",
+   "about": "DeepSeek-V4.1-Flash-1017",
+   "value": "80.40",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "where": "§4.1.2 Harness Evolution Results (texte); metric: RSI-Galaxy SkillsBench, ReAct harness, evolved h* harness (full-set-mean-reward)",
+   "file": "/work/.salvo14/mig/s15/conv/k15-arxiv/extractions/2612.41368v1.html.txt",
+   "quote": "66.33), MCPMark Verified pass rate by \\gain+5.51 pp (85.04→90.5585.04\\rightarrow 90.55), and SkillsBench full-set mean reward by \\gain+4.79 pp (75.61→80.4075.61\\rightarrow 80.40), lifting the three-benchmark macro average from 73.55%73.55\\% to 79.10%79.10\\% (\\gain+5.55 pp). Plugging the exact same evolutionary loop onto the Codex harness reproduces consistent gains across every benchmark: \\gain+5.33 pp",
+   "term": "full-set-mean-reward",
+   "scale": "raw",
+   "note": "[level as converted: written] DOUBT (integration 21, point 6): a doubt of the kind « value » written by the conversion in a note of this row; put on the value (score and cost) (decision Q1 of 22 Dec 2026, rule place.py of integration 19)."
+  },
+  {
+   "id": "F10",
+   "says": "harness",
+   "about": "DeepSeek-V4.1-Flash-1017",
+   "value": "Codex",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "where": "harness statement",
+   "file": "/work/.salvo14/mig/s15/conv/k15-arxiv/extractions/2612.41368v1.html.txt",
+   "quote": "ts), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop (Codex, Claude Code, DeepSeek Harness, Pi, ReAct) and optimizes five selectively activated modules—Prompt, Plan, Tool (executable helper synthesis), Memory, and Compact—per task via a bounded Generate →\\to Analyze →\\to Evolve loop under preflight checks an",
+   "note": "[level as converted: written] DOUBT (integration 21, point 6): a doubt of the kind « system » written by the conversion in a note of this row; put on the setup and harness facts (decision Q1 of 22 Dec 2026, rule place.py of integration 19)."
+  },
+  {
+   "id": "F11",
+   "says": "score",
+   "about": "DeepSeek-V4.1-Flash-1017",
+   "value": "55.33",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "where": "§4.1.2 Harness Evolution Results (texte); metric: RSI-Galaxy AutomationBench, Codex harness, base h0 harness (pass%)",
+   "file": "/work/.salvo14/mig/s15/conv/k15-arxiv/extractions/2612.41368v1.html.txt",
+   "quote": "lugging the exact same evolutionary loop onto the Codex harness reproduces consistent gains across every benchmark: \\gain+5.33 pp on AutomationBench (55.33→60.6755.33\\rightarrow 60.67), \\gain+3.15 pp on MCPMark Verified (85.04→88.1985.04\\rightarrow 88.19), and \\gain+4.94 pp on SkillsBench (74.66→79.6074.66\\rightarrow 79.60), raising the three-benchmark macro average from 71.68%71.68\\% to 76.15%76.15\\%",
+   "term": "pass%",
+   "scale": "percent",
+   "note": "[level as converted: written] DOUBT (integration 21, point 6): a doubt of the kind « value » written by the conversion in a note of this row; put on the value (score and cost) (decision Q1 of 22 Dec 2026, rule place.py of integration 19)."
+  },
+  {
+   "id": "F12",
+   "says": "score",
+   "about": "DeepSeek-V4.1-Flash-1017",
+   "value": "60.67",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "where": "§4.1.2 Harness Evolution Results (texte); metric: RSI-Galaxy AutomationBench, Codex harness, evolved h* harness (pass%)",
+   "file": "/work/.salvo14/mig/s15/conv/k15-arxiv/extractions/2612.41368v1.html.txt",
+   "quote": "g the exact same evolutionary loop onto the Codex harness reproduces consistent gains across every benchmark: \\gain+5.33 pp on AutomationBench (55.33→60.6755.33\\rightarrow 60.67), \\gain+3.15 pp on MCPMark Verified (85.04→88.1985.04\\rightarrow 88.19), and \\gain+4.94 pp on SkillsBench (74.66→79.6074.66\\rightarrow 79.60), raising the three-benchmark macro average from 71.68%71.68\\% to 76.15%76.15\\% (\\gain",
+   "term": "pass%",
+   "scale": "percent",
+   "note": "[level as converted: written] DOUBT (integration 21, point 6): a doubt of the kind « value » written by the conversion in a note of this row; put on the value (score and cost) (decision Q1 of 22 Dec 2026, rule place.py of integration 19)."
+  },
+  {
+   "id": "F13",
+   "says": "score",
+   "about": "DeepSeek-V4.1-Flash-1017",
+   "value": "85.04",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "where": "§4.1.2 Harness Evolution Results (texte); metric: RSI-Galaxy MCPMark Verified, Codex harness, base h0 harness (pass%)",
+   "file": "/work/.salvo14/mig/s15/conv/k15-arxiv/extractions/2612.41368v1.html.txt",
+   "quote": "harnesses h∗h^{*} raise AutomationBench pass rate by \\gain+6.33 pp (60.00→66.3360.00\\rightarrow 66.33), MCPMark Verified pass rate by \\gain+5.51 pp (85.04→90.5585.04\\rightarrow 90.55), and SkillsBench full-set mean reward by \\gain+4.79 pp (75.61→80.4075.61\\rightarrow 80.40), lifting the three-benchmark macro average from 73.55%73.55\\% to 79.10%79.10\\% (\\gain+5.55 pp). Plugging the exact same evolution",
+   "term": "pass%",
+   "scale": "percent",
+   "note": "[level as converted: written] DOUBT (integration 21, point 6): a doubt of the kind « value » written by the conversion in a note of this row; put on the value (score and cost) (decision Q1 of 22 Dec 2026, rule place.py of integration 19)."
+  },
+  {
+   "id": "F14",
+   "says": "score",
+   "about": "DeepSeek-V4.1-Flash-1017",
+   "value": "88.19",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "where": "§4.1.2 Harness Evolution Results (texte); metric: RSI-Galaxy MCPMark Verified, Codex harness, evolved h* harness (pass%)",
+   "file": "/work/.salvo14/mig/s15/conv/k15-arxiv/extractions/2612.41368v1.html.txt",
+   "quote": "nsistent gains across every benchmark: \\gain+5.33 pp on AutomationBench (55.33→60.6755.33\\rightarrow 60.67), \\gain+3.15 pp on MCPMark Verified (85.04→88.1985.04\\rightarrow 88.19), and \\gain+4.94 pp on SkillsBench (74.66→79.6074.66\\rightarrow 79.60), raising the three-benchmark macro average from 71.68%71.68\\% to 76.15%76.15\\% (\\gain+4.48 pp). Because initial generation is skipped (h0=Baseh_{0}=\\mathrm{",
+   "term": "pass%",
+   "scale": "percent",
+   "note": "[level as converted: written] DOUBT (integration 21, point 6): a doubt of the kind « value » written by the conversion in a note of this row; put on the value (score and cost) (decision Q1 of 22 Dec 2026, rule place.py of integration 19)."
+  },
+  {
+   "id": "F15",
+   "says": "score",
+   "about": "DeepSeek-V4.1-Flash-1017",
+   "value": "74.66",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "where": "§4.1.2 Harness Evolution Results (texte); metric: RSI-Galaxy SkillsBench, Codex harness, base h0 harness (full-set-mean-reward)",
+   "file": "/work/.salvo14/mig/s15/conv/k15-arxiv/extractions/2612.41368v1.html.txt",
+   "quote": "onBench (55.33→60.6755.33\\rightarrow 60.67), \\gain+3.15 pp on MCPMark Verified (85.04→88.1985.04\\rightarrow 88.19), and \\gain+4.94 pp on SkillsBench (74.66→79.6074.66\\rightarrow 79.60), raising the three-benchmark macro average from 71.68%71.68\\% to 76.15%76.15\\% (\\gain+4.48 pp). Because initial generation is skipped (h0=Baseh_{0}=\\mathrm{Base}) and both runtimes use distinct tool-dispatch conventions,",
+   "term": "full-set-mean-reward",
+   "scale": "raw",
+   "note": "[level as converted: written] DOUBT (integration 21, point 6): a doubt of the kind « value » written by the conversion in a note of this row; put on the value (score and cost) (decision Q1 of 22 Dec 2026, rule place.py of integration 19)."
+  },
+  {
+   "id": "F16",
+   "says": "score",
+   "about": "DeepSeek-V4.1-Flash-1017",
+   "value": "79.60",
+   "level": "not-established:ambiguous",
+   "form": "table-cell",
+   "where": "§4.1.2 Harness Evolution Results (texte); metric: RSI-Galaxy SkillsBench, Codex harness, evolved h* harness (full-set-mean-reward)",
+   "file": "/work/.salvo14/mig/s15/conv/k15-arxiv/extractions/2612.41368v1.html.txt",
+   "quote": "h (55.33→60.6755.33\\rightarrow 60.67), \\gain+3.15 pp on MCPMark Verified (85.04→88.1985.04\\rightarrow 88.19), and \\gain+4.94 pp on SkillsBench (74.66→79.6074.66\\rightarrow 79.60), raising the three-benchmark macro average from 71.68%71.68\\% to 76.15%76.15\\% (\\gain+4.48 pp). Because initial generation is skipped (h0=Baseh_{0}=\\mathrm{Base}) and both runtimes use distinct tool-dispatch conventions, these",
+   "term": "full-set-mean-reward",
+   "scale": "raw",
+   "note": "[level as converted: written] DOUBT (integration 21, point 6): a doubt of the kind « value » written by the conversion in a note of this row; put on the value (score and cost) (decision Q1 of 22 Dec 2026, rule place.py of integration 19)."
+  }
+ ]
+}
