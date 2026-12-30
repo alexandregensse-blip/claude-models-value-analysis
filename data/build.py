@@ -4684,10 +4684,24 @@ def outputs(ctx, measures, residuals, legacy, out_dir, previous=None):
     tx = {id(M): t for sid, o in zip(sids, outs) for M, t in zip(by_src[sid], o)}
     frags = [entry_text(L.ref, rep["measures"][L.ref]) for L in legacy] + [tx[id(M)][0] for M in allm]
     head = dict(rep, measures=MEASURES_SLOT)
-    text = json.dumps(head, indent=1, ensure_ascii=False, default=jsonable).replace(
-        json.dumps(MEASURES_SLOT), "{\n" + ",\n".join(frags) + "\n }" if frags else "{}", 1)
+    text = json.dumps(head, indent=1, ensure_ascii=False, default=jsonable)
+    slot = json.dumps(MEASURES_SLOT)
+    i = text.index(slot)                                 # the first occurrence, as str.replace(slot, …, 1) took
+    # written fragment by fragment: the whole report is never one string (358 M characters, 1.4 GB once a single
+    # astral character such as « 𝜋 » makes it 4 bytes a character, and two such strings at once while it was joined)
     with open(os.path.join(out_dir, "status-report.json"), "w", encoding="utf-8") as f:
-        f.write(text)
+        f.write(text[:i])
+        if frags:
+            f.write("{\n")
+            for j, fr in enumerate(frags):
+                if j:
+                    f.write(",\n")
+                f.write(fr)
+            f.write("\n }")
+        else:
+            f.write("{}")
+        f.write(text[i + len(slot):])
+    del text, frags
     with open(os.path.join(out_dir, "data.csv"), "w", encoding="utf-8", newline="") as f:
         f.write(csv_line({c: c for c in DATA_COLUMNS}, DATA_COLUMNS))
         for L, d in zip(legacy, data):
