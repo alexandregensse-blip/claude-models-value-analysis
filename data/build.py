@@ -3484,10 +3484,12 @@ def build(ctx):
         units = [(digest("fields", k), (x, idx)) for k, x, idx in ctx.measure_units]
         blobs = ctx.stage("measure-fields", _measure_fields, units)
         measures = []
-        for (k, x, idx), b in zip(ctx.measure_units, blobs):
+        for n, ((k, x, idx), b) in enumerate(zip(ctx.measure_units, blobs)):
+            blobs[n] = None                              # each pickle freed once read back (292 MB for 3,336 files)
             for j, M in enumerate(load_measures(ctx, x, b)):
                 M._k = digest("fields", k, j)
                 measures.append(M)
+        del blobs
     register(ctx, measures)
     # a converted measure's legacy_ref replaces its legacy row (the source migrated, its legacy file kept or not)
     claimed = {(M.m["legacy_ref"]["line"], M.m["legacy_ref"]["row_sha256"]): M.ref for M in measures
