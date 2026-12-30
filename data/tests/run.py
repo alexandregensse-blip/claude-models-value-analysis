@@ -2536,10 +2536,10 @@ def stage_cache_and_workers():
         eq(pickle.loads(open(path, "rb").read())[2], new_k, "the refused entry rewritten under its key")
         # negative control 2: every block of a step under another block's key (stale results) → refused, recomputed
         bp = os.path.join(cache, "blocks", "rows.pickle")
-        fmt, st, ent = pickle.load(open(bp, "rb"))
+        fmt, st, token, ent = pickle.load(open(bp, "rb"))     # the index: each key pointed at another key's blob
         ks = sorted(ent)
         eq(len(ks) > 1, True, "several blocks in the step")
-        pickle.dump((fmt, st, {k: ent[ks[(i + 1) % len(ks)]] for i, k in enumerate(ks)}), open(bp, "wb"))
+        pickle.dump((fmt, st, token, {k: ent[ks[(i + 1) % len(ks)]] for i, k in enumerate(ks)}), open(bp, "wb"))
         log = run("c5", "--cache", cache)
         eq(f"computed {len(ks)}, refused {len(ks)}" in log, True, log)
         same("full2", "c5", "stale blocks refused")

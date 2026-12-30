@@ -3296,8 +3296,11 @@ THINK = re.compile(r"think-[0-9]+")
 
 
 class BlockStore:
-    """One file per step under <cache>/blocks: {key: blob}; a blob holds its own key (one read under another key is
-    refused and recomputed). Each build rewrites a step's file with the blocks it used."""
+    """Per step under <cache>/blocks: <step>.blobs, the blobs one after the other, and <step>.pickle, their index {key:
+    (offset, length)}; a blob holds its own key (one read under another key is refused and recomputed). Each build
+    rewrites a step's files with the blocks it used, blob by blob: neither the last build's blobs nor the new ones are
+    held in memory (texts: 379 MB a copy, two copies while a step was rewritten)."""
+    FORMAT = "blocks-indexed-1"
 
     def __init__(self, folder):
         self.folder = os.path.join(folder, "blocks") if folder else None
@@ -3309,20 +3312,63 @@ class BlockStore:
             return {}
         try:
             with open(os.path.join(self.folder, step + ".pickle"), "rb") as f:
-                fmt, st, entries = pickle.load(f)
-        except (OSError, EOFError, pickle.UnpicklingError, ValueError):
+                fmt, st, token, index = pickle.load(f)
+            if (fmt, st) != (self.FORMAT, step):
+                return {}
+            data = open(os.path.join(self.folder, step + ".blobs"), "rb")
+        except (OSError, EOFError, pickle.UnpicklingError, ValueError, TypeError):
+            return {}                                    # (a file of the former format: a tuple of three)
+        if data.read(len(token)) != token:               # the index and the blobs written by one build
+            data.close()
             return {}
-        return entries if (fmt, st) == (CACHE_FORMAT, step) else {}
+        return _BlobReader(data, index)
 
-    def save(self, step, entries):
-        if not self.folder:
-            return
-        os.makedirs(self.folder, exist_ok=True)
-        p = os.path.join(self.folder, step + ".pickle")
-        tmp = f"{p}.{os.getpid()}.tmp"
+    def writer(self, step):
+        return _BlobWriter(self.folder, step, self.FORMAT) if self.folder else {}
+
+    def save(self, step, entries, old=None):
+        if old is not None and hasattr(old, "close"):
+            old.close()
+        if self.folder:
+            entries.close()
+
+
+class _BlobReader:
+    def __init__(self, f, index):
+        self.f, self.index = f, index
+
+    def get(self, key):
+        at = self.index.get(key)
+        if at is None:
+            return None
+        self.f.seek(at[0])
+        b = self.f.read(at[1])
+        return b if len(b) == at[1] else None
+
+    def close(self):
+        self.f.close()
+
+
+class _BlobWriter:
+    def __init__(self, folder, step, fmt):
+        os.makedirs(folder, exist_ok=True)
+        self.p = os.path.join(folder, step)
+        self.fmt, self.step, self.index = fmt, step, {}
+        self.token = os.urandom(16).hex().encode()
+        self.f = open(f"{self.p}.blobs.{os.getpid()}.tmp", "wb")
+        self.f.write(self.token)
+
+    def __setitem__(self, key, blob):
+        self.index[key] = (self.f.tell(), len(blob))
+        self.f.write(blob)
+
+    def close(self):
+        self.f.close()
+        tmp = f"{self.p}.pickle.{os.getpid()}.tmp"
         with open(tmp, "wb") as f:
-            pickle.dump((CACHE_FORMAT, step, entries), f, protocol=pickle.HIGHEST_PROTOCOL)
-        os.replace(tmp, p)
+            pickle.dump((self.fmt, self.step, self.token, self.index), f, protocol=pickle.HIGHEST_PROTOCOL)
+        os.replace(self.f.name, self.p + ".blobs")      # an index read with the other build's blobs: token refused
+        os.replace(tmp, self.p + ".pickle")
 
 
 def register(ctx, objs):
@@ -3393,7 +3439,7 @@ def run_blocks(ctx, step, blocks, fn, mutates=True, par=False):
     store = ctx.blocks
     use = store.folder is not None
     old = store.load(step) if use else {}
-    new, outs, keys, todo = {}, [None] * len(blocks), [None] * len(blocks), []
+    new, outs, keys, todo = store.writer(step) if use else {}, [None] * len(blocks), [None] * len(blocks), []
     st = store.stats.setdefault(step, [0, 0, 0, 0])
     st[0] += len(blocks)
     for i, (bk, ms, ex) in enumerate(blocks):
@@ -3436,7 +3482,7 @@ def run_blocks(ctx, step, blocks, fn, mutates=True, par=False):
                     for M in blocks[i][1]:
                         M._k = state_key(ctx, M)
     if use:
-        store.save(step, new)
+        store.save(step, new, old)
     ctx.block_keys = keys
     ctx.times.append((step, time.perf_counter() - t0))
     return outs
