@@ -33,7 +33,7 @@ def base_of(lqm_group):
     return re.sub(r"~\d+$", "", lqm_group)
 
 
-def group_setups(measures, gm, benchmarks_path):
+def group_setups(measures, gm, benchmarks_path, setups_read=None):
     """What the group-keyed catalog maps need from the registry, for the fit groups of group-map.json: each group's
     setup (as the report's measures give it: a measure's `group` and `cost_group`; legacy rows have none), and each such
     setup's benchmark family, composite components and score direction (benchmarks.json `direction`, read by lqm's
@@ -47,7 +47,9 @@ def group_setups(measures, gm, benchmarks_path):
                 setup_of[g] = e["setup"]
                 all_setups[g].add(e["setup"])
     bench = {}
-    if benchmarks_path and os.path.isfile(benchmarks_path):
+    if setups_read is not None:                          # the build's own parse of that file (no second 28 MB parse)
+        bench = setups_read
+    elif benchmarks_path and os.path.isfile(benchmarks_path):
         with open(benchmarks_path, encoding="utf-8") as f:
             bench = json.load(f).get("setups", {})
     groups = {g: setup_of[g] for g in sorted(gm) if g in setup_of}

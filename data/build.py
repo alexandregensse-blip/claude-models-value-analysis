@@ -839,6 +839,16 @@ class Ctx:
             out.append("publishers.legacy")
         return out
 
+    def file_setups(self):
+        """benchmarks.json's setups as the file writes them (what group_setups read by parsing the file again): the
+        loaded registry's, without the entries supply_legacy added; None (the file is read) when the file has changed
+        since it was loaded."""
+        p = self.paths.get("benchmarks")
+        if not p or "benchmarks" not in self.reg or sha_now(p) != file_sha(p):
+            return None
+        added = {s.rpartition(".")[2] for s in self.supplied if s.startswith("benchmarks.setups.")}
+        return {k: v for k, v in self.reg["benchmarks"].get("setups", {}).items() if k not in added}
+
     def read_fit_models(self):
         p = self.args.fit_models
         if not p:
@@ -4665,7 +4675,8 @@ def outputs(ctx, measures, residuals, legacy, out_dir, previous=None):
         rep["measures"][M.ref] = got[id(M)][3]
     import build_lqm
     with open(os.path.join(out_dir, "group-setups.json"), "w", encoding="utf-8") as f:
-        json.dump(build_lqm.group_setups(rep["measures"], gm, rep["build"]["benchmarks"]), f, indent=1, ensure_ascii=False)
+        json.dump(build_lqm.group_setups(rep["measures"], gm, rep["build"]["benchmarks"], ctx.file_setups()), f, indent=1,
+                  ensure_ascii=False)
     rep["counts"] = counts(rep["measures"])
     if previous:
         rep["diff"] = diff(previous, rep)
