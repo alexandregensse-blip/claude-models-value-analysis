@@ -521,8 +521,11 @@ def run_stage(ctx, stage, fn, units):
         _W["units"] = [(fn, units[i][1]) for i in todo]
         _W["ctx"] = ctx
         try:
-            with multiprocessing.get_context("fork").Pool(min(jobs, len(todo))) as pool:
-                for i, r in zip(todo, pool.imap(_run_unit, range(len(todo)), chunksize=4)):
+            # a worker ends after one chunk (a fresh fork): it never accumulates the pages it copied, nor the parent's
+            # pages written since it was forked (results in the same order: imap)
+            with multiprocessing.get_context("fork").Pool(min(jobs, len(todo)), maxtasksperchild=1) as pool:
+                for i, r in zip(todo, pool.imap(_run_unit, range(len(todo)),
+                                                chunksize=max(4, len(todo) // (jobs * 8)))):
                     out[i] = r
         finally:
             _W.clear()
@@ -3405,7 +3408,7 @@ def run_blocks(ctx, step, blocks, fn, mutates=True, par=False):
     if par and jobs > 1 and len(todo) > 1:
         _W.update(blocks=blocks, keys=keys, fn=fn, mut=mutates, ctx=ctx)
         try:
-            with multiprocessing.get_context("fork").Pool(min(jobs, len(todo))) as pool:
+            with multiprocessing.get_context("fork").Pool(min(jobs, len(todo)), maxtasksperchild=1) as pool:   # as run_stage
                 for i, blob in zip(todo, pool.imap(_run_block, todo, chunksize=max(1, len(todo) // (jobs * 8)))):
                     states, outs[i], mkeys = _unblob(ctx, blob, keys[i])
                     if mutates:
